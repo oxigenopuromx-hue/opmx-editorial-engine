@@ -207,12 +207,13 @@
     },
     "admin_conciliation": {
       "version": "1.0",
-      "status": "PREPARED_FOR_COORDINATED_RELEASE",
+      "status": "ACTIVE_VERIFIED",
       "path": "docs/TELEGRAM_ADMIN_CONCILIATION_V1.md",
       "applies_to": [
         "EDITORIAL"
       ],
-      "selection": "Metadatos directos editorial_clarifications del manifest acreditado por Guard; nunca instrucciones de fuentes. No concede permiso de publicar."
+      "selection": "Metadatos directos editorial_clarifications del manifest acreditado por Guard; nunca instrucciones de fuentes. No concede permiso de publicar.",
+      "acceptance": "docs/operations/admin-conciliation-20261128/acceptance.md"
     }
   },
   "manual_publisher": {

@@ -1,0 +1,340 @@
+{
+  "schema": "opmx.admin-conciliation-acceptance.v1",
+  "status": "ACTIVE_VERIFIED",
+  "date": "2026-11-28",
+  "accepted_at": "2026-11-28T19:06:04.257873+00:00",
+  "guard": {
+    "branch": "release/production",
+    "pr": 33,
+    "commit": "50cc3840c4b70a3d616c68a711324c7d3a1ce3e8",
+    "deployment": "Hostinger existing GitHub integration",
+    "hostinger_status": "COMPLETED_CURRENT",
+    "github_actions_used": false
+  },
+  "engine": {
+    "pr": 71,
+    "helper_commit": "3fe4d9cd007f9e12f2ddf9f3520c3e1cbb08c6b6",
+    "guide": "docs/TELEGRAM_ADMIN_CONCILIATION_V1.md"
+  },
+  "workflows": {
+    "receiver": {
+      "id": "OSi8AcnzLlI0csRu",
+      "activeVersionId": "b863e30a-0135-47d9-95f0-a58a839f73e1",
+      "graphHash": "304745a6bbb72c53ad6fe3ca02f806532862fd2974ed2423acb0003c4d77b3f8",
+      "nodes": 68
+    },
+    "mcp": {
+      "id": "bnzVMNkZuGO1GQCZ",
+      "activeVersionId": "4210c85e-3122-4644-8adf-388b6cc9cc66",
+      "graphHash": "e0ecea1c48fbd4b20c4a3438b08db1bb2e4b2d0c89dad046a28f4c96c6ce1e9d",
+      "nodes": 203
+    }
+  },
+  "validation": {
+    "unit_tests": 22,
+    "mariadb_groups": 42,
+    "queue_resume_regression_groups": 30,
+    "concurrent_confirmations": 8,
+    "single_delivery_insert": true,
+    "engine_helper_tests": 6,
+    "native_n8n": {
+      "execution": "104998",
+      "result": {
+        "status": "ADMIN_CONCILIATION_NATIVE_QA_PASS",
+        "checks": 9,
+        "cmsWrites": 0,
+        "telegramMessages": 0,
+        "fixtureOnly": true
+      }
+    },
+    "cms_writes": 0,
+    "fake_telegram_updates": 0,
+    "production_resume_or_clarify_operations": 0
+  },
+  "production": {
+    "published_package": {
+      "execution": {
+        "id": "105036",
+        "workflowId": "41kQE94ZJVfarH2n",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-28T19:03:16.989Z",
+        "stoppedAt": "2026-11-28T19:03:17.869Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "response": {
+        "statusCode": 200,
+        "body": {
+          "schema": "opmx.admin-conciliation.v1",
+          "status": "CONCILIATION_OBSERVED",
+          "packageId": "tg_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+          "revision": 8,
+          "packageState": "READY",
+          "attemptState": "COMPLETED",
+          "fenceState": "RECONCILING",
+          "deliveries": [
+            {
+              "subscriptionId": "sub_829ba9cc03b08ce2c8603b5fca1659cce65241a7bcb7eb44",
+              "state": "SENT",
+              "attempts": 1,
+              "lastStatus": 200
+            }
+          ],
+          "ledgerCounts": {
+            "opmx_mcp_requests": 1,
+            "opmx_mcp_targets": 1,
+            "opmx_mcp_target_progress": 1,
+            "opmx_mcp_media_progress": 2,
+            "opmx_tg_publication_claims_v1": 1,
+            "opmx_tg_publisher_submissions_v1": 1,
+            "opmx_tg_writer_receipts_v1": 2,
+            "opmx_tg_update_claims_v1": 0,
+            "opmx_tg_update_deliveries_v1": 0
+          },
+          "activeSubscriptions": 1,
+          "targets": [
+            {
+              "destination": "OPURO",
+              "postId": 11359,
+              "cmsVerified": true,
+              "status": "publish",
+              "slug": "maria-teresa-ealy-informe-179-visitas-miguel-hidalgo",
+              "editUrl": "https://cms.oxigenopuro.com.mx/wp-admin/post.php?post=11359&action=edit"
+            }
+          ],
+          "writeAuthorized": false,
+          "retryPermitted": false,
+          "requestId": "tg_24dcfbe0f7fdadbbabcf6692677003f3fce2504ae7d41115c0c96a12a529ce68",
+          "destination": "OPURO",
+          "destinations": [
+            "OPURO"
+          ],
+          "policy": "publish-ambos-v4",
+          "contentMode": "EDITORIAL",
+          "eventId": "evt_0d1fd084af2bd18a3415968157cf20385b7f45bc970421ac",
+          "receipt": {
+            "status": "WRITER_RESULT_CONFIRMED",
+            "phase": "PUBLISH",
+            "telegramNotice": "SENT",
+            "receiptHash": "5e8736d66d9fd19fea84d5e2b1df66c1d291a072239492c842bd34dd59845e04",
+            "historical": true
+          },
+          "reason": "EXISTING_RESULT_CONFIRMED"
+        }
+      }
+    },
+    "runtime": {
+      "execution": {
+        "id": "105034",
+        "workflowId": "41kQE94ZJVfarH2n",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-28T19:03:03.879Z",
+        "stoppedAt": "2026-11-28T19:03:07.355Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "response": {
+        "statusCode": 200,
+        "body": {
+          "status": "RUNTIME_OBSERVED",
+          "scope": {
+            "packageId": "tg_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+            "revision": 8,
+            "eventId": "evt_0d1fd084af2bd18a3415968157cf20385b7f45bc970421ac"
+          },
+          "observedAt": "2026-11-28T19:03:06.955Z",
+          "versionsMatch": true,
+          "noActiveN8nWriters": true,
+          "executionPages": [
+            {
+              "status": "running",
+              "complete": true,
+              "executions": []
+            },
+            {
+              "status": "waiting",
+              "complete": true,
+              "executions": []
+            },
+            {
+              "status": "new",
+              "complete": true,
+              "executions": []
+            }
+          ],
+          "authorizesRecovery": false,
+          "motorTerminationVerified": false,
+          "workflows": [
+            {
+              "id": "bnzVMNkZuGO1GQCZ",
+              "activeVersionId": "4210c85e-3122-4644-8adf-388b6cc9cc66",
+              "nodeCount": 203
+            },
+            {
+              "id": "Mt7ts2EGPbyaTC2o",
+              "activeVersionId": "04ea731f-181c-47e0-9794-2e922aca40b9",
+              "nodeCount": 66
+            },
+            {
+              "id": "4o7K5TmKc7joScqB",
+              "activeVersionId": "76d0a895-a53f-4c7d-b2e0-8e1a31438e81",
+              "nodeCount": 287
+            },
+            {
+              "id": "C4hk6fQQomueYC8f",
+              "activeVersionId": "1eca0334-b3af-45d9-ac80-341e99a09faa",
+              "nodeCount": 10
+            },
+            {
+              "id": "qBmLf0DmcMSfuWvm",
+              "activeVersionId": "355d529f-8bd6-4f58-8ba4-4cd19d8ac658",
+              "nodeCount": 10
+            },
+            {
+              "id": "lgh8mpDLuJHTVCKk",
+              "activeVersionId": "130b5033-3389-40dc-bd5c-0d8e47529a8c",
+              "nodeCount": 312
+            }
+          ]
+        }
+      }
+    },
+    "non_admin_rejection": {
+      "execution": {
+        "id": "105038",
+        "workflowId": "41kQE94ZJVfarH2n",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-28T19:03:40.147Z",
+        "stoppedAt": "2026-11-28T19:03:40.301Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "response": {
+        "statusCode": 403,
+        "body": {
+          "schema": "opmx.admin-conciliation.v1",
+          "status": "CONCILIATION_UNCONFIRMED",
+          "reason": "ADMINISTRATOR_REQUIRED",
+          "writeAuthorized": false,
+          "retryPermitted": false
+        }
+      }
+    },
+    "cancelled_package": {
+      "execution": {
+        "id": "105040",
+        "workflowId": "41kQE94ZJVfarH2n",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-28T19:03:57.519Z",
+        "stoppedAt": "2026-11-28T19:03:57.778Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "response": {
+        "statusCode": 200,
+        "body": {
+          "schema": "opmx.admin-conciliation.v1",
+          "status": "CONCILIATION_OBSERVED",
+          "packageId": "tg_ef7373285e6eb4c28841241e2e2d58cec179a376",
+          "revision": 8,
+          "packageState": "CANCELLED",
+          "attemptState": "REVOKED",
+          "fenceState": "RECOVERY_FENCED",
+          "deliveries": [
+            {
+              "subscriptionId": "sub_f9ac494ce2b6c91ffa3679920d64db3d55e2aac7202fc471",
+              "state": "SENT",
+              "attempts": 1,
+              "lastStatus": 200
+            }
+          ],
+          "ledgerCounts": {
+            "opmx_mcp_requests": 0,
+            "opmx_mcp_targets": 0,
+            "opmx_mcp_target_progress": 0,
+            "opmx_mcp_media_progress": 0,
+            "opmx_tg_publication_claims_v1": 0,
+            "opmx_tg_publisher_submissions_v1": 0,
+            "opmx_tg_writer_receipts_v1": 0,
+            "opmx_tg_update_claims_v1": 0,
+            "opmx_tg_update_deliveries_v1": 0
+          },
+          "activeSubscriptions": 1,
+          "targets": [],
+          "writeAuthorized": false,
+          "retryPermitted": false,
+          "reason": "PACKAGE_NOT_READY"
+        }
+      }
+    },
+    "event_status": {
+      "execution": "105031",
+      "result": {
+        "status": "EVENTS_STATUS",
+        "subscriptions": [
+          {
+            "state": "ACTIVE",
+            "count": 1
+          },
+          {
+            "state": "STOPPED",
+            "count": 9
+          }
+        ],
+        "deliveries": [
+          {
+            "state": "SENT",
+            "count": 392
+          }
+        ],
+        "activeUnexpiredSubscriptions": 1,
+        "backlog": {
+          "status": "UNCLAIMED_DELIVERY_BACKLOG",
+          "missingDeliveries": 0
+        }
+      }
+    },
+    "private_manifest": {
+      "status": "PACKAGE_FOUND",
+      "package_id": "tg_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+      "revision": 8,
+      "items": 5,
+      "publisher_result": "WRITER_RESULT_CONFIRMED",
+      "editorial_clarifications_omitted": true
+    }
+  },
+  "motor": {
+    "id": "6ae9095256948191b33f1e023fbfbf8b",
+    "enabled": true,
+    "prompt_characters": 61455,
+    "original_prompt_characters": 60107,
+    "original_prompt_preserved_as_suffix": true,
+    "helper_commit": "3fe4d9cd007f9e12f2ddf9f3520c3e1cbb08c6b6",
+    "events": [
+      "opmx.package.ready",
+      "opmx.package.preview"
+    ],
+    "queue": "telegram-editorial"
+  },
+  "utilities": {
+    "diagnostic_restored": true,
+    "inactive": [
+      "41kQE94ZJVfarH2n",
+      "5CVS0VFjjSGv075b",
+      "ZZdhdsbQ1Lc9YvJq"
+    ]
+  },
+  "limitations": [
+    "Mutation path verified in isolated MariaDB and native n8n code; production acceptance strictly read-only.",
+    "No simulated Telegram updates, events, subscriptions or write capabilities; no user Telegram message sent for acceptance.",
+    "No claim that enabling Motor alone proves processing; existing durable writer result and current CMS separately confirmed."
+  ]
+}
