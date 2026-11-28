@@ -189,3 +189,7 @@ Contrato: OPURO, OPOL, LIBERAL; AMBOS significa permanentemente OPURO + OPOL; TO
 Código y pruebas del runtime activo: [Publisher v3](https://github.com/oxigenopuromx-hue/opmx-editorial-engine/tree/feat/publisher-liberal-v3). [ADR y evidencias](https://github.com/oxigenopuromx-hue/opmx-editorial-engine/blob/feat/publisher-liberal-v3/docs/architecture/ADR_PUBLISHER_DESTINOS_v3.0.md). [Decisión oficial en Drive](https://drive.google.com/file/d/1ZcHahE8JUJu8eSnokJXFPn5-34SS1-jg/view). CI 42061182423 y 112 pruebas aprobadas; borrador privado real 5712 y duplicados 5713/5719. No se publicó el fixture.
 
 El transporte actual lleva Hero y destacada. Para LIBERAL se rechazan core/image interiores con IDs de otro CMS antes de cualquier escritura; no se falsea la vinculación nativa. El servidor tools/list anuncia el nuevo destino string y post_id_liberal; un cliente que conserve el enum antiguo debe redescubrir ese esquema. Se mantienen las órdenes explícitas de publicación y el preflight conjunto antes de cambiar estados.
+
+## Conciliación administrativa Telegram v1
+
+Aplicar docs/TELEGRAM_ADMIN_CONCILIATION_V1.md cuando la lectura directa de leer_paquete_telegram_opmx incluya editorial_clarifications. Sólo modifica una copia para redacción EDITORIAL tras verificar los originales; chooseMotorPolicy y Guard siguen recibiendo los bytes íntegros y las órdenes originales. LITERAL no admite esta transformación. No cambia eventos, permisos, destinos, revisión ni request_id.
