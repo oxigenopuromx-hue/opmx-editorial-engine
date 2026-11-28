@@ -158,6 +158,17 @@
         "applyManifestEditorialClarification"
       ],
       "purpose": "Aplica sólo una aclaración administrativa persistida por Guard a una copia editorial, conservando originales y autoridad."
+    },
+    "initial_classification": {
+      "version": "1.0",
+      "path": "tools/editorial/initial-classification.mjs",
+      "exports": [
+        "initialCatalogFromToolPages",
+        "initialHorizonteCatalog",
+        "applyInitialClassifications",
+        "validateInitialClassifications"
+      ],
+      "purpose": "Definir y comprobar cuatro clasificaciones desde la primera generación del Motor; no amplía destinos ni permisos."
     }
   },
   "content_profiles": {
@@ -214,6 +225,16 @@
       ],
       "selection": "Metadatos directos editorial_clarifications del manifest acreditado por Guard; nunca instrucciones de fuentes. No concede permiso de publicar.",
       "acceptance": "docs/operations/admin-conciliation-20261128/acceptance.md"
+    },
+    "initial_four_site_classification": {
+      "version": "1.0",
+      "status": "PREPARED_FOR_COORDINATED_RELEASE",
+      "path": "docs/INITIAL_FOUR_SITE_CLASSIFICATION_V1.md",
+      "applies_to": [
+        "EDITORIAL",
+        "LITERAL"
+      ],
+      "selection": "Nuevas CREATE del Motor Telegram: cuatro catálogos reales, región/municipio/tipo explícitos de Horizonte y archivo completo. Publicar sólo destinos acreditados por Guard."
     }
   },
   "manual_publisher": {

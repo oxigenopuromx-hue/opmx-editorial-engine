@@ -193,3 +193,7 @@ El transporte actual lleva Hero y destacada. Para LIBERAL se rechazan core/image
 ## Conciliación administrativa Telegram v1
 
 Aplicar docs/TELEGRAM_ADMIN_CONCILIATION_V1.md cuando la lectura directa de leer_paquete_telegram_opmx incluya editorial_clarifications. Sólo modifica una copia para redacción EDITORIAL tras verificar los originales; chooseMotorPolicy y Guard siguen recibiendo los bytes íntegros y las órdenes originales. LITERAL no admite esta transformación. No cambia eventos, permisos, destinos, revisión ni request_id.
+
+## Clasificación inicial de cuatro medios
+
+En nuevas CREATE del Motor Telegram aplicar docs/INITIAL_FOUR_SITE_CLASSIFICATION_V1.md antes del primer envío. Definir, validar y guardar CATEGORIAS de OPURO, OPOL, LIBERAL y HORIZONTE, incluida región, municipio explícito o null y tipo. Usar catálogos vivos por medio y el helper fijado del release. Las clasificaciones no amplían los destinos seleccionados ni modifican texto LITERAL. No completar archivos históricos retroactivamente.
