@@ -1,0 +1,300 @@
+{
+  "schema": "opmx.manual-publisher.acceptance.v1",
+  "status": "ACCEPTED",
+  "guard": {
+    "pullRequests": [
+      30,
+      31
+    ],
+    "productionBranch": "release/production",
+    "commit": "51d07f16b8f3701190403dae58105ac835eadf47",
+    "deployment": "HOSTINGER_GITHUB_INTEGRATION_COMPLETED_CURRENT",
+    "githubActionsUsed": false
+  },
+  "form": {
+    "url": "https://n8n.oxigenopuro.com.mx/form/ba987d5b-3a4f-45e6-a999-18295203157d",
+    "defaultDestinations": [
+      "OPURO",
+      "OPOL"
+    ],
+    "defaultContentMode": "EDITORIAL",
+    "availableDestinations": [
+      "OPURO",
+      "OPOL",
+      "LIBERAL",
+      "HORIZONTE"
+    ],
+    "availableContentModes": [
+      "EDITORIAL",
+      "LITERAL"
+    ],
+    "interiorImages": true
+  },
+  "workflows": {
+    "mcp": {
+      "id": "bnzVMNkZuGO1GQCZ",
+      "version": "1923f060-0f2d-4cf0-abf0-3c10c626353e",
+      "graphHash": "1660e0ca0751ee2489df2aaacb466a5374ad16271f17ab71cf827c7d514db48b"
+    },
+    "shared": {
+      "id": "4o7K5TmKc7joScqB",
+      "version": "76d0a895-a53f-4c7d-b2e0-8e1a31438e81",
+      "graphHash": "b3742b93010a6a7a37d5e9bbddc3d4ad3d0dd119c8bc6f7cfbbcfd1ec4087ee6"
+    },
+    "form": {
+      "id": "Mt7ts2EGPbyaTC2o",
+      "version": "04ea731f-181c-47e0-9794-2e922aca40b9",
+      "graphHash": "f66dddc9bfd50e9bebd52db210c2e3ec6c226898b601be6a1e000a61e1a117eb"
+    }
+  },
+  "tests": {
+    "guardLocal": 126,
+    "engineLocal": 104,
+    "nativeQaExecution": "103232",
+    "nativeQaChecks": 12,
+    "initialFourCmsFormExecution": "104352",
+    "initialFourCmsWriterExecution": "104353",
+    "initialResultFailure": "Legacy manual consolidation enumerated only three sites; all four drafts had already passed readback. Original request retained and never resubmitted.",
+    "independentFourCmsReadbackExecutions": [
+      "104357",
+      "104360"
+    ],
+    "fourCmsNativeResult": "SUCCESS",
+    "cleanupObservationExecution": "104380",
+    "finalFormExecution": "104496",
+    "finalWriterExecution": "104497",
+    "finalFormResult": {
+      "status": "SUCCESS",
+      "mode": "DRAFT",
+      "request_id": "opmx_community_execution_104496",
+      "destino": "HORIZONTE",
+      "summary": {
+        "opuro": "SKIPPED",
+        "opol": "SKIPPED",
+        "liberal": "SKIPPED",
+        "horizonte": "DRAFT"
+      },
+      "post_id_opuro": null,
+      "edit_url_opuro": null,
+      "post_id_opol": null,
+      "edit_url_opol": null,
+      "post_id_liberal": null,
+      "edit_url_liberal": null,
+      "post_id_horizonte": 169,
+      "edit_url_horizonte": "https://cms.horizontedecalifornia.mx/wp-admin/post.php?post=169&action=edit",
+      "targets": {
+        "oxigenopuro": {
+          "status": "SKIPPED",
+          "target": "oxigenopuro"
+        },
+        "oxigenopolitico": {
+          "status": "SKIPPED",
+          "target": "oxigenopolitico"
+        },
+        "elliberal": {
+          "status": "SKIPPED",
+          "target": "elliberal"
+        },
+        "horizonte": {
+          "status": "DRAFT",
+          "target": "horizonte",
+          "post_id": 169,
+          "slug": "opmx-qa-manual56-cierre-horizonte",
+          "edit_url": "https://cms.horizontedecalifornia.mx/wp-admin/post.php?post=169&action=edit"
+        }
+      },
+      "retryPermitted": false
+    },
+    "finalAcceptanceExecution": "104596",
+    "finalAcceptance": {
+      "status": "MANUAL_FINAL_ACCEPTANCE",
+      "runtimeStatusCode": 200,
+      "runtime": {
+        "status": "RUNTIME_OBSERVED",
+        "scope": {
+          "packageId": "tg_7e86541dfd428f4547bdfec666a5fb55916f660e",
+          "revision": 7,
+          "eventId": "evt_e425b9ade89a93e73c5be2e79e71bcd1779245175aee9483"
+        },
+        "observedAt": "2026-11-28T17:54:23.226Z",
+        "versionsMatch": true,
+        "noActiveN8nWriters": true,
+        "executionPages": [
+          {
+            "status": "running",
+            "complete": true,
+            "executions": []
+          },
+          {
+            "status": "waiting",
+            "complete": true,
+            "executions": []
+          },
+          {
+            "status": "new",
+            "complete": true,
+            "executions": []
+          }
+        ],
+        "authorizesRecovery": false,
+        "motorTerminationVerified": false,
+        "workflows": [
+          {
+            "id": "bnzVMNkZuGO1GQCZ",
+            "activeVersionId": "1923f060-0f2d-4cf0-abf0-3c10c626353e",
+            "nodeCount": 203
+          },
+          {
+            "id": "Mt7ts2EGPbyaTC2o",
+            "activeVersionId": "04ea731f-181c-47e0-9794-2e922aca40b9",
+            "nodeCount": 66
+          },
+          {
+            "id": "4o7K5TmKc7joScqB",
+            "activeVersionId": "76d0a895-a53f-4c7d-b2e0-8e1a31438e81",
+            "nodeCount": 287
+          },
+          {
+            "id": "C4hk6fQQomueYC8f",
+            "activeVersionId": "1eca0334-b3af-45d9-ac80-341e99a09faa",
+            "nodeCount": 10
+          },
+          {
+            "id": "qBmLf0DmcMSfuWvm",
+            "activeVersionId": "355d529f-8bd6-4f58-8ba4-4cd19d8ac658",
+            "nodeCount": 10
+          },
+          {
+            "id": "lgh8mpDLuJHTVCKk",
+            "activeVersionId": "130b5033-3389-40dc-bd5c-0d8e47529a8c",
+            "nodeCount": 312
+          }
+        ]
+      },
+      "readback": {
+        "id": 169,
+        "literalUnchanged": true,
+        "inlineImages": 2,
+        "status": "draft"
+      },
+      "cleanup": {
+        "site": "HORIZONTE",
+        "postId": 169,
+        "status": "trash"
+      },
+      "publicTestPublications": 0
+    }
+  },
+  "initialCanary": {
+    "requestId": "opmx_community_execution_104352",
+    "slug": "opmx-qa-manual56-20261127-literal-interiores",
+    "mode": "LITERAL",
+    "interiorsPerCms": 2,
+    "readback": [
+      {
+        "site": "OPURO",
+        "postId": 11341,
+        "status": "draft",
+        "inlineImages": 2,
+        "literalUnchanged": true
+      },
+      {
+        "site": "OPOL",
+        "postId": 4248,
+        "status": "draft",
+        "inlineImages": 2,
+        "literalUnchanged": true
+      },
+      {
+        "site": "LIBERAL",
+        "postId": 620,
+        "status": "draft",
+        "inlineImages": 2,
+        "literalUnchanged": true
+      },
+      {
+        "site": "HORIZONTE",
+        "postId": 163,
+        "status": "draft",
+        "inlineImages": 2,
+        "literalUnchanged": true
+      }
+    ],
+    "finalStates": [
+      {
+        "site": "OPURO",
+        "postId": 11341,
+        "status": "trash"
+      },
+      {
+        "site": "OPOL",
+        "postId": 4248,
+        "status": "trash"
+      },
+      {
+        "site": "LIBERAL",
+        "postId": 620,
+        "status": "draft"
+      },
+      {
+        "site": "HORIZONTE",
+        "postId": 163,
+        "status": "trash"
+      }
+    ]
+  },
+  "remainingPrivateTestDrafts": [
+    {
+      "site": "LIBERAL",
+      "postId": 620,
+      "status": "draft",
+      "reason": "CMS rejected DELETE with rest_cannot_delete; existing permissions preserved. No public test publication."
+    }
+  ],
+  "telegram": {
+    "automationId": "6ae9095256948191b33f1e023fbfbf8b",
+    "isEnabled": true,
+    "promptUnchanged": true,
+    "promptCharacters": 60107,
+    "receiverUnchanged": {
+      "id": "OSi8AcnzLlI0csRu",
+      "version": "624aeb3b-d459-4120-aaa9-1f46db0d4b12"
+    },
+    "eventsStatusExecution": "104491",
+    "eventsStatus": {
+      "status": "EVENTS_STATUS",
+      "subscriptions": [
+        {
+          "state": "ACTIVE",
+          "count": 1
+        },
+        {
+          "state": "STOPPED",
+          "count": 8
+        }
+      ],
+      "deliveries": [
+        {
+          "state": "SENT",
+          "count": 389
+        }
+      ],
+      "activeUnexpiredSubscriptions": 1,
+      "backlog": {
+        "status": "UNCLAIMED_DELIVERY_BACKLOG",
+        "missingDeliveries": 0
+      }
+    },
+    "compatibilityWriterExecution": "104454",
+    "historicalReadOnlyScopeNotReemitted": true
+  },
+  "utilities": {
+    "allInactive": true,
+    "restored": [
+      "41kQE94ZJVfarH2n",
+      "5CVS0VFjjSGv075b",
+      "ZZdhdsbQ1Lc9YvJq"
+    ]
+  },
+  "publicTestPublications": 0
+}

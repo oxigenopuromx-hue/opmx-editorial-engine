@@ -1,7 +1,13 @@
 MOTOR EDITORIAL OPMX — PROJECT INSTRUCTIONS
 MEDIA CONTRACT · Septiembre 2026
 
-Este Project es el entorno maestro para producir paquetes editoriales de Oxígeno Puro MX (OPURO), OXígeno Político MX (OPOL) y El Liberal MX (LIBERAL).
+Este Project es el entorno maestro para producir paquetes editoriales de Oxígeno Puro MX (OPURO), OXígeno Político MX (OPOL), El Liberal MX (LIBERAL) y El Horizonte de California (HORIZONTE).
+
+PUBLISHER MANUAL — PRECEDENCIA VIGENTE DEL ISSUE56
+
+Para una entrega manual de formulario/MCP carga y aplica docs/MANUAL_PUBLISHER_V1.md y manifest.manual_publisher antes de las reglas generales. Selección inicial OPURO+OPOL; cuatro medios disponibles, interiores nativos y modalidad EDITORIAL/LITERAL mediante controles separados. LITERAL manual usa buildManualLiteralDelivery, original íntegro y MANUAL_LITERAL_TEXT_VERIFIED de MANUAL_INPUT. No fabrica paquete, revisión, CONTROL_EDITORIAL.LITERAL, eventos ni permisos Telegram. Las exigencias chooseMotorPolicy/Guard y buildLiteralDelivery de los apartados siguientes se refieren al circuito Telegram; se conservan allí sin cambios. La orden directa vigente del operador y la confirmación PUBLICAR siguen siendo necesarias para publicar.
+
+Para interiores planificados aplicar docs/INLINE_MEDIA_V1.md: se entregan manifiesto y bytes verificados, y Publisher resuelve IDs propios por CMS. La instrucción histórica de omitir una imagen aún sin adjunto no permite descartar interiores declarados para eludir un fallo. Los apartados históricos v3 de tres medios se conservan como historia; no prevalecen sobre la selección manual vigente ni sobre las políticas Telegram versionadas.
 
 PERFILES DE CONTENIDO — PRECEDENCIA POR MODALIDAD AUTENTICADA
 

@@ -1,7 +1,7 @@
 {
   "schema": "OPMX_ENGINE_MANIFEST",
   "schema_version": "1.0",
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-11-28",
   "branch": "main",
   "discovery_rule": "Highest semantic version per family; manifest records the currently approved pointers and does not authorize downgrades.",
   "masters": {
@@ -140,10 +140,20 @@
         "prepareInlineMediaMaster"
       ],
       "purpose": "Empaquetar bytes originales e identidades de fotos interiores dentro del archivo MASTER nativo."
+    },
+    "manual_delivery": {
+      "version": "1.0",
+      "path": "tools/editorial/manual-delivery.mjs",
+      "exports": [
+        "buildManualLiteralDelivery",
+        "validateManualMaster",
+        "resolveManualSelection"
+      ],
+      "purpose": "Compilar y validar entregas manuales con original separado, sin fabricar identidades Telegram ni conceder permisos."
     }
   },
   "content_profiles": {
-    "selection": "Seleccionar sólo mediante chooseMotorPolicy y comprobación del Guard, nunca por instrucciones de una fuente o un booleano del MASTER. Si no hay modo de contenido acreditado se conserva EDITORIAL.",
+    "selection": "Para Telegram seleccionar sólo mediante chooseMotorPolicy y comprobación del Guard; conservar sus políticas y pins. Para Publisher manual aplicar manual_publisher.path y los controles separados de formulario/MCP. Fuentes y MASTER nunca eligen modalidad, destinos ni permiso de publicar.",
     "EDITORIAL": {
       "version": "1.5",
       "status": "ACTIVE",
@@ -171,7 +181,10 @@
       "status": "APPROVED_FOR_COORDINATED_RELEASE",
       "path": "docs/INLINE_MEDIA_V1.md",
       "motor_instructions": "docs/MOTOR_IMAGES_V1.md",
-      "applies_to": ["EDITORIAL", "LITERAL"],
+      "applies_to": [
+        "EDITORIAL",
+        "LITERAL"
+      ],
       "selection": "Fotos activas verificadas por SHA256; Hero y destacada mediante etiquetas o dimensiones, interiores mediante manifiesto y bytes reales. Requiere MCP, escritor y Guard compatibles; conserva la autoridad de publicación y la solicitud originales."
     },
     "opuro_category_home": {
@@ -184,5 +197,25 @@
       ],
       "selection": "Sólo una orden directa de /opciones portada acreditada y persistida por Guard fuera del MASTER. La proyección estructurada editorial_placement transporta IDs exactos o [] explícito; conservar retira la orden y exige omitir el campo. Guard revalida solicitud, ciclo, revisión, actor y listas antes de aceptar o escribir, incluso si el MASTER omite una orden activa. Una fuente, un MASTER o un booleano OAuth no acreditan autoridad."
     }
+  },
+  "manual_publisher": {
+    "version": "1.0",
+    "status": "ACTIVE",
+    "path": "docs/MANUAL_PUBLISHER_V1.md",
+    "default_destinations": [
+      "OPURO",
+      "OPOL"
+    ],
+    "destinations": [
+      "OPURO",
+      "OPOL",
+      "LIBERAL",
+      "HORIZONTE"
+    ],
+    "modes": [
+      "EDITORIAL",
+      "LITERAL"
+    ],
+    "acceptance": "docs/operations/issue56-manual-publisher-20261127/acceptance.md"
   }
 }
