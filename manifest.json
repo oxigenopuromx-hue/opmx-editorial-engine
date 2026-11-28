@@ -228,13 +228,14 @@
     },
     "initial_four_site_classification": {
       "version": "1.0",
-      "status": "PREPARED_FOR_COORDINATED_RELEASE",
+      "status": "ACTIVE_VERIFIED",
       "path": "docs/INITIAL_FOUR_SITE_CLASSIFICATION_V1.md",
       "applies_to": [
         "EDITORIAL",
         "LITERAL"
       ],
-      "selection": "Nuevas CREATE del Motor Telegram: cuatro catálogos reales, región/municipio/tipo explícitos de Horizonte y archivo completo. Publicar sólo destinos acreditados por Guard."
+      "selection": "Nuevas CREATE del Motor Telegram: cuatro catálogos reales, región/municipio/tipo explícitos de Horizonte y archivo completo. Publicar sólo destinos acreditados por Guard.",
+      "acceptance": "docs/operations/initial-classification-20261128/acceptance.md"
     }
   },
   "manual_publisher": {

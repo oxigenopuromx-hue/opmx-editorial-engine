@@ -1,6 +1,6 @@
 # Clasificación de los cuatro medios desde la primera generación
 
-Versión1. Preparada para liberación coordinada el28/11/2026. Se aplica a nuevas entregas CREATE del Motor Telegram, tanto EDITORIAL como LITERAL. No cambia el texto literal, las imágenes, la solicitud original ni la orden de publicación. AMBOS sigue siendo OPURO+OPOL; tener cuatro clasificaciones no autoriza publicar en cuatro medios.
+Versión1. Activa y verificada en producción el28/11/2026. Se aplica a nuevas entregas CREATE del Motor Telegram, tanto EDITORIAL como LITERAL. No cambia el texto literal, las imágenes, la solicitud original ni la orden de publicación. AMBOS sigue siendo OPURO+OPOL; tener cuatro clasificaciones no autoriza publicar en cuatro medios.
 
 ## Generación
 

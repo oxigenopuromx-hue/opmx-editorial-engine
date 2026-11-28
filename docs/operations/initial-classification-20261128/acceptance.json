@@ -1,0 +1,216 @@
+{
+  "schema": "opmx.initial-classification-acceptance.v1",
+  "status": "ACTIVE_VERIFIED",
+  "date": "2026-11-28",
+  "accepted_at": "2026-11-28T22:45:59.105Z",
+  "guard": {
+    "branch": "release/production",
+    "pr": 34,
+    "commit": "49883fffd156ca5e4f23149530e48cbf1b094fa1",
+    "hostinger_status": "COMPLETED_CURRENT",
+    "hostinger_started_local": "2026-11-28 16:43:24 America/Mexico_City",
+    "deployment": "existing Hostinger GitHub integration",
+    "github_actions_used": false
+  },
+  "engine": {
+    "issue": 73,
+    "pr": 74,
+    "helper_commit": "eeb2b65121e1a0ddc9f9b44f00e46f99c2380184"
+  },
+  "mcp": {
+    "id": "bnzVMNkZuGO1GQCZ",
+    "activeVersionId": "9f020070-25b3-45fd-9c13-784ea9d3466f",
+    "nodes": 214,
+    "graphHash": "bb34f5822b578455162628d4561d1a0f8ceb0873f854405e435dbfaae6a7d06a",
+    "originalNodesUnchanged": 203,
+    "newNodes": 11,
+    "newCmsOperations": "GET only"
+  },
+  "motor": {
+    "id": "6ae9095256948191b33f1e023fbfbf8b",
+    "enabled": true,
+    "prompt_characters": 63340,
+    "previous_prompt_characters": 61455,
+    "previous_prompt_preserved_as_suffix": true,
+    "exact_prompt_verified": true,
+    "events": [
+      "opmx.package.ready",
+      "opmx.package.preview"
+    ],
+    "queue": "telegram-editorial"
+  },
+  "validation": {
+    "unit_tests": 24,
+    "mysql_groups": 24,
+    "concurrent_blob_calls": 12,
+    "regression_admin_conciliation_unit_tests": 22,
+    "native_n8n": {
+      "execution": {
+        "id": "106397",
+        "workflowId": "41kQE94ZJVfarH2n",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-28T22:37:02.841Z",
+        "stoppedAt": "2026-11-28T22:37:05.705Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "outputs": {
+        "QA plan inicial — Resultado": {
+          "status": "INITIAL_CLASSIFICATION_NATIVE_QA_PASS",
+          "catalogs": "FOUR_LIVE_AUTHENTICATED_CMS",
+          "sites": [
+            "OPURO",
+            "OPOL",
+            "LIBERAL",
+            "HORIZONTE"
+          ],
+          "selection": [
+            "OPURO",
+            "OPOL"
+          ],
+          "cmsWrites": 0,
+          "eventsCreated": 0,
+          "telegramMessages": 0,
+          "fixtureOnly": true
+        }
+      }
+    },
+    "cms_writes": 0,
+    "telegram_updates_simulated": 0,
+    "real_event_or_attempt_tokens_generated": 0,
+    "first_post_release_telegram_publication_executed_for_testing": false
+  },
+  "production": {
+    "runtime": {
+      "execution": {
+        "id": "106417",
+        "workflowId": "41kQE94ZJVfarH2n",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-28T22:44:07.614Z",
+        "stoppedAt": "2026-11-28T22:44:10.049Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "result": {
+        "statusCode": 200,
+        "body": {
+          "status": "RUNTIME_OBSERVED",
+          "scope": {
+            "packageId": "tg_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+            "revision": 8,
+            "eventId": "evt_0d1fd084af2bd18a3415968157cf20385b7f45bc970421ac"
+          },
+          "observedAt": "2026-11-28T22:44:09.521Z",
+          "versionsMatch": true,
+          "noActiveN8nWriters": true,
+          "executionPages": [
+            {
+              "status": "running",
+              "complete": true,
+              "executions": []
+            },
+            {
+              "status": "waiting",
+              "complete": true,
+              "executions": []
+            },
+            {
+              "status": "new",
+              "complete": true,
+              "executions": []
+            }
+          ],
+          "authorizesRecovery": false,
+          "motorTerminationVerified": false,
+          "workflows": [
+            {
+              "id": "bnzVMNkZuGO1GQCZ",
+              "activeVersionId": "9f020070-25b3-45fd-9c13-784ea9d3466f",
+              "nodeCount": 214
+            },
+            {
+              "id": "Mt7ts2EGPbyaTC2o",
+              "activeVersionId": "04ea731f-181c-47e0-9794-2e922aca40b9",
+              "nodeCount": 66
+            },
+            {
+              "id": "4o7K5TmKc7joScqB",
+              "activeVersionId": "76d0a895-a53f-4c7d-b2e0-8e1a31438e81",
+              "nodeCount": 287
+            },
+            {
+              "id": "C4hk6fQQomueYC8f",
+              "activeVersionId": "1eca0334-b3af-45d9-ac80-341e99a09faa",
+              "nodeCount": 10
+            },
+            {
+              "id": "qBmLf0DmcMSfuWvm",
+              "activeVersionId": "355d529f-8bd6-4f58-8ba4-4cd19d8ac658",
+              "nodeCount": 10
+            },
+            {
+              "id": "lgh8mpDLuJHTVCKk",
+              "activeVersionId": "130b5033-3389-40dc-bd5c-0d8e47529a8c",
+              "nodeCount": 312
+            }
+          ]
+        }
+      }
+    },
+    "queue": {
+      "execution": {
+        "id": "106419",
+        "workflowId": "5CVS0VFjjSGv075b",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-28T22:44:08.944Z",
+        "stoppedAt": "2026-11-28T22:44:09.120Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "result": {
+        "status": "EVENTS_STATUS",
+        "subscriptions": [
+          {
+            "state": "ACTIVE",
+            "count": 1
+          },
+          {
+            "state": "STOPPED",
+            "count": 10
+          }
+        ],
+        "deliveries": [
+          {
+            "state": "SENT",
+            "count": 396
+          }
+        ],
+        "activeUnexpiredSubscriptions": 1,
+        "backlog": {
+          "status": "UNCLAIMED_DELIVERY_BACKLOG",
+          "missingDeliveries": 0
+        }
+      }
+    },
+    "legacy_private_reader": {
+      "status": "PACKAGE_FOUND",
+      "packageId": "tg_bda4884bea6eb34bb05bd8368f90d597be1570a8",
+      "revision": 11,
+      "items": 6,
+      "publisher_result": "WRITER_RESULT_CONFIRMED"
+    },
+    "diagnostic_utility_restored": true
+  },
+  "limits": [
+    "New Motor Telegram CREATE submissions require four valid classifications, including LITERAL; existing manual form scope is unchanged.",
+    "Historical captures retain their original bytes/hashes and use existing explicit category fallback when data is absent.",
+    "Production verification used live catalog GETs/native fixture QA and read-only service checks; no fabricated Telegram input, event, request, receipt or writer capability.",
+    "No existing package or publication was rewritten, replayed or reclassified by this release."
+  ]
+}
