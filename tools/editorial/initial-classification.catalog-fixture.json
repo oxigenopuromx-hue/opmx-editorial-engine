@@ -1,0 +1,683 @@
+{
+  "OPURO": {
+    "status": 200,
+    "site": "OPURO",
+    "page": 1,
+    "totalPages": 1,
+    "body": [
+      {
+        "id": 1,
+        "name": "Uncategorized",
+        "slug": "uncategorized",
+        "parent": 0
+      },
+      {
+        "id": 3,
+        "name": "Política",
+        "slug": "politica",
+        "parent": 0
+      },
+      {
+        "id": 4,
+        "name": "Noticias",
+        "slug": "noticias",
+        "parent": 0
+      },
+      {
+        "id": 5,
+        "name": "Tecnología",
+        "slug": "tecnologia",
+        "parent": 0
+      },
+      {
+        "id": 21,
+        "name": "Deporte",
+        "slug": "deporte",
+        "parent": 0
+      },
+      {
+        "id": 28,
+        "name": "Economía",
+        "slug": "economia",
+        "parent": 0
+      },
+      {
+        "id": 29,
+        "name": "Plan México",
+        "slug": "plan-mexico",
+        "parent": 0
+      },
+      {
+        "id": 30,
+        "name": "Innovación",
+        "slug": "innovacion",
+        "parent": 0
+      },
+      {
+        "id": 31,
+        "name": "Comercio Internacional",
+        "slug": "comercio-internacional",
+        "parent": 0
+      },
+      {
+        "id": 32,
+        "name": "Opinión",
+        "slug": "opinion",
+        "parent": 0
+      },
+      {
+        "id": 33,
+        "name": "Salud",
+        "slug": "salud",
+        "parent": 4
+      },
+      {
+        "id": 34,
+        "name": "Vivienda",
+        "slug": "vivienda",
+        "parent": 4
+      },
+      {
+        "id": 35,
+        "name": "Agua",
+        "slug": "agua",
+        "parent": 4
+      },
+      {
+        "id": 36,
+        "name": "Seguridad",
+        "slug": "seguridad",
+        "parent": 4
+      },
+      {
+        "id": 37,
+        "name": "Democracia en México",
+        "slug": "democracia-en-mexico",
+        "parent": 4
+      },
+      {
+        "id": 38,
+        "name": "Sustentabilidad",
+        "slug": "sustentabilidad",
+        "parent": 30
+      },
+      {
+        "id": 39,
+        "name": "Turismo",
+        "slug": "turismo",
+        "parent": 0
+      },
+      {
+        "id": 40,
+        "name": "Ciencia",
+        "slug": "ciencia",
+        "parent": 30
+      },
+      {
+        "id": 41,
+        "name": "IA",
+        "slug": "ia",
+        "parent": 30
+      },
+      {
+        "id": 42,
+        "name": "Infraestructura",
+        "slug": "infraestructura",
+        "parent": 4
+      },
+      {
+        "id": 43,
+        "name": "Deporte",
+        "slug": "deporte-noticias",
+        "parent": 4
+      },
+      {
+        "id": 44,
+        "name": "Educación",
+        "slug": "educacion",
+        "parent": 4
+      },
+      {
+        "id": 45,
+        "name": "Energia",
+        "slug": "energia",
+        "parent": 4
+      },
+      {
+        "id": 46,
+        "name": "Cooperación internacional",
+        "slug": "cooperacion-internacional",
+        "parent": 0
+      },
+      {
+        "id": 47,
+        "name": "TMEC",
+        "slug": "tmec",
+        "parent": 0
+      },
+      {
+        "id": 48,
+        "name": "Respira SoberanÍA",
+        "slug": "soberania",
+        "parent": 0
+      },
+      {
+        "id": 49,
+        "name": "Geopolítica",
+        "slug": "geopolitica",
+        "parent": 0
+      },
+      {
+        "id": 50,
+        "name": "Derechos Laborales y Justicia Social",
+        "slug": "derechos-laborales-y-justicia-social",
+        "parent": 0
+      },
+      {
+        "id": 51,
+        "name": "Medio ambiente",
+        "slug": "medio-ambiente",
+        "parent": 0
+      },
+      {
+        "id": 52,
+        "name": "Cultura",
+        "slug": "cultura",
+        "parent": 0
+      },
+      {
+        "id": 53,
+        "name": "TLCUEM",
+        "slug": "tlcuem",
+        "parent": 0
+      },
+      {
+        "id": 54,
+        "name": "Internacional",
+        "slug": "internacional",
+        "parent": 0
+      },
+      {
+        "id": 55,
+        "name": "Arbitraje Internacional",
+        "slug": "arbitraje-internacional",
+        "parent": 0
+      },
+      {
+        "id": 56,
+        "name": "Política Internacional",
+        "slug": "politica-internacional",
+        "parent": 0
+      },
+      {
+        "id": 57,
+        "name": "Pueblos Originarios",
+        "slug": "pueblos-originarios",
+        "parent": 0
+      },
+      {
+        "id": 58,
+        "name": "Estados",
+        "slug": "estados",
+        "parent": 0
+      },
+      {
+        "id": 59,
+        "name": "Nuevo León",
+        "slug": "nuevo-leon",
+        "parent": 58
+      },
+      {
+        "id": 60,
+        "name": "Baja California Sur",
+        "slug": "baja-california-sur-estados",
+        "parent": 58
+      },
+      {
+        "id": 61,
+        "name": "Hidalgo",
+        "slug": "hidalgo",
+        "parent": 58
+      },
+      {
+        "id": 62,
+        "name": "Baja California",
+        "slug": "baja-california-estados",
+        "parent": 58
+      },
+      {
+        "id": 63,
+        "name": "Guerrero",
+        "slug": "guerrero",
+        "parent": 58
+      },
+      {
+        "id": 64,
+        "name": "Querétaro",
+        "slug": "queretaro",
+        "parent": 58
+      },
+      {
+        "id": 65,
+        "name": "Tamaulipas",
+        "slug": "tamaulipas",
+        "parent": 58
+      },
+      {
+        "id": 66,
+        "name": "Derechos Humanos",
+        "slug": "derechos-humanos",
+        "parent": 0
+      },
+      {
+        "id": 67,
+        "name": "CDMX",
+        "slug": "cdmx",
+        "parent": 58
+      },
+      {
+        "id": 68,
+        "name": "Justicia",
+        "slug": "justicia",
+        "parent": 0
+      },
+      {
+        "id": 69,
+        "name": "Chiapas",
+        "slug": "chiapas",
+        "parent": 58
+      },
+      {
+        "id": 70,
+        "name": "Sinaloa",
+        "slug": "sinaloa",
+        "parent": 58
+      },
+      {
+        "id": 71,
+        "name": "Congreso",
+        "slug": "congreso",
+        "parent": 0
+      },
+      {
+        "id": 1193,
+        "name": "Videojuegos",
+        "slug": "videojuegos",
+        "parent": 0
+      },
+      {
+        "id": 1461,
+        "name": "Gastronomía",
+        "slug": "gastronomia",
+        "parent": 0
+      },
+      {
+        "id": 1462,
+        "name": "Oaxaca",
+        "slug": "oaxaca",
+        "parent": 58
+      },
+      {
+        "id": 1463,
+        "name": "Puebla",
+        "slug": "puebla",
+        "parent": 58
+      }
+    ]
+  },
+  "OPOL": {
+    "status": 200,
+    "site": "OPOL",
+    "page": 1,
+    "totalPages": 1,
+    "body": [
+      {
+        "id": 1,
+        "name": "Uncategorized",
+        "slug": "uncategorized",
+        "parent": 0
+      },
+      {
+        "id": 2,
+        "name": "POLÍTICA",
+        "slug": "politica",
+        "parent": 0
+      },
+      {
+        "id": 3,
+        "name": "GOBIERNO",
+        "slug": "gobierno",
+        "parent": 0
+      },
+      {
+        "id": 4,
+        "name": "CONGRESO",
+        "slug": "congreso",
+        "parent": 0
+      },
+      {
+        "id": 5,
+        "name": "JUSTICIA",
+        "slug": "justicia",
+        "parent": 0
+      },
+      {
+        "id": 6,
+        "name": "CULTURA",
+        "slug": "cultura",
+        "parent": 0
+      },
+      {
+        "id": 7,
+        "name": "DEPORTES",
+        "slug": "deportes",
+        "parent": 0
+      },
+      {
+        "id": 8,
+        "name": "ECONOMÍA",
+        "slug": "economia",
+        "parent": 0
+      },
+      {
+        "id": 9,
+        "name": "MEGALÓPOLIS",
+        "slug": "megalopolis",
+        "parent": 0
+      },
+      {
+        "id": 10,
+        "name": "ESTADOS",
+        "slug": "estados",
+        "parent": 0
+      },
+      {
+        "id": 11,
+        "name": "INTERNACIONAL",
+        "slug": "internacional",
+        "parent": 0
+      },
+      {
+        "id": 12,
+        "name": "OPINIÓN",
+        "slug": "opinion",
+        "parent": 0
+      },
+      {
+        "id": 13,
+        "name": "DIPUTADOS",
+        "slug": "diputados",
+        "parent": 4
+      },
+      {
+        "id": 14,
+        "name": "SENADORES",
+        "slug": "senadores",
+        "parent": 4
+      },
+      {
+        "id": 32,
+        "name": "TURISMO",
+        "slug": "turismo",
+        "parent": 0
+      },
+      {
+        "id": 180,
+        "name": "CIENCIA",
+        "slug": "ciencia",
+        "parent": 0
+      },
+      {
+        "id": 181,
+        "name": "TECNOLOGÍA",
+        "slug": "tecnologia",
+        "parent": 0
+      },
+      {
+        "id": 182,
+        "name": "MEDIO AMBIENTE",
+        "slug": "ambiente",
+        "parent": 0
+      },
+      {
+        "id": 326,
+        "name": "BAJA CALIFORNIA",
+        "slug": "baja-california",
+        "parent": 10
+      },
+      {
+        "id": 327,
+        "name": "EDUCACIÓN",
+        "slug": "educacion",
+        "parent": 0
+      },
+      {
+        "id": 1731,
+        "name": "GUERRERO",
+        "slug": "guerrero",
+        "parent": 10
+      }
+    ]
+  },
+  "LIBERAL": {
+    "status": 200,
+    "site": "LIBERAL",
+    "page": 1,
+    "totalPages": 1,
+    "body": [
+      {
+        "id": 1,
+        "name": "Uncategorized",
+        "slug": "uncategorized",
+        "parent": 0
+      },
+      {
+        "id": 2,
+        "name": "Política",
+        "slug": "politica",
+        "parent": 0
+      },
+      {
+        "id": 3,
+        "name": "Economía",
+        "slug": "economia",
+        "parent": 0
+      },
+      {
+        "id": 4,
+        "name": "Internacional",
+        "slug": "internacional",
+        "parent": 0
+      },
+      {
+        "id": 5,
+        "name": "Deportes",
+        "slug": "deportes",
+        "parent": 0
+      },
+      {
+        "id": 6,
+        "name": "Sociedad",
+        "slug": "sociedad",
+        "parent": 0
+      },
+      {
+        "id": 7,
+        "name": "Seguridad",
+        "slug": "seguridad",
+        "parent": 0
+      },
+      {
+        "id": 8,
+        "name": "Estados",
+        "slug": "estados",
+        "parent": 0
+      },
+      {
+        "id": 9,
+        "name": "Cultura",
+        "slug": "cultura",
+        "parent": 0
+      },
+      {
+        "id": 10,
+        "name": "Opinión",
+        "slug": "opinion",
+        "parent": 0
+      }
+    ]
+  },
+  "HORIZONTE": {
+    "status": 200,
+    "site": "HORIZONTE",
+    "page": 1,
+    "totalPages": 1,
+    "catalog": {
+      "category": [
+        {
+          "id": 32,
+          "slug": "cultura-e-identidad",
+          "name": "Cultura e Identidad"
+        },
+        {
+          "id": 29,
+          "slug": "economia",
+          "name": "Economía"
+        },
+        {
+          "id": 31,
+          "slug": "horizonte-verde",
+          "name": "Horizonte Verde"
+        },
+        {
+          "id": 28,
+          "slug": "politica",
+          "name": "Política"
+        },
+        {
+          "id": 1,
+          "slug": "sin-categoria",
+          "name": "Sin categoría"
+        },
+        {
+          "id": 30,
+          "slug": "sociedad-y-derechos",
+          "name": "Sociedad y Derechos"
+        }
+      ],
+      "ehc_region": [
+        {
+          "id": 2,
+          "slug": "bcs",
+          "name": "Baja California Sur"
+        },
+        {
+          "id": 3,
+          "slug": "mexico",
+          "name": "México"
+        },
+        {
+          "id": 4,
+          "slug": "mundo",
+          "name": "Mundo"
+        }
+      ],
+      "ehc_municipality": [
+        {
+          "id": 7,
+          "slug": "comondu",
+          "name": "Comondú"
+        },
+        {
+          "id": 5,
+          "slug": "la-paz",
+          "name": "La Paz"
+        },
+        {
+          "id": 8,
+          "slug": "loreto",
+          "name": "Loreto"
+        },
+        {
+          "id": 6,
+          "slug": "los-cabos",
+          "name": "Los Cabos"
+        },
+        {
+          "id": 9,
+          "slug": "mulege",
+          "name": "Mulegé"
+        }
+      ],
+      "ehc_topic": [
+        {
+          "id": 14,
+          "slug": "cultura-e-identidad",
+          "name": "Cultura e Identidad"
+        },
+        {
+          "id": 11,
+          "slug": "economia",
+          "name": "Economía"
+        },
+        {
+          "id": 13,
+          "slug": "horizonte-verde",
+          "name": "Horizonte Verde"
+        },
+        {
+          "id": 10,
+          "slug": "politica",
+          "name": "Política"
+        },
+        {
+          "id": 12,
+          "slug": "sociedad-y-derechos",
+          "name": "Sociedad y Derechos"
+        }
+      ]
+    },
+    "editorialClassification": {
+      "schemaVersion": 1,
+      "items": [
+        {
+          "slug": "politica",
+          "name": "Política",
+          "categoryId": 28,
+          "topicId": 10
+        },
+        {
+          "slug": "economia",
+          "name": "Economía",
+          "categoryId": 29,
+          "topicId": 11
+        },
+        {
+          "slug": "sociedad-y-derechos",
+          "name": "Sociedad y Derechos",
+          "categoryId": 30,
+          "topicId": 12
+        },
+        {
+          "slug": "horizonte-verde",
+          "name": "Horizonte Verde",
+          "categoryId": 31,
+          "topicId": 13
+        },
+        {
+          "slug": "cultura-e-identidad",
+          "name": "Cultura e Identidad",
+          "categoryId": 32,
+          "topicId": 14
+        }
+      ]
+    },
+    "editorialSlugs": [
+      "politica",
+      "economia",
+      "sociedad-y-derechos",
+      "horizonte-verde",
+      "cultura-e-identidad"
+    ]
+  }
+}

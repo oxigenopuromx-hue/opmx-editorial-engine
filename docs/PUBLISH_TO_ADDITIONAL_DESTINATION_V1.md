@@ -63,3 +63,7 @@ No hay un Motor nuevo ni otro consumidor de eventos. El mismo Motor permanece ha
 Código: https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/25
 Corrección del enlace en el intérprete nativo: https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/26
 Aceptación: [evidencia del release](operations/issue55-additional-publication-20261126/acceptance.md).
+
+## Clasificación conservada desde la generación inicial
+
+Las nuevas notas del Motor Telegram guardan las clasificaciones de los cuatro medios mediante docs/INITIAL_FOUR_SITE_CLASSIFICATION_V1.md. Publicar posteriormente en Horizonte reutiliza categoría, región, municipio y tipo; sólo pide otra selección si faltan datos históricos, cambia el catálogo o existe una ambigüedad real. La clasificación no modifica los destinos autorizados ni evita la confirmación adicional.
