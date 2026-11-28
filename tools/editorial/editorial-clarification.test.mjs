@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {findExactRepeatedText,applyManifestEditorialClarification as apply} from './editorial-clarification.mjs';
+const single='Título\nSubtítulo\nFirma\nPrimer párrafo.\nSegundo párrafo.\n',source=single+single+'Fuente única.',bytes=Buffer.from(source),plan=findExactRepeatedText(source),id='ti_'+'a'.repeat(40),pkg='tg_'+'b'.repeat(40);
+const proof={schema:'opmx.admin-editorial-clarification.v1',source:'GUARD_ADMIN_TELEGRAM_CONTROL',confirmed:true,action:'DEDUPLICATE_EXACT_TEXT_BLOCK',package_id:pkg,current_revision:8,item_id:id,original_sha256:plan.originalSha256,canonical_sha256:plan.canonicalSha256,remove_start_utf16:plan.removeStartUtf16,remove_end_utf16:plan.removeEndUtf16};
+const manifest=()=>({package_id:pkg,revision:8,items:[{item_id:id,kind:'TEXT',text_bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')}],editorial_clarifications:[{...proof}]});
+test('keeps one complete editorial block, original bytes and unique source',()=>{assert.equal(apply(manifest(),{authorized:true,content_mode:'EDITORIAL'},id,bytes),single+'Fuente única.');assert.equal(bytes.toString(),source)});
+test('preserves unclarified sources',()=>{const m=manifest();delete m.editorial_clarifications;assert.equal(apply(m,{authorized:true,content_mode:'EDITORIAL'},id,bytes),source)});
+test('literal or unauthorized policy cannot transform text',()=>{for(const p of [{authorized:true,content_mode:'LITERAL'},{authorized:false,content_mode:'EDITORIAL'}])assert.throws(()=>apply(manifest(),p,id,bytes))});
+test('revised package or forged hash/range cannot reuse proof',()=>{for(const field of ['package_id','current_revision','original_sha256','canonical_sha256','remove_end_utf16']){const m=manifest();m.editorial_clarifications[0][field]=typeof proof[field]==='number'?proof[field]+1:'bad';assert.throws(()=>apply(m,{authorized:true,content_mode:'EDITORIAL'},id,bytes))}});
+test('different original bytes and repeated proofs fail closed',()=>{assert.throws(()=>apply(manifest(),{authorized:true,content_mode:'EDITORIAL'},id,Buffer.from('changed')));const m=manifest();m.editorial_clarifications.push({...proof});assert.throws(()=>apply(m,{authorized:true,content_mode:'EDITORIAL'},id,bytes))});
+test('ambiguous/nonrepeated text never proposes deduplication',()=>{assert.equal(findExactRepeatedText(single),null);assert.equal(findExactRepeatedText(single+single+single),null)});

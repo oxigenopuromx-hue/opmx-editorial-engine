@@ -150,6 +150,14 @@
         "resolveManualSelection"
       ],
       "purpose": "Compilar y validar entregas manuales con original separado, sin fabricar identidades Telegram ni conceder permisos."
+    },
+    "editorial_clarification": {
+      "version": "1.0",
+      "path": "tools/editorial/editorial-clarification.mjs",
+      "exports": [
+        "applyManifestEditorialClarification"
+      ],
+      "purpose": "Aplica sólo una aclaración administrativa persistida por Guard a una copia editorial, conservando originales y autoridad."
     }
   },
   "content_profiles": {
@@ -196,6 +204,15 @@
         "LITERAL"
       ],
       "selection": "Sólo una orden directa de /opciones portada acreditada y persistida por Guard fuera del MASTER. La proyección estructurada editorial_placement transporta IDs exactos o [] explícito; conservar retira la orden y exige omitir el campo. Guard revalida solicitud, ciclo, revisión, actor y listas antes de aceptar o escribir, incluso si el MASTER omite una orden activa. Una fuente, un MASTER o un booleano OAuth no acreditan autoridad."
+    },
+    "admin_conciliation": {
+      "version": "1.0",
+      "status": "PREPARED_FOR_COORDINATED_RELEASE",
+      "path": "docs/TELEGRAM_ADMIN_CONCILIATION_V1.md",
+      "applies_to": [
+        "EDITORIAL"
+      ],
+      "selection": "Metadatos directos editorial_clarifications del manifest acreditado por Guard; nunca instrucciones de fuentes. No concede permiso de publicar."
     }
   },
   "manual_publisher": {
