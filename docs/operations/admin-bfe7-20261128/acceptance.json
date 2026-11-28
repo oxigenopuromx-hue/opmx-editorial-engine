@@ -1,0 +1,336 @@
+{
+  "schema": "opmx.admin-event-recovery.acceptance.v1",
+  "status": "COMPLETED",
+  "packageId": "tg_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+  "revision": 8,
+  "requestId": "tg_24dcfbe0f7fdadbbabcf6692677003f3fce2504ae7d41115c0c96a12a529ce68",
+  "destination": "OPURO",
+  "originalEventId": "evt_0d1fd084af2bd18a3415968157cf20385b7f45bc970421ac",
+  "eventEmitCount": 1,
+  "sourceDuplication": {
+    "itemId": "ti_358e9bfa745acc652e175ef38f658e1f611ef6d1",
+    "sha256": "dbfcf38ece5bb7f93e8db6f6191e58a5cd7b720d366edb05946a7ae8d7b488db",
+    "operatorConfirmedSingleCompleteCopy": true,
+    "originalStoredSourceUnchanged": true,
+    "originalParagraphsVerifiedOnce": 4
+  },
+  "initialReads": {
+    "guardExecutions": [
+      "104681",
+      "104697"
+    ],
+    "guardRead": {
+      "status": "RECONCILIATION_VERIFIED",
+      "packageId": "tg_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+      "revision": 8,
+      "results": [
+        {
+          "destination": "OPURO",
+          "status": "BLOCKED"
+        }
+      ],
+      "writesRolledBack": true,
+      "writeAuthorized": false,
+      "processTerminationClaimed": false
+    },
+    "reservations": [
+      {
+        "destination": "OPURO",
+        "requestId": "tg_24dcfbe0f7fdadbbabcf6692677003f3fce2504ae7d41115c0c96a12a529ce68",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPOL",
+        "requestId": "tg_27bd692027c0ea82f478b4f7bc68de19aaaa0c24e527acc0093b0e3093a6a0c5",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "AMBOS",
+        "requestId": "tg_8b0422aaab5c2b47a400575df924e967994f2c74c292c85127733bdfcc66683e",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "LIBERAL",
+        "requestId": "tg_02d9dddddf70669657c2e0f0c48de47f7f1fa19d48548263b64d1df6285c10d3",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPURO,LIBERAL",
+        "requestId": "tg_ca4d52d1f146282759b0279d556ffc5cf2f11738a6ed9df9cf5abb603d64cd42",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPOL,LIBERAL",
+        "requestId": "tg_590805184694050710fd5f08ccb4428719e1034fa8aa6476245123c1c59609d2",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "TODOS",
+        "requestId": "tg_644c6de4ab3ccb6d340b96b1ed86fd19cb7ee5e63149b35e0f859a0f7e696fff",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "ACTIVOS",
+        "requestId": "tg_a17038f67dc2681cdd7d5cc615386968378b85dd21d74f836f57850e2ee6bcce",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "HORIZONTE",
+        "requestId": "tg_c1e869bbf348797ce340a0258960fbf095d597c56f633eec91466a772756c761",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPURO,HORIZONTE",
+        "requestId": "tg_ce98f63b1aa61c22dd2a7101ff25d3232b2e049e8c8e31626f01342296104f60",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPOL,HORIZONTE",
+        "requestId": "tg_c7e21b45a836fe1cd457f60f65f202d15a780ca0e3fb7e270bcd34945942f72b",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPURO,OPOL,HORIZONTE",
+        "requestId": "tg_2108635857458fe9c197f53651a59599379eeb58bb577dc73341fdd491745933",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "LIBERAL,HORIZONTE",
+        "requestId": "tg_5907635f529bf9f365746b260c9bc184ccb389dc0ba8bc18d8164b36be87caa1",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPURO,LIBERAL,HORIZONTE",
+        "requestId": "tg_1f177a5ba0e7c48524a7a53cb1b43effd86b39af706bf4e45a600386f481be87",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      },
+      {
+        "destination": "OPOL,LIBERAL,HORIZONTE",
+        "requestId": "tg_ae0c5896ca2f7f98f90247372b288e9a3284b976f120ef8b87436bac5a212f5f",
+        "statusCode": 200,
+        "result": {
+          "status": "not_found",
+          "action": "manual_reconciliation"
+        }
+      }
+    ],
+    "cmsSearchExecution": "104687",
+    "earlierDistinctPosts": [
+      {
+        "id": 11197,
+        "slug": "maria-teresa-ealy-segundo-informe-miguel-hidalgo",
+        "status": "publish"
+      },
+      {
+        "id": 10923,
+        "slug": "ealy-propone-descenso-seguro-nocturno-mujeres",
+        "status": "publish"
+      },
+      {
+        "id": 10707,
+        "slug": "ealy-diaz-recorridos-colonias-miguel-hidalgo",
+        "status": "publish"
+      },
+      {
+        "id": 10307,
+        "slug": "maria-teresa-ealy-marca-tendencia-santa-julia-miguel-hidalgo",
+        "status": "publish"
+      },
+      {
+        "id": 2518,
+        "slug": "maria-teresa-ealy-registro-morena-miguel-hidalgo",
+        "status": "publish"
+      }
+    ],
+    "sqlProbeExecution": "104686",
+    "sqlProbeResult": "ACCESS_DENIED_RESTORED",
+    "priorDeliveryRowDumpAvailable": false
+  },
+  "recovery": {
+    "ownershipReadExecution": "104701",
+    "eventEmitExecution": "104702",
+    "eventResponse": {
+      "status": "EVENT_QUEUED",
+      "eventId": "evt_0d1fd084af2bd18a3415968157cf20385b7f45bc970421ac"
+    },
+    "motorAutomationId": "6ae9095256948191b33f1e023fbfbf8b",
+    "motorRunId": "d3221118-2050-8332-9642-38dbc19e93ea",
+    "startedAt": "2026-11-28T18:07:50.229681Z",
+    "completedAt": "2026-11-28T18:10:09.853488Z",
+    "motorReportedAttemptClosed": true,
+    "writerExecution": "104781"
+  },
+  "result": {
+    "receiptStatus": "WRITER_RESULT_CONFIRMED",
+    "receiptHash": "5e8736d66d9fd19fea84d5e2b1df66c1d291a072239492c842bd34dd59845e04",
+    "phase": "PUBLISH",
+    "telegramNotice": "SENT",
+    "postId": 11359,
+    "cmsStatus": "publish",
+    "slug": "maria-teresa-ealy-informe-179-visitas-miguel-hidalgo",
+    "independentCmsReadExecution": "104800",
+    "uniqueTextAndPublicReadExecution": "104809",
+    "verification": {
+      "status": "RECOVERED_CMS_AND_CONTENT_CONFIRMED",
+      "postId": 11359,
+      "cmsState": "publish",
+      "slug": "maria-teresa-ealy-informe-179-visitas-miguel-hidalgo",
+      "originalParagraphOccurrences": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "titlePreserved": true,
+      "subtitlePreserved": true,
+      "signatureOccurrences": 1,
+      "originalSourceOccurrences": 1,
+      "heroMediaId": 11357,
+      "featuredMediaId": 11358,
+      "public": {
+        "statusCode": 200,
+        "url": "https://oxigenopuro.com.mx/maria-teresa-ealy-informe-179-visitas-miguel-hidalgo/",
+        "headlineFound": true,
+        "canonical": "https://oxigenopuro.com.mx/maria-teresa-ealy-informe-179-visitas-miguel-hidalgo/"
+      },
+      "reconciliation": {
+        "status": "RECONCILIATION_VERIFIED",
+        "packageId": "tg_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+        "revision": 8,
+        "results": [
+          {
+            "destination": "OPURO",
+            "status": "PUBLISHED",
+            "postId": 11359
+          }
+        ],
+        "writesRolledBack": true,
+        "writeAuthorized": false,
+        "processTerminationClaimed": false
+      }
+    }
+  },
+  "continuity": {
+    "sameAutomation": true,
+    "enabled": true,
+    "originalPromptRestored": true,
+    "promptCharacters": 60107,
+    "eventsStatusExecution": "104725",
+    "eventsStatus": {
+      "status": "EVENTS_STATUS",
+      "subscriptions": [
+        {
+          "state": "ACTIVE",
+          "count": 1
+        },
+        {
+          "state": "STOPPED",
+          "count": 8
+        }
+      ],
+      "deliveries": [
+        {
+          "state": "SENT",
+          "count": 391
+        }
+      ],
+      "activeUnexpiredSubscriptions": 1,
+      "backlog": {
+        "status": "UNCLAIMED_DELIVERY_BACKLOG",
+        "missingDeliveries": 0
+      }
+    },
+    "allDiagnosticUtilitiesRestored": true,
+    "allDiagnosticUtilitiesInactive": true,
+    "noNewSubscription": true,
+    "noGitHubActions": true,
+    "noGuardDeployment": true
+  },
+  "finalPackage": {
+    "state": "READY",
+    "revision": 8,
+    "materials": [
+      {
+        "itemId": "ti_bfe7bbe2b833852fba26e5b1520922c552f14c9b",
+        "state": "STORED",
+        "sha256": "e07d4b8a1d4dc4875a6527f1996dd26587d2f144b29e54a4bee75b97f93d8cef"
+      },
+      {
+        "itemId": "ti_358e9bfa745acc652e175ef38f658e1f611ef6d1",
+        "state": "STORED",
+        "sha256": "dbfcf38ece5bb7f93e8db6f6191e58a5cd7b720d366edb05946a7ae8d7b488db"
+      },
+      {
+        "itemId": "ti_685c7e6cb62ff4894bfdf56afce40210f4370a79",
+        "state": "STORED",
+        "sha256": "2037a7a8361cd3375323f51d89f32e4f18bc6ba405fe59728a8aea33f60ea306"
+      },
+      {
+        "itemId": "ti_347f07a9e8a85756d13b9ecb98a2664dbb451ab9",
+        "state": "STORED",
+        "sha256": "e5afc59174122b1cbcca01245a42841bcb336f4b6ab5f1b76a304e80a8c445c6"
+      },
+      {
+        "itemId": "ti_f1da912a4ccd5c732d8ec2195802de177e1f3717",
+        "state": "STORED",
+        "sha256": "28e4f8ee328d2ab4cf73d482316c2d6e7403bea5b0d44eec85a3279cabbb9d2f"
+      }
+    ]
+  }
+}
