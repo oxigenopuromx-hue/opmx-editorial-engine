@@ -1,0 +1,1377 @@
+{
+  "schema": "opmx.historical-cms-publication-audit.v1",
+  "date": "2026-11-28",
+  "observed_at": "2026-11-28T19:35:17.193Z",
+  "status": "READ_ONLY_RECONCILIATION_COMPLETED",
+  "user_rule": "Count an article as published when at least one requested platform has status publish, including incomplete cross-publication or drafts in other CMS. Do not publish missing destinations.",
+  "summary": {
+    "blocked_attempts_inspected": 12,
+    "distinct_articles": 8,
+    "already_published_articles": 5,
+    "blocked_attempts_corresponding_to_published_articles": 8,
+    "articles_with_no_publication_located": 3,
+    "empty_control_only_packages": 1,
+    "additional_samuel_article_published": true
+  },
+  "groups": [
+    {
+      "key": "frank-bots",
+      "title": "OPMx Data Lab: bots en publicaciones sobre Frank Aguirre",
+      "packages": [
+        "tg_609b7b9e8e140bed23af12dab19f404f7dca981c"
+      ],
+      "classification": "NO_PUBLICATION_LOCATED",
+      "posts": []
+    },
+    {
+      "key": "zimapan-sede",
+      "title": "Sede de policía, bomberos y Protección Civil en Zimapán",
+      "packages": [
+        "tg_b2a868f25c2c395591d744e1b0bda5fbbf334c4c"
+      ],
+      "classification": "NO_PUBLICATION_LOCATED",
+      "posts": []
+    },
+    {
+      "key": "beatriz-registro",
+      "title": "Registro de Beatriz Mojica para Guerrero",
+      "packages": [
+        "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+        "tg_0409f79e7925ad388d432c4dd44ea3b83f472c81"
+      ],
+      "classification": "COUNTED_AS_PUBLISHED",
+      "posts": [
+        {
+          "site": "OPURO",
+          "id": 11100,
+          "status": "publish",
+          "slug": "beatriz-mojica-registro-morena-gubernatura-guerrero",
+          "title": "Beatriz Mojica solicita registro por Guerrero",
+          "date": "2026-11-24T00:35:09",
+          "modified": "2026-11-24T00:35:09",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/beatriz-mojica-registro-morena-gubernatura-guerrero/"
+        },
+        {
+          "site": "OPOL",
+          "id": 4048,
+          "status": "publish",
+          "slug": "beatriz-mojica-registro-morena-gubernatura-guerrero",
+          "title": "Beatriz Mojica solicita registro por Guerrero",
+          "date": "2026-11-24T00:35:10",
+          "modified": "2026-11-24T00:35:10",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/politica/beatriz-mojica-registro-morena-gubernatura-guerrero/"
+        }
+      ]
+    },
+    {
+      "key": "empty-control-only",
+      "title": "Paquete sin contenido editorial",
+      "packages": [
+        "tg_612c58288290bb97bf29cd37d846ce03133d4b82"
+      ],
+      "classification": "EMPTY_CONTROL_ONLY",
+      "items": [
+        {
+          "item_id": "ti_612c58288290bb97bf29cd37d846ce03133d4b82",
+          "sha256": "014847b2373edbdc23db333863593ea7cd6f0ab13cc476db96387c1e8fc0109a",
+          "kind": "TEXT",
+          "bytes": 207
+        },
+        {
+          "item_id": "ti_69d2a5bc83efdcce5054b1d9a4905fb234b6de9e",
+          "sha256": "54fbf74f45fea58982d7883bfb1746d28b08c1d40a034f3125d9e9b6dfa90ed9",
+          "kind": "TEXT",
+          "bytes": 182
+        }
+      ],
+      "verified_controls": [
+        "/nuevo",
+        "/listo"
+      ],
+      "posts": []
+    },
+    {
+      "key": "trump-centros",
+      "title": "Trump: sanciones a centros de datos en el extranjero",
+      "packages": [
+        "tg_d8c87521d390c55ace62679ab57b9622e5a9ab69"
+      ],
+      "classification": "NO_PUBLICATION_LOCATED",
+      "posts": []
+    },
+    {
+      "key": "trump-nvidia",
+      "title": "Compras y ventas de acciones de Nvidia por Trump",
+      "packages": [
+        "tg_2ab1a4cdfb7b7652342ae8ce29ee062525214458",
+        "tg_46e19d117693aa3cb8061302920c38cee6a4300c"
+      ],
+      "classification": "COUNTED_AS_PUBLISHED",
+      "posts": [
+        {
+          "site": "OPURO",
+          "id": 10903,
+          "status": "publish",
+          "slug": "trump-compras-ventas-acciones-nvidia-septiembre-2026",
+          "title": "Trump compró y vendió acciones de Nvidia en septiembre",
+          "date": "2026-11-20T07:49:21",
+          "modified": "2026-11-20T07:49:21",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/trump-compras-ventas-acciones-nvidia-septiembre-2026/"
+        },
+        {
+          "site": "OPOL",
+          "id": 3906,
+          "status": "publish",
+          "slug": "trump-compras-ventas-acciones-nvidia-septiembre-2026",
+          "title": "Trump compró y vendió acciones de Nvidia en septiembre",
+          "date": "2026-11-20T07:49:23",
+          "modified": "2026-11-20T07:49:23",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/internacional/trump-compras-ventas-acciones-nvidia-septiembre-2026/"
+        }
+      ]
+    },
+    {
+      "key": "gta-vi",
+      "title": "Lanzamiento de GTA VI",
+      "packages": [
+        "tg_a340da1f201472cb0b3ee69adcb07be7137a4d16"
+      ],
+      "classification": "COUNTED_AS_PUBLISHED",
+      "posts": [
+        {
+          "site": "OPURO",
+          "id": 10816,
+          "status": "publish",
+          "slug": "gta-vi-lanzamiento-mundo-abierto-rockstar",
+          "title": "GTA VI llega con un mundo abierto de gran realismo",
+          "date": "2026-11-19T04:34:45",
+          "modified": "2026-11-19T04:34:45",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/gta-vi-lanzamiento-mundo-abierto-rockstar/"
+        }
+      ]
+    },
+    {
+      "key": "sheinbaum-australia",
+      "title": "Reunión de Sheinbaum y Albanese sobre inversión energética",
+      "packages": [
+        "tg_b5b8f781f4c768c7651ad28d2a36da536af56603"
+      ],
+      "classification": "COUNTED_AS_PUBLISHED",
+      "posts": [
+        {
+          "site": "OPURO",
+          "id": 10811,
+          "status": "publish",
+          "slug": "sheinbaum-albanese-australia-inversion-energetica-apec",
+          "title": "Sheinbaum y Albanese destacan inversión energética",
+          "date": "2026-11-19T04:27:51",
+          "modified": "2026-11-19T04:27:51",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/sheinbaum-albanese-australia-inversion-energetica-apec/"
+        },
+        {
+          "site": "OPOL",
+          "id": 3815,
+          "status": "publish",
+          "slug": "sheinbaum-albanese-australia-inversion-energetica-apec",
+          "title": "Sheinbaum y Albanese destacan inversión energética",
+          "date": "2026-11-19T04:27:53",
+          "modified": "2026-11-19T04:27:53",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/internacional/sheinbaum-albanese-australia-inversion-energetica-apec/"
+        },
+        {
+          "site": "LIBERAL",
+          "id": 501,
+          "status": "publish",
+          "slug": "sheinbaum-albanese-australia-inversion-energetica-apec",
+          "title": "Sheinbaum y Albanese destacan inversión energética",
+          "date": "2026-11-19T04:27:54",
+          "modified": "2026-11-19T04:27:54",
+          "cmsLink": "https://cms.elliberal.mx/sheinbaum-albanese-australia-inversion-energetica-apec/"
+        }
+      ]
+    },
+    {
+      "key": "presupuesto-2027",
+      "title": "Aprobación del Presupuesto 2027",
+      "packages": [
+        "tg_086014c198ded6762a2a826fb4018227a7388217",
+        "tg_610b4b8a5e787fa11d91961706a9450debb9dc44"
+      ],
+      "classification": "COUNTED_AS_PUBLISHED",
+      "posts": [
+        {
+          "site": "OPURO",
+          "id": 10438,
+          "status": "publish",
+          "slug": "diputados-aprueban-presupuesto-egresos-2027-ejecutivo",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-11T05:45:16",
+          "modified": "2026-11-11T05:45:16",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/diputados-aprueban-presupuesto-egresos-2027-ejecutivo/"
+        },
+        {
+          "site": "OPOL",
+          "id": 3477,
+          "status": "publish",
+          "slug": "diputados-aprueban-presupuesto-egresos-2027-ejecutivo",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-11T05:45:18",
+          "modified": "2026-11-11T05:45:18",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/congreso/diputados-aprueban-presupuesto-egresos-2027-ejecutivo/"
+        },
+        {
+          "site": "LIBERAL",
+          "id": 307,
+          "status": "publish",
+          "slug": "diputados-aprueban-presupuesto-egresos-2027-ejecutivo",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-11T05:45:19",
+          "modified": "2026-11-11T10:35:59",
+          "cmsLink": "https://cms.elliberal.mx/diputados-aprueban-presupuesto-egresos-2027-ejecutivo/"
+        },
+        {
+          "site": "HORIZONTE",
+          "id": 75,
+          "status": "draft",
+          "slug": "diputados-aprueban-presupuesto-2027",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-21T15:03:43",
+          "modified": "2026-11-21T15:03:43",
+          "cmsLink": "https://cms.horizontedecalifornia.mx/?p=75"
+        }
+      ]
+    }
+  ],
+  "additional_case": {
+    "key": "samuel-tecamac",
+    "title": "Samuel Hernández: trayectoria rumbo al 2027 en Tecámac",
+    "packages": [
+      "tg_ce1a4092162362c85c241d545b3bdd32c3e04beb"
+    ],
+    "classification": "COUNTED_AS_PUBLISHED_ADMINISTRATIVE_CLOSURE_PENDING",
+    "posts": [
+      {
+        "site": "OPOL",
+        "id": 4182,
+        "status": "publish",
+        "slug": "samuel-hernandez-trayectoria-tecamac-2027",
+        "title": "Samuel Hernández: trayectoria, capacidad y experiencia rumbo al 2027 en Tecámac.",
+        "date": "2026-11-26T16:37:12",
+        "modified": "2026-11-26T16:37:13",
+        "cmsLink": "https://cms.oxigenopolitico.com.mx/estados/samuel-hernandez-trayectoria-tecamac-2027/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "package_id": "tg_609b7b9e8e140bed23af12dab19f404f7dca981c",
+      "item_id": "ti_609b7b9e8e140bed23af12dab19f404f7dca981c",
+      "sha256": "cc74c5f71b64aba306f99d39df730501371fa2030e667a8aec2345959a63cce4",
+      "control": true
+    },
+    {
+      "package_id": "tg_609b7b9e8e140bed23af12dab19f404f7dca981c",
+      "item_id": "ti_acceadce0f0052c8746dadb72f8ebd06ac8eca47",
+      "sha256": "ebc94e6ff36ee8a34d84fba842fc36f7e3c4cbd381d72a6c8cd8df6d299e8c0e",
+      "control": false
+    },
+    {
+      "package_id": "tg_609b7b9e8e140bed23af12dab19f404f7dca981c",
+      "item_id": "ti_422d43884e8b348835596b3ef782dc301cd49a02",
+      "sha256": "fc5cafc66477c79ebd347307db9535137bd699bbcd0337e63f3ed7f3718c393b",
+      "control": true
+    },
+    {
+      "package_id": "tg_609b7b9e8e140bed23af12dab19f404f7dca981c",
+      "item_id": "ti_76acbfc6ba3e4314411c4fd89d31b182ab235478",
+      "sha256": "0434de784eca0b19563b897619992312c773c81ef2024370f37a640586544311",
+      "control": true
+    },
+    {
+      "package_id": "tg_b2a868f25c2c395591d744e1b0bda5fbbf334c4c",
+      "item_id": "ti_b2a868f25c2c395591d744e1b0bda5fbbf334c4c",
+      "sha256": "763552be44f16bc3039dc5b61c2a8827b3cbdb601d10dd4d2ecf23eecf035cd8",
+      "control": true
+    },
+    {
+      "package_id": "tg_b2a868f25c2c395591d744e1b0bda5fbbf334c4c",
+      "item_id": "ti_272fb91029e4b24c13175f8df6479d3005726066",
+      "sha256": "49ca1a3a3569b09d1b5ca809b2fc0a926c0720b40fa67655f404ab8841ca13f6",
+      "control": false
+    },
+    {
+      "package_id": "tg_b2a868f25c2c395591d744e1b0bda5fbbf334c4c",
+      "item_id": "ti_9359a280611660a7c86686ab38fd39e8b6121624",
+      "sha256": "8631245d36d57a9017241ad256bec41f0b8e8076a53f1de2f9b5f6aad6a99fb8",
+      "control": true
+    },
+    {
+      "package_id": "tg_b2a868f25c2c395591d744e1b0bda5fbbf334c4c",
+      "item_id": "ti_7a4a8beafb0cf62f97313977fe988b7b85fba1c0",
+      "sha256": "56df2b433bd7e74b4d6ba7b335b1489116a54fd605d3ca203e4ba340aef5fb30",
+      "control": true
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "sha256": "712e6368de37690777cc4a4e36b9d43451da4d98b858ad6077c966589cd5e733",
+      "control": true
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_9cb67cae515695589a93e9484392f49b194fff01",
+      "sha256": "333398266ad238be084bd1feae94f54fcc12b58c44a5ea953252c0229dec0e4c",
+      "control": false
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_7d8bd8fb9485030c3e1b6a0798a57e69a61bf4ce",
+      "sha256": "c47c1f2f42d189d285f526d8fac40b18abe12b4c58b65a32d4de23f2aef95671",
+      "control": true
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_581c42ffb02f6fe1b2f4078a2f564c20316ce924",
+      "sha256": "c1e0adfdf4bb3a4486fd1e0b14d33e0137f7629e826cec6b435a21a631fe209f",
+      "control": true
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_221f84e21c8c42426fa8244d2cd4bfc79cd91ef1",
+      "sha256": "675e04b7f58a423e72d9977b5beaaaacba5bd7bb101811d087f71dfd7e7a2a3d",
+      "control": false
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_6e804b9a79c0fb6ee3268ad74f53ace7634da750",
+      "sha256": "d6b3db8df96af1eb4b5994e3d8fc7c679967bb027bfcf86ca1d3f69c68f21c5e",
+      "control": true
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_bd55aed58260fe286e5195e01e48d476078b875a",
+      "sha256": "15044c78f23a5f639e968291f2065df21e7b468d4dc778c52d67b978eca82625",
+      "control": false
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_8ae155b736f7f4b53eb90a77a826f48214fcd15a",
+      "sha256": "2ccf2ed8e1cee387f7329c718a81f515a1ad7ee408cbe5179f09faf11c61de44",
+      "control": true
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_3ff70fce4f19a78cc7137280d0f1149213f53e1e",
+      "sha256": "0add977263df6137548280df249f192084702f1a536a53bc64be52bb70577637",
+      "control": true
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_1ce96c37c5c086a714743f2b1c95cb07996176b6",
+      "sha256": "8c8a93d283e69423da885f1317ae163b036b621ed523cbfdbd69b6e736d75504",
+      "control": false
+    },
+    {
+      "package_id": "tg_cebfaf9429fa394527a5b94c430c465157bb3fe1",
+      "item_id": "ti_b4b8c3d5109c9b678ad59feb493fe751f592237d",
+      "sha256": "9fd3508a8d64a5b4798c42580489f9fe29efa143ca8247e341ec14d826093cd8",
+      "control": true
+    },
+    {
+      "package_id": "tg_0409f79e7925ad388d432c4dd44ea3b83f472c81",
+      "item_id": "ti_0409f79e7925ad388d432c4dd44ea3b83f472c81",
+      "sha256": "6c928505ef5fe15f6fe1c170bdfde63ff6d3256ee92b15124dee667ead7dcfa0",
+      "control": true
+    },
+    {
+      "package_id": "tg_0409f79e7925ad388d432c4dd44ea3b83f472c81",
+      "item_id": "ti_86b94dc133bfd7e96e3b161628f1f73e31667b41",
+      "sha256": "333398266ad238be084bd1feae94f54fcc12b58c44a5ea953252c0229dec0e4c",
+      "control": false
+    },
+    {
+      "package_id": "tg_0409f79e7925ad388d432c4dd44ea3b83f472c81",
+      "item_id": "ti_e8b975353257404fcf1bed1b44c3f4455d63e38f",
+      "sha256": "6d16ddee824ab55cd35785b193cc03ed9ce45ea7e4e5245135053ff6ff0eaf1c",
+      "control": true
+    },
+    {
+      "package_id": "tg_0409f79e7925ad388d432c4dd44ea3b83f472c81",
+      "item_id": "ti_a11ed790515aeb3d8db86bc76e25db241d74dbbb",
+      "sha256": "840d790db82b6cb63ddfc33c3575555f64e45cca0605b1d4273d0d5a9ec39805",
+      "control": true
+    },
+    {
+      "package_id": "tg_612c58288290bb97bf29cd37d846ce03133d4b82",
+      "item_id": "ti_612c58288290bb97bf29cd37d846ce03133d4b82",
+      "sha256": "014847b2373edbdc23db333863593ea7cd6f0ab13cc476db96387c1e8fc0109a",
+      "control": true
+    },
+    {
+      "package_id": "tg_612c58288290bb97bf29cd37d846ce03133d4b82",
+      "item_id": "ti_69d2a5bc83efdcce5054b1d9a4905fb234b6de9e",
+      "sha256": "54fbf74f45fea58982d7883bfb1746d28b08c1d40a034f3125d9e9b6dfa90ed9",
+      "control": true
+    },
+    {
+      "package_id": "tg_d8c87521d390c55ace62679ab57b9622e5a9ab69",
+      "item_id": "ti_d8c87521d390c55ace62679ab57b9622e5a9ab69",
+      "sha256": "5be59bdbd64f50185ef4bf1a898c27e5e98c289ddd50e6e2390ae5e39bf3a19f",
+      "control": true
+    },
+    {
+      "package_id": "tg_d8c87521d390c55ace62679ab57b9622e5a9ab69",
+      "item_id": "ti_13a51f16413e74736f795f102dee0061beedfc79",
+      "sha256": "06f04f311dbf94bb767fa572c409f0c6220d38a0c21bf1c6dd057ca0b496be8e",
+      "control": false
+    },
+    {
+      "package_id": "tg_d8c87521d390c55ace62679ab57b9622e5a9ab69",
+      "item_id": "ti_1871a041a04a29dbe61c1fb85a36f841fe81e8af",
+      "sha256": "e11aee08f6d185a83c3c201f97a077659642f4b45853628778f4c03bbc890ac9",
+      "control": false
+    },
+    {
+      "package_id": "tg_d8c87521d390c55ace62679ab57b9622e5a9ab69",
+      "item_id": "ti_cb0c3fc4c0de168a2f2f46e7850a50d2171b02b0",
+      "sha256": "5f8374abbd2dccfbea6f6cbd9eaa26e474706117b2f249a11de2288b6b623d87",
+      "control": true
+    },
+    {
+      "package_id": "tg_d8c87521d390c55ace62679ab57b9622e5a9ab69",
+      "item_id": "ti_47ba86b179dbc1ab776dde780285116846f5049e",
+      "sha256": "5c2385eb59770e74c968e65f35fc8a5ae3d6ec23e2cbe99834c432413620d739",
+      "control": true
+    },
+    {
+      "package_id": "tg_2ab1a4cdfb7b7652342ae8ce29ee062525214458",
+      "item_id": "ti_2ab1a4cdfb7b7652342ae8ce29ee062525214458",
+      "sha256": "6fa349d5b3e2693b5fd5fde48dc927f53ffda5c1cdbc99b3bc565e93b799ba65",
+      "control": true
+    },
+    {
+      "package_id": "tg_2ab1a4cdfb7b7652342ae8ce29ee062525214458",
+      "item_id": "ti_22c1624de70576dfa8fc583463028f73e49d8c78",
+      "sha256": "25fd2aacebd0b73dabf26cdf5310db0c221afbd6014fb1524c1d3b1de63f80e3",
+      "control": false
+    },
+    {
+      "package_id": "tg_2ab1a4cdfb7b7652342ae8ce29ee062525214458",
+      "item_id": "ti_35e649536f3438164379b5cef0dfe0703db24253",
+      "sha256": "e7537a22fc7867b6419c4c850d9008154e961ddf699640b5f9f9e1e77a08b4d7",
+      "control": true
+    },
+    {
+      "package_id": "tg_2ab1a4cdfb7b7652342ae8ce29ee062525214458",
+      "item_id": "ti_f41f76921d6f77abae4b197c2eb6e806febb162e",
+      "sha256": "c7d828060f815e0cf43cec91e4a1d457f7e73e5116a7f6eca3820a10bb2d1041",
+      "control": true
+    },
+    {
+      "package_id": "tg_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "item_id": "ti_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "sha256": "c95ef9e3645b2d5f9a634b15a61c736c0dde265da6f6f41751af1c6d1082823e",
+      "control": true
+    },
+    {
+      "package_id": "tg_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "item_id": "ti_75d2fd397c3215783976544a9e89efd7582110c1",
+      "sha256": "aadbb9958a76f73b514510cfa60f7fc00ed8e761dfa24a567cd293e17af97127",
+      "control": false
+    },
+    {
+      "package_id": "tg_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "item_id": "ti_4b5659b786b68227a7f9457e07b0d35d6a8adc60",
+      "sha256": "56324d2dc6101fb979554c60d0aa41462e153914175bcb8c56e4577033603483",
+      "control": true
+    },
+    {
+      "package_id": "tg_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "item_id": "ti_7f0329b0c428a14775866f5528b78e0d69087055",
+      "sha256": "84bbe76908c1e2b84df2af9d2d28a744282f19bf8f8495ffe9b034475aa09207",
+      "control": false
+    },
+    {
+      "package_id": "tg_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "item_id": "ti_907d10d26055772dc3247d0beb41ba7044a3bfc3",
+      "sha256": "aa9548aed348fa0a58aad4c62674b7219c741a798b16cda3c3f5c9cb079b6dae",
+      "control": false
+    },
+    {
+      "package_id": "tg_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "item_id": "ti_42af9c017287070e69cd9f241b88f85891ae5432",
+      "sha256": "4eadd21ab00d6362e7ebdd63b67836948c9612ac8f969bb0626b2105cf542851",
+      "control": true
+    },
+    {
+      "package_id": "tg_46e19d117693aa3cb8061302920c38cee6a4300c",
+      "item_id": "ti_5e7b4af4da6331ba448c58e5761434e85ac5ec23",
+      "sha256": "2bf2ef8067c06456e85fa708807cb46aae4a69c5a5636b96c703a948f58812c6",
+      "control": true
+    },
+    {
+      "package_id": "tg_a340da1f201472cb0b3ee69adcb07be7137a4d16",
+      "item_id": "ti_a340da1f201472cb0b3ee69adcb07be7137a4d16",
+      "sha256": "9ea034f52f461a37d491dd08e2b54bf471e683a15ec434062c86acafc85ee846",
+      "control": true
+    },
+    {
+      "package_id": "tg_a340da1f201472cb0b3ee69adcb07be7137a4d16",
+      "item_id": "ti_66f186348f5746f4680a2fb33d69a936169c0b07",
+      "sha256": "c652544b9804dd9ef2664b054cd9b26410a436a204711a65e87681fa486e4797",
+      "control": false
+    },
+    {
+      "package_id": "tg_a340da1f201472cb0b3ee69adcb07be7137a4d16",
+      "item_id": "ti_d5ea5db9b1ac6132ba82c9b8e8a5714ad0f7fb80",
+      "sha256": "c43378c688e7df3963fba60f811a75655aca2518e8f39a9c032c27b09f5fb51a",
+      "control": false
+    },
+    {
+      "package_id": "tg_a340da1f201472cb0b3ee69adcb07be7137a4d16",
+      "item_id": "ti_72f8fd12f2cc1cae15437011d511b4f308ab939b",
+      "sha256": "a3d8df84f22e7b6fa5270d22023a07240ce0e8719ea0b6b16bf0b33545a0ebb1",
+      "control": true
+    },
+    {
+      "package_id": "tg_a340da1f201472cb0b3ee69adcb07be7137a4d16",
+      "item_id": "ti_d62149a0068f5c49f59b0b0c814ec156d52cea65",
+      "sha256": "7396c42161b29b4ff57cb7aa5b4ca611eaed4a5283a8afdea20bc2c1390df4a7",
+      "control": true
+    },
+    {
+      "package_id": "tg_b5b8f781f4c768c7651ad28d2a36da536af56603",
+      "item_id": "ti_b5b8f781f4c768c7651ad28d2a36da536af56603",
+      "sha256": "0b9d30fa2f9721b57e46bf76686bbe94ed703fa4c0ef35d7331965ceb7e20c3b",
+      "control": true
+    },
+    {
+      "package_id": "tg_b5b8f781f4c768c7651ad28d2a36da536af56603",
+      "item_id": "ti_c3c01fe5d9ef77d450944324432a59349c4eb734",
+      "sha256": "ce7b91d50c4ffea2527eac398d772f8d762d94b4b7a123811799ca7115ea6217",
+      "control": false
+    },
+    {
+      "package_id": "tg_b5b8f781f4c768c7651ad28d2a36da536af56603",
+      "item_id": "ti_30eb9cf00e0bfd6c08baa583eb96dac3a6561799",
+      "sha256": "703a8d4450932020daec2b37ed5b1fa8c3accb8ce0660a0c4a351e432a17e55a",
+      "control": true
+    },
+    {
+      "package_id": "tg_b5b8f781f4c768c7651ad28d2a36da536af56603",
+      "item_id": "ti_3893c817e35bb230f1aa822e351d6b51166a7723",
+      "sha256": "540cf8a10e577fd32e22eb2accfa8ba45f7f308b1e8a5edace97162ea1e701dc",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_086014c198ded6762a2a826fb4018227a7388217",
+      "sha256": "e48957ff6e19775e44a9f5ea184566b8bd25ec3e58e27e92bbe9b8b8bc2685ee",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_b6058602cec63f7ce27d1c8b0781442b9eec23f3",
+      "sha256": "e3e41ec3d222616b6def7a5a533d9ff255ce255a7155424a7c0bf0c41826dc6b",
+      "control": false
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_91b5a2e7b6b99cf17f940a7225f84548fc7dcee3",
+      "sha256": "a0dfeb4503aadc679ce56c7e3df56884f59dc0fe5453b2ab0539a65c37b7859c",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_77a519da48eeb2ee8aa67c86a5fc7d30b8cd7be8",
+      "sha256": "f2b5a9ee226a02ea28b1c52fc9e08084b4bb284cd0cfdafa866e3f636e74c65a",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_992d8c7def8d8276ba1cc1386fa5645c186d6a73",
+      "sha256": "cfcbe172478d349d36e61b47eaf216ee5b675aa863b16aeacc600f8d8c66ced1",
+      "control": false
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_028c0315f342ab39f0071e7b0d0db018c7557893",
+      "sha256": "735bb36e0a0030c358e47dae761ed9c1a88a837fdc483adb05da62206cddd6c8",
+      "control": false
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_572070557e78a8ffc75b7b4372a257fae373284b",
+      "sha256": "9fbed7b9170af7bfeaef7ba02a08c6ce303a090d1302fe71d114c3f280c747d1",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_4b30b635f4754732e5c29306354e543e7787b710",
+      "sha256": "b11c473759434d49f877fbf3fdd2bb322618f81ae36e9088f9d5445fa7b23383",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_0e59d6721433348cde73132307d5d4ad8a70809c",
+      "sha256": "6419c7fcb82d00a52afdb9b0885b3af81947d3c5097e6a1546091c2cee32b1c3",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_57b88763db0f07d9cee7c3abffee0107baddb12a",
+      "sha256": "1f51283ea90a9090fbf122db2aea6e768fd12f0822527f6e5db040516ca5b0d5",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_c108b1957d3eb8d9100e24d4cc9cdec6c5e63605",
+      "sha256": "2e2351200aa20cfec50a5a68e931b67c808394c9e5c1f06aa631b94dc5df661e",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_2d609903e4cd90b5a923ea4f4518cd88d11fa12a",
+      "sha256": "7487e25d8878b53b7cbbd1246709f6e819a2eca66c686677d7a140fc2e624ac5",
+      "control": true
+    },
+    {
+      "package_id": "tg_086014c198ded6762a2a826fb4018227a7388217",
+      "item_id": "ti_988fae447be20d49c84c53769850d7d3e18c91c5",
+      "sha256": "22740e906d4a78b25bd258c3049a6d0ed903470b1eb383c7099be320acba7fb3",
+      "control": true
+    },
+    {
+      "package_id": "tg_610b4b8a5e787fa11d91961706a9450debb9dc44",
+      "item_id": "ti_610b4b8a5e787fa11d91961706a9450debb9dc44",
+      "sha256": "8b349d00550206fcd30bbac1fb5a8c3a3e2ce277db7de85f76be1cc3c1675b2e",
+      "control": true
+    },
+    {
+      "package_id": "tg_610b4b8a5e787fa11d91961706a9450debb9dc44",
+      "item_id": "ti_51d75ae6a015c377a2e18e832f7092d496191840",
+      "sha256": "6227eb680fffd1374221437b458f260f1ad83161f5b2abe7b106285b6198684a",
+      "control": false
+    },
+    {
+      "package_id": "tg_610b4b8a5e787fa11d91961706a9450debb9dc44",
+      "item_id": "ti_46964d5804c5832649f2db17b510228fc3434a5f",
+      "sha256": "e1c7e8c9ea59044688380e441810a1385ff2f72ebf9173d111674af2669d16e9",
+      "control": true
+    },
+    {
+      "package_id": "tg_610b4b8a5e787fa11d91961706a9450debb9dc44",
+      "item_id": "ti_0d8f19cbb69e81aa8121f10fc2db303d1ae02bb3",
+      "sha256": "f9fa03e3f0210ae2e2b40248371dfc05f38e7e64df98c08b3d5528304f17f78c",
+      "control": true
+    }
+  ],
+  "cms_searches": {
+    "initial": {
+      "execution": "105645",
+      "queries": [
+        {
+          "topic": "frank-bots",
+          "search": "Frank Aguirre"
+        },
+        {
+          "topic": "zimapan-sede",
+          "search": "Zimapán"
+        },
+        {
+          "topic": "beatriz-registro",
+          "search": "Beatriz Mojica"
+        },
+        {
+          "topic": "trump-centros",
+          "search": "centros de datos"
+        },
+        {
+          "topic": "trump-nvidia",
+          "search": "Trump Nvidia"
+        },
+        {
+          "topic": "gta-vi",
+          "search": "GTA VI"
+        },
+        {
+          "topic": "sheinbaum-australia",
+          "search": "Sheinbaum Australia"
+        },
+        {
+          "topic": "presupuesto-2027",
+          "search": "Presupuesto 2027"
+        },
+        {
+          "topic": "samuel-tecamac",
+          "search": "Samuel Hernández"
+        }
+      ],
+      "responses": [
+        {
+          "site": "OPURO",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 19,
+          "pages": 1,
+          "returned": 19
+        },
+        {
+          "site": "OPURO",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 8,
+          "pages": 1,
+          "returned": 8
+        },
+        {
+          "site": "OPURO",
+          "topic": "beatriz-registro",
+          "statusCode": 200,
+          "total": 16,
+          "pages": 1,
+          "returned": 16
+        },
+        {
+          "site": "OPURO",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 85,
+          "pages": 1,
+          "returned": 85
+        },
+        {
+          "site": "OPURO",
+          "topic": "trump-nvidia",
+          "statusCode": 200,
+          "total": 3,
+          "pages": 1,
+          "returned": 3
+        },
+        {
+          "site": "OPURO",
+          "topic": "gta-vi",
+          "statusCode": 200,
+          "total": 68,
+          "pages": 1,
+          "returned": 68
+        },
+        {
+          "site": "OPURO",
+          "topic": "sheinbaum-australia",
+          "statusCode": 200,
+          "total": 6,
+          "pages": 1,
+          "returned": 6
+        },
+        {
+          "site": "OPURO",
+          "topic": "presupuesto-2027",
+          "statusCode": 200,
+          "total": 37,
+          "pages": 1,
+          "returned": 37
+        },
+        {
+          "site": "OPURO",
+          "topic": "samuel-tecamac",
+          "statusCode": 200,
+          "total": 2,
+          "pages": 1,
+          "returned": 2
+        },
+        {
+          "site": "OPOL",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 5,
+          "pages": 1,
+          "returned": 5
+        },
+        {
+          "site": "OPOL",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 3,
+          "pages": 1,
+          "returned": 3
+        },
+        {
+          "site": "OPOL",
+          "topic": "beatriz-registro",
+          "statusCode": 200,
+          "total": 7,
+          "pages": 1,
+          "returned": 7
+        },
+        {
+          "site": "OPOL",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 32,
+          "pages": 1,
+          "returned": 32
+        },
+        {
+          "site": "OPOL",
+          "topic": "trump-nvidia",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1
+        },
+        {
+          "site": "OPOL",
+          "topic": "gta-vi",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "OPOL",
+          "topic": "sheinbaum-australia",
+          "statusCode": 200,
+          "total": 3,
+          "pages": 1,
+          "returned": 3
+        },
+        {
+          "site": "OPOL",
+          "topic": "presupuesto-2027",
+          "statusCode": 200,
+          "total": 19,
+          "pages": 1,
+          "returned": 19
+        },
+        {
+          "site": "OPOL",
+          "topic": "samuel-tecamac",
+          "statusCode": 200,
+          "total": 5,
+          "pages": 1,
+          "returned": 5
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 3,
+          "pages": 1,
+          "returned": 3
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "beatriz-registro",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 4,
+          "pages": 1,
+          "returned": 4
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "trump-nvidia",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "gta-vi",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "sheinbaum-australia",
+          "statusCode": 200,
+          "total": 3,
+          "pages": 1,
+          "returned": 3
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "presupuesto-2027",
+          "statusCode": 200,
+          "total": 5,
+          "pages": 1,
+          "returned": 5
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "samuel-tecamac",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "beatriz-registro",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "trump-nvidia",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "gta-vi",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "sheinbaum-australia",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "presupuesto-2027",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "samuel-tecamac",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0
+        }
+      ]
+    },
+    "followup": {
+      "execution": "105655",
+      "queries": [
+        {
+          "topic": "frank-bots",
+          "search": "Data Lab"
+        },
+        {
+          "topic": "zimapan-sede",
+          "search": "Hermilo Trejo"
+        },
+        {
+          "topic": "trump-centros",
+          "search": "Trump centros"
+        },
+        {
+          "topic": "trump-centros-alt",
+          "search": "datos extranjero"
+        }
+      ],
+      "responses": [
+        {
+          "site": "OPURO",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 116,
+          "pages": 2,
+          "returned": 100,
+          "complete": false
+        },
+        {
+          "site": "OPURO",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0,
+          "complete": true
+        },
+        {
+          "site": "OPURO",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 7,
+          "pages": 1,
+          "returned": 7,
+          "complete": true
+        },
+        {
+          "site": "OPURO",
+          "topic": "trump-centros-alt",
+          "statusCode": 200,
+          "total": 23,
+          "pages": 1,
+          "returned": 23,
+          "complete": true
+        },
+        {
+          "site": "OPOL",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 48,
+          "pages": 1,
+          "returned": 48,
+          "complete": true
+        },
+        {
+          "site": "OPOL",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0,
+          "complete": true
+        },
+        {
+          "site": "OPOL",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1,
+          "complete": true
+        },
+        {
+          "site": "OPOL",
+          "topic": "trump-centros-alt",
+          "statusCode": 200,
+          "total": 3,
+          "pages": 1,
+          "returned": 3,
+          "complete": true
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 9,
+          "pages": 1,
+          "returned": 9,
+          "complete": true
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0,
+          "complete": true
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1,
+          "complete": true
+        },
+        {
+          "site": "LIBERAL",
+          "topic": "trump-centros-alt",
+          "statusCode": 200,
+          "total": 1,
+          "pages": 1,
+          "returned": 1,
+          "complete": true
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "frank-bots",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0,
+          "complete": true
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "zimapan-sede",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0,
+          "complete": true
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "trump-centros",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0,
+          "complete": true
+        },
+        {
+          "site": "HORIZONTE",
+          "topic": "trump-centros-alt",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0,
+          "returned": 0,
+          "complete": true
+        }
+      ],
+      "note": "Broad Data Lab auxiliary query has two pages in OPURO and was not treated as an exhaustive negative. Initial Frank Aguirre query and separate exact OPMx Data Lab phrase queries were complete."
+    },
+    "exact_phrase": {
+      "execution": "105658",
+      "query": "\"OPMx Data Lab\"",
+      "responses": [
+        {
+          "site": "OPURO",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0
+        },
+        {
+          "site": "OPOL",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0
+        },
+        {
+          "site": "LIBERAL",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0
+        },
+        {
+          "site": "HORIZONTE",
+          "statusCode": 200,
+          "total": 0,
+          "pages": 0
+        }
+      ]
+    },
+    "independent_id_readback": {
+      "execution": "105659",
+      "posts": [
+        {
+          "site": "OPURO",
+          "id": 11100,
+          "status": "publish",
+          "slug": "beatriz-mojica-registro-morena-gubernatura-guerrero",
+          "title": "Beatriz Mojica solicita registro por Guerrero",
+          "date": "2026-11-24T00:35:09",
+          "modified": "2026-11-24T00:35:09",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/beatriz-mojica-registro-morena-gubernatura-guerrero/",
+          "content_sha256": "bc25a0521093cbba08918957f3817c112f47a13cf8e630ee56a1f733cdc12050",
+          "content_bytes": 3299
+        },
+        {
+          "site": "OPURO",
+          "id": 10903,
+          "status": "publish",
+          "slug": "trump-compras-ventas-acciones-nvidia-septiembre-2026",
+          "title": "Trump compró y vendió acciones de Nvidia en septiembre",
+          "date": "2026-11-20T07:49:21",
+          "modified": "2026-11-20T07:49:21",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/trump-compras-ventas-acciones-nvidia-septiembre-2026/",
+          "content_sha256": "501881ad61e048167b154a3b1306466376ed8e074bf02ddf9b4cb5c68bd5ec18",
+          "content_bytes": 3567
+        },
+        {
+          "site": "OPURO",
+          "id": 10816,
+          "status": "publish",
+          "slug": "gta-vi-lanzamiento-mundo-abierto-rockstar",
+          "title": "GTA VI llega con un mundo abierto de gran realismo",
+          "date": "2026-11-19T04:34:45",
+          "modified": "2026-11-19T04:34:45",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/gta-vi-lanzamiento-mundo-abierto-rockstar/",
+          "content_sha256": "141faa4edb067b0158937bb1277f6c2f80dea16007fdd23e5afeb311a57bb2b1",
+          "content_bytes": 3318
+        },
+        {
+          "site": "OPURO",
+          "id": 10811,
+          "status": "publish",
+          "slug": "sheinbaum-albanese-australia-inversion-energetica-apec",
+          "title": "Sheinbaum y Albanese destacan inversión energética",
+          "date": "2026-11-19T04:27:51",
+          "modified": "2026-11-19T04:27:51",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/sheinbaum-albanese-australia-inversion-energetica-apec/",
+          "content_sha256": "a3eaf7dc157544f93f06ed2445bcf893e7d6b5e87a45d34c7432478bfe7224a7",
+          "content_bytes": 3475
+        },
+        {
+          "site": "OPURO",
+          "id": 10438,
+          "status": "publish",
+          "slug": "diputados-aprueban-presupuesto-egresos-2027-ejecutivo",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-11T05:45:16",
+          "modified": "2026-11-11T05:45:16",
+          "cmsLink": "https://cms.oxigenopuro.com.mx/diputados-aprueban-presupuesto-egresos-2027-ejecutivo/",
+          "content_sha256": "aefcb64361344462ba0cd4d834524f8cbbe201b7e3f4e0180b83ce9327ae40a2",
+          "content_bytes": 3057
+        },
+        {
+          "site": "OPOL",
+          "id": 4182,
+          "status": "publish",
+          "slug": "samuel-hernandez-trayectoria-tecamac-2027",
+          "title": "Samuel Hernández: trayectoria, capacidad y experiencia rumbo al 2027 en Tecámac.",
+          "date": "2026-11-26T16:37:12",
+          "modified": "2026-11-26T16:37:13",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/estados/samuel-hernandez-trayectoria-tecamac-2027/",
+          "content_sha256": "84a58b19fc5f91c71f68cd7c00f00c0f4575387f21d3279c4ce4c5c6fac07eee",
+          "content_bytes": 14164
+        },
+        {
+          "site": "OPOL",
+          "id": 4048,
+          "status": "publish",
+          "slug": "beatriz-mojica-registro-morena-gubernatura-guerrero",
+          "title": "Beatriz Mojica solicita registro por Guerrero",
+          "date": "2026-11-24T00:35:10",
+          "modified": "2026-11-24T00:35:10",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/politica/beatriz-mojica-registro-morena-gubernatura-guerrero/",
+          "content_sha256": "bc25a0521093cbba08918957f3817c112f47a13cf8e630ee56a1f733cdc12050",
+          "content_bytes": 3299
+        },
+        {
+          "site": "OPOL",
+          "id": 3906,
+          "status": "publish",
+          "slug": "trump-compras-ventas-acciones-nvidia-septiembre-2026",
+          "title": "Trump compró y vendió acciones de Nvidia en septiembre",
+          "date": "2026-11-20T07:49:23",
+          "modified": "2026-11-20T07:49:23",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/internacional/trump-compras-ventas-acciones-nvidia-septiembre-2026/",
+          "content_sha256": "8f01f520db1e3d7b5d72a30f17fc6b692cf6bc6d9466165fb897b374a6a9006e",
+          "content_bytes": 2108
+        },
+        {
+          "site": "OPOL",
+          "id": 3815,
+          "status": "publish",
+          "slug": "sheinbaum-albanese-australia-inversion-energetica-apec",
+          "title": "Sheinbaum y Albanese destacan inversión energética",
+          "date": "2026-11-19T04:27:53",
+          "modified": "2026-11-19T04:27:53",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/internacional/sheinbaum-albanese-australia-inversion-energetica-apec/",
+          "content_sha256": "ea30b4e9a38db074fad671ec75489e62bbdcee4398b967ece1a0f1f1c1912e89",
+          "content_bytes": 1917
+        },
+        {
+          "site": "OPOL",
+          "id": 3477,
+          "status": "publish",
+          "slug": "diputados-aprueban-presupuesto-egresos-2027-ejecutivo",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-11T05:45:18",
+          "modified": "2026-11-11T05:45:18",
+          "cmsLink": "https://cms.oxigenopolitico.com.mx/congreso/diputados-aprueban-presupuesto-egresos-2027-ejecutivo/",
+          "content_sha256": "bdef96d7ca6215c46849333a82a38b4db34a5fb86c911680bcb279946475f1aa",
+          "content_bytes": 1926
+        },
+        {
+          "site": "LIBERAL",
+          "id": 501,
+          "status": "publish",
+          "slug": "sheinbaum-albanese-australia-inversion-energetica-apec",
+          "title": "Sheinbaum y Albanese destacan inversión energética",
+          "date": "2026-11-19T04:27:54",
+          "modified": "2026-11-19T04:27:54",
+          "cmsLink": "https://cms.elliberal.mx/sheinbaum-albanese-australia-inversion-energetica-apec/",
+          "content_sha256": "a3eaf7dc157544f93f06ed2445bcf893e7d6b5e87a45d34c7432478bfe7224a7",
+          "content_bytes": 3475
+        },
+        {
+          "site": "LIBERAL",
+          "id": 307,
+          "status": "publish",
+          "slug": "diputados-aprueban-presupuesto-egresos-2027-ejecutivo",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-11T05:45:19",
+          "modified": "2026-11-11T10:35:59",
+          "cmsLink": "https://cms.elliberal.mx/diputados-aprueban-presupuesto-egresos-2027-ejecutivo/",
+          "content_sha256": "aefcb64361344462ba0cd4d834524f8cbbe201b7e3f4e0180b83ce9327ae40a2",
+          "content_bytes": 3057
+        },
+        {
+          "site": "HORIZONTE",
+          "id": 75,
+          "status": "draft",
+          "slug": "diputados-aprueban-presupuesto-2027",
+          "title": "Diputados aprueban Presupuesto 2027 y lo envían al Ejecutivo",
+          "date": "2026-11-21T15:03:43",
+          "modified": "2026-11-21T15:03:43",
+          "cmsLink": "https://cms.horizontedecalifornia.mx/?p=75",
+          "content_sha256": "eac26e8723c999848e26d8c7b341bddb25289cd7c70fdb77b4bc0d6f06bb5584",
+          "content_bytes": 2135
+        }
+      ]
+    }
+  },
+  "safety": {
+    "cms_operations": "GET only",
+    "cms_writes": 0,
+    "package_changes": 0,
+    "publisher_receipts_fabricated": 0,
+    "request_ids_reassigned": 0,
+    "events_created_or_replayed": 0,
+    "motor_or_subscription_changes": 0,
+    "utility_restored_inactive": true,
+    "github_actions_used": false
+  },
+  "limits": [
+    "Searches did not locate active matches for three topics; this is not proof of absolute historical nonexistence or authority to republish.",
+    "Content/event matches found under other requests are counted for editorial reporting; their post IDs are not bound to the original blocked requests.",
+    "No attempt was marked COMPLETED and no historical request was cancelled by this audit."
+  ]
+}
