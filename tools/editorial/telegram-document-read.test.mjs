@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {verifyTelegramPdfText} from './telegram-document-read.mjs';
+const sha=x=>createHash('sha256').update(x).digest('hex'),text='Una fuente 😀 con texto íntegro.\n'.repeat(2000),all=Buffer.from(text),item_id='ti_'+'a'.repeat(40),manifest={status:'PACKAGE_FOUND',package_id:'tg_'+'b'.repeat(40),revision:8,items:[{item_id,kind:'FILE',state:'STORED',mime_type:'application/pdf',original_bytes:17877265,sha256:'c'.repeat(64)}]};
+const parts=[];for(let offset=0;offset<all.length;offset+=16384){const b=all.subarray(offset,offset+16384);parts.push({status:'DOCUMENT_TEXT_CHUNK',package_id:manifest.package_id,item_id,revision:8,stream:'derived-pdf-text',source_sha256:'c'.repeat(64),source_bytes:17877265,extractor:'n8n.extractFromFile.pdf.v1.2',truncated:false,total_bytes:all.length,sha256:sha(all),offset,bytes:b.length,chunk_sha256:sha(b),content_base64:b.toString('base64'),next_offset:offset+b.length,eof:offset+b.length===all.length})}
+assert.equal(verifyTelegramPdfText(manifest,item_id,parts).text,text);
+for(const [field,value]of [['revision',9],['source_sha256','d'.repeat(64)],['source_bytes',1],['truncated',true],['extractor','invented'],['offset',1],['sha256','e'.repeat(64)],['chunk_sha256','e'.repeat(64)],['content_base64','AAAA']]){const changed=structuredClone(parts);changed[0][field]=value;assert.throws(()=>verifyTelegramPdfText(manifest,item_id,changed))}
+assert.throws(()=>verifyTelegramPdfText(manifest,item_id,parts.slice(0,-1)));assert.throws(()=>verifyTelegramPdfText(manifest,item_id,parts.toReversed()));const discarded=structuredClone(manifest);discarded.items[0].state='DISCARDED';assert.throws(()=>verifyTelegramPdfText(discarded,item_id,parts));assert.equal(verifyTelegramPdfText(manifest,item_id,parts).publicationAuthorized,false);
+console.log('PASS PDF derived text integrity, Unicode, complete sequence, scope, active source and no publication authority');
