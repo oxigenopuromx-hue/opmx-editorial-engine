@@ -1,0 +1,317 @@
+{
+  "issue": 80,
+  "status": "resolved_deployed_real_publication_verified",
+  "date": "2026-11-29",
+  "guard": {
+    "branch": "release/production",
+    "commit": "a0a11276ab38a59364eac22b2a8b1e6e255409d8",
+    "prs": [
+      41,
+      42
+    ],
+    "deployment": "Hostinger Git integration",
+    "githubActions": false
+  },
+  "engineHelper": {
+    "pr": 81,
+    "commit": "199a32022f408e744311e22d52451913d171fc06"
+  },
+  "native": {
+    "mcp": {
+      "active": true,
+      "version": "cbbcf026-e5e9-4442-83ab-56d355e1e17d",
+      "nodes": 214
+    },
+    "shared": {
+      "active": true,
+      "version": "f2ab200e-1963-48eb-898f-3de60ce97ddf",
+      "nodes": 287
+    },
+    "otherFourWriterPinsChanged": false
+  },
+  "motor": {
+    "id": "6ae9095256948191b33f1e023fbfbf8b",
+    "enabled": true,
+    "promptLength": 68568,
+    "previousIntact": true,
+    "prefixExact": true,
+    "lastRun": "completed",
+    "previousPromptCharacters": 67365,
+    "newPrefixCharacters": 1203,
+    "newMotorCreated": false
+  },
+  "rootCauseEvidence": {
+    "catalogCultureId6Exists": true,
+    "nullableContractDisagreementReproduced": true,
+    "originalRejectedMasterPersisted": false,
+    "exactOriginalFailedFieldValues": "UNCONFIRMED",
+    "pagination": {
+      "execution": "109273",
+      "httpStatus": 200,
+      "pages": 1,
+      "categories": 21
+    },
+    "extraFeaturedDependencyMismatchReproduced": true
+  },
+  "tests": {
+    "nativeSourceRegressionChecks": 28,
+    "featuredHelperChecks": 8,
+    "fourSiteCombinations": 15,
+    "nativePureExecution": "109276",
+    "nativePureChecks": 9,
+    "syntaxModules": 220
+  },
+  "package": {
+    "id": "tg_36db2967166facfe5578883d39ca5db7c8b6fa6c",
+    "revision": 16,
+    "requestId": "tg_1c1b877ef8bdfe8e447f1f6658a7c49e5be11c8bd45ffe550f1b843d66850a39",
+    "eventId": "evt_ad5554d235656bf855bbbcdb2d7047ac02afce0ee339e6ad",
+    "destinations": [
+      "OPURO",
+      "OPOL"
+    ],
+    "policy": "publish-ambos-v4",
+    "mode": "EDITORIAL",
+    "attemptState": "COMPLETED",
+    "fenceState": "RECONCILING",
+    "originalEventDelivery": [
+      {
+        "state": "SENT",
+        "attempts": 1,
+        "lastStatus": 200
+      }
+    ],
+    "identityPreserved": true,
+    "originalSourcesPreserved": true,
+    "editorialMasterRecompiledFromVerifiedOriginals": true,
+    "rejectedGeneratedMasterNotClaimedIdentical": true
+  },
+  "preflight": {
+    "status": "FILES_VALIDATED",
+    "bytesVerified": true,
+    "destino": "AMBOS",
+    "slug": "cuera-tamaulipeca-record-guinness-tula",
+    "estado": "LISTO",
+    "bytes": {
+      "master": 1240858,
+      "destacada": 78287,
+      "hero": 76983
+    },
+    "validation_scope": {
+      "ok": true,
+      "status": "MASTER_SEMANTICS_VALIDATED",
+      "scope": "STATIC_MASTER_AND_VERIFIED_IMAGE_BYTES",
+      "shared_workflow_id": "4o7K5TmKc7joScqB",
+      "shared_version_id": "f2ab200e-1963-48eb-898f-3de60ce97ddf",
+      "prepare_sha256": "9c27977f1d31953656e20495ffb71f8069475e0b6cee9e9b50326d20063e76ec",
+      "normalizer_sha256": "60a4f84543407b757af569a5fc3866a157f2452783873b9dbdb5ae1487fd9ddc",
+      "live_cms_checks": "NOT_CHECKED",
+      "placement_authority": "NOT_CHECKED",
+      "request_binding": "NOT_CHECKED",
+      "writesStarted": false,
+      "retryPermitted": false
+    }
+  },
+  "recovery": {
+    "execution": "109424",
+    "kind": "ordinary unwritten attempt",
+    "calls": 1,
+    "capabilityPersisted": false,
+    "executionDataPersistence": {
+      "success": "none",
+      "error": "none",
+      "manual": false,
+      "progress": false
+    },
+    "completionInspectionExecution": "109462",
+    "completionResult": "ATTEMPT_COMPLETED",
+    "newRequests": 0,
+    "newEvents": 0
+  },
+  "publication": {
+    "schema": "opmx.publisher-submission-result.v1",
+    "status": "WRITER_RESULT_CONFIRMED",
+    "package_id": "tg_36db2967166facfe5578883d39ca5db7c8b6fa6c",
+    "revision": 16,
+    "request_id": "tg_1c1b877ef8bdfe8e447f1f6658a7c49e5be11c8bd45ffe550f1b843d66850a39",
+    "phase": "PUBLISH",
+    "destino": "AMBOS",
+    "slug": "cuera-tamaulipeca-record-guinness-tula",
+    "submission_hash": "78bc0dc79b8e4eeac0e9ffc2be91acdbec05b4cf331622fabfc40a4a8404f176",
+    "telegram_notice": "SENT",
+    "current_cms_state": "NOT_CHECKED",
+    "public_visibility": "NOT_CHECKED",
+    "retryPermitted": false,
+    "write_authorized": false,
+    "historical": true,
+    "receipt_hash": "acfb04500485dc920e16170ff23f9385d2089028689ac939748b7864530814e1",
+    "targets": [
+      {
+        "destination": "OPURO",
+        "post_id": 11442,
+        "slug": "cuera-tamaulipeca-record-guinness-tula",
+        "status": "publish"
+      },
+      {
+        "destination": "OPOL",
+        "post_id": 4308,
+        "slug": "cuera-tamaulipeca-record-guinness-tula",
+        "status": "publish"
+      }
+    ],
+    "receipt": {
+      "status": "WRITER_RESULT_CONFIRMED",
+      "phase": "PUBLISH",
+      "telegramNotice": "SENT",
+      "receiptHash": "acfb04500485dc920e16170ff23f9385d2089028689ac939748b7864530814e1",
+      "historical": true
+    },
+    "requestLedgerCount": 1,
+    "targetLedgerCount": 2
+  },
+  "cms": [
+    {
+      "site": "OPURO",
+      "execution": "109468",
+      "postId": 11442,
+      "status": "publish",
+      "categoryId": 52,
+      "heroMediaId": 11436,
+      "featuredMediaId": 11437,
+      "interiorMediaIds": [
+        11438,
+        11439,
+        11440,
+        11441
+      ],
+      "interiorPositions": [
+        2,
+        4,
+        7,
+        10
+      ],
+      "interiorCount": 4,
+      "exactSourceGutenbergAfterRemovingExactNativeImages": true,
+      "altsVerified": true,
+      "ownCmsUrlsVerified": true
+    },
+    {
+      "site": "OPOL",
+      "execution": "109469",
+      "postId": 4308,
+      "status": "publish",
+      "categoryId": 6,
+      "heroMediaId": 4302,
+      "featuredMediaId": 4303,
+      "interiorMediaIds": [
+        4304,
+        4305,
+        4306,
+        4307
+      ],
+      "interiorPositions": [
+        2,
+        4,
+        7,
+        10
+      ],
+      "interiorCount": 4,
+      "exactSourceGutenbergAfterRemovingExactNativeImages": true,
+      "altsVerified": true,
+      "ownCmsUrlsVerified": true
+    }
+  ],
+  "public": [
+    {
+      "site": "OPURO",
+      "execution": "109474",
+      "http": 200,
+      "url": "https://oxigenopuro.com.mx/cuera-tamaulipeca-record-guinness-tula/",
+      "canonical": "https://oxigenopuro.com.mx/cuera-tamaulipeca-record-guinness-tula/",
+      "title": true,
+      "articlePresent": true,
+      "bytes": 81607
+    },
+    {
+      "site": "OPOL",
+      "execution": "109475",
+      "http": 200,
+      "url": "https://oxigenopolitico.com.mx/cultura/cuera-tamaulipeca-record-guinness-tula/",
+      "canonical": "https://oxigenopolitico.com.mx/cultura/cuera-tamaulipeca-record-guinness-tula/",
+      "title": true,
+      "articlePresent": true,
+      "bytes": 73860
+    }
+  ],
+  "artifacts": {
+    "master": {
+      "bytes": 1240858,
+      "sha256": "361f40c8fedaf2f9c8ec708a77104951c8a2fd3b1291ae5b9cd04eced0ba143b"
+    },
+    "hero": {
+      "bytes": 76983,
+      "width": 592,
+      "height": 1280,
+      "sha256": "538167ef668172a7579252ec388309a6a3114f6420fd8a652adeffc8a72edc52"
+    },
+    "featured": {
+      "bytes": 78287,
+      "width": 1200,
+      "height": 630,
+      "quality": 85,
+      "sha256": "ba5155a32a6200cf3fe7090d09f33183f6055814ac511f292e94283a663c5278"
+    }
+  },
+  "operations": {
+    "healthExecution": "109476",
+    "health": {
+      "status": "STATUS_SERVICE_READY",
+      "writeAuthorized": false,
+      "retryPermitted": false,
+      "schema": "opmx.post-status.v1",
+      "destinations": [
+        "OPURO",
+        "OPOL",
+        "LIBERAL",
+        "HORIZONTE"
+      ],
+      "authorizedEditorsConfigured": true,
+      "operationCount": 0,
+      "writerRuntimeVerifiedIdle": true
+    },
+    "readyExecution": "109478",
+    "ready": {
+      "status": "EVENTS_STATUS",
+      "subscriptions": [
+        {
+          "state": "ACTIVE",
+          "count": 1
+        },
+        {
+          "state": "STOPPED",
+          "count": 13
+        }
+      ],
+      "deliveries": [
+        {
+          "state": "SENT",
+          "count": 409
+        }
+      ],
+      "activeUnexpiredSubscriptions": 1,
+      "backlog": {
+        "status": "UNCLAIMED_DELIVERY_BACKLOG",
+        "missingDeliveries": 0
+      }
+    },
+    "previewExecution": "109472",
+    "preview": {
+      "configuredActive": true,
+      "configuredSubscription": "sub_132a40913c494de3905f183b0f44d830e43a3439faaf796b",
+      "activeSubscriptions": 1,
+      "currentUncertainRequests": 0
+    },
+    "utilitiesRestored": true,
+    "liberalPermissionInstalled": false
+  }
+}

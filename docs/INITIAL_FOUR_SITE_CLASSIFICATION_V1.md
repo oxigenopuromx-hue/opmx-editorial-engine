@@ -53,3 +53,9 @@ Los archivos históricos que no tengan estos datos conservan el mecanismo anteri
 Mismo Motor, ambos eventos actuales y prompt anterior íntegro. MCP con once nodos nuevos de lectura/verificación; las rutas manuales sin scope Telegram mantienen su contrato existente. Los escritores y sus permisos no se amplían. Guard sigue desplegándose mediante la integración Hostinger de `release/production`; no usar GitHub Actions.
 
 Aceptación y versiones finales: `docs/operations/initial-classification-20261128/acceptance.md`.
+
+## Subcategoría opcional de OPOL — corrección del29/11/2026
+
+Sin subcategoría pueden omitirse SECUNDARIA/SECUNDARIA_ID o conservarse ambos como null. Ambos casos representan ausencia y no crean una categoría. Si se indica una subcategoría real, su nombre e ID deben corresponder al mismo catálogo y al padre seleccionado; un ID secundario positivo sin nombre sigue rechazado. PRINCIPAL_ID null, cero, cadenas y reutilización de IDs de otro medio siguen rechazados.
+
+MCP y Shared aplican el mismo contrato. En un rechazo de prueba de categoría, category_diagnostic.reason distingue SCOPE, MASTER, CATALOG, PRINCIPAL, SECONDARY y CONTEXT. Un fallo de lectura/scope no acredita que el nombre editorial sea inexistente. No cambiar a una categoría distinta por suposición ni repetir un envío incierto. Guard conserva alcance, idempotencia, revisión y permiso; el diagnóstico no autoriza escribir.
