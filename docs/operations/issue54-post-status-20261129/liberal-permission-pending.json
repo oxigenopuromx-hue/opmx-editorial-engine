@@ -1,0 +1,38 @@
+{
+  "issue": 54,
+  "status": "deployed_except_liberal_others_trash_permission",
+  "candidatePr": 39,
+  "candidateCommit": "9a4f71204198df0afff7d06cdbcd27dec58883b2",
+  "installed": false,
+  "merged": false,
+  "productionRead": {
+    "execution": "108862",
+    "serviceUserId": 2,
+    "roles": [
+      "author"
+    ],
+    "deleteOthersPosts": false,
+    "editOthersPosts": true,
+    "deletePublishedPosts": true,
+    "postId": 620,
+    "postAuthor": 3,
+    "postStatus": "draft"
+  },
+  "scope": {
+    "site": "El Liberal",
+    "userId": 2,
+    "route": "/wp/v2/posts/ID",
+    "method": "DELETE",
+    "force": false,
+    "otherAuthors": true,
+    "persistentRoleChanges": false,
+    "permanentDeletion": false
+  },
+  "test": {
+    "environment": "isolated WordPress7.1.5/PHP8.4",
+    "checks": 8,
+    "result": "passed",
+    "productionCmsWrites": 0
+  },
+  "pending": "Specific action-time confirmation before installing security-sensitive access expansion via CMS UI"
+}

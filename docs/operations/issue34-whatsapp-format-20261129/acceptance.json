@@ -1,0 +1,156 @@
+{
+  "issue": 34,
+  "status": "implemented_deployed_verified",
+  "checkedAt": "2026-11-29T10:25:00Z",
+  "guard": {
+    "branch": "release/production",
+    "implementationPr": 38,
+    "implementationCommit": "2236f12f178013d4131b876ec38ff3d74d106f09",
+    "diagnosticPr": 40,
+    "currentCommit": "8ebed2c653e95cac671972000f18121c34309ccf",
+    "deployment": "Hostinger Git integration",
+    "githubActions": false
+  },
+  "engineImplementation": {
+    "pr": 78,
+    "commit": "3fb0faa4434b9c5a4a801e01cb3eac3163c6376f"
+  },
+  "native": {
+    "receiver": {
+      "id": "OSi8AcnzLlI0csRu",
+      "version": "b4659aef-0c5d-4b86-a273-4ea2209b3a2a",
+      "nodes": 78
+    },
+    "publisherMcp": {
+      "id": "bnzVMNkZuGO1GQCZ",
+      "version": "b55ac9eb-e450-499d-bc67-e3ad6a70afc4",
+      "nodes": 214,
+      "fingerprint": "d1f0d3d04f178756a0d5a5d4215d0088d17a24cce340e93ddba8ef76d8ae8bff"
+    }
+  },
+  "motor": {
+    "id": "6ae9095256948191b33f1e023fbfbf8b",
+    "enabled": true,
+    "promptLength": 67365,
+    "previousIntact": true,
+    "lastRun": "completed"
+  },
+  "tests": {
+    "pureChecks": 32,
+    "mariaDbGroups": 11,
+    "concurrentReplays": 8,
+    "wordpressRoundTrips": 24,
+    "wordpressInstances": 1,
+    "wordpressVersion": "7.1.5",
+    "phpVersion": "8.4.27",
+    "wordpressEnvironment": "isolated",
+    "nativePure": {
+      "execution": "108830",
+      "status": "FORMAT_NATIVE_VERIFIED",
+      "checks": 6,
+      "externalMessages": 0,
+      "events": 0,
+      "cmsWrites": 0
+    },
+    "historicalLiteralRecovery": "passed",
+    "pinnedCompilerCompatibility": "passed",
+    "previewAndHashBinding": "passed",
+    "issue36MariaDbRegressionGroups": 12,
+    "syntaxModules": 140
+  },
+  "production": {
+    "capabilities": {
+      "execution": "108847",
+      "status": "STORAGE_READY",
+      "version": 1,
+      "limits": {
+        "fileBytes": 20000000,
+        "packageBytes": 41943040,
+        "totalBytes": 134217728,
+        "items": 20,
+        "packages": 1000
+      },
+      "maxPacket": 1073741824,
+      "chunkRead": true,
+      "chunkBytes": 262144,
+      "columnType": "longblob",
+      "documentRead": true,
+      "documentChunkBytes": 16384,
+      "textFormatRead": true,
+      "textFormatPolicy": "telegram-whatsapp-v1",
+      "textFormatRecords": 0,
+      "publicationEnabled": false
+    },
+    "statusHealth": {
+      "execution": "108893",
+      "status": "STATUS_SERVICE_READY",
+      "writeAuthorized": false,
+      "retryPermitted": false,
+      "schema": "opmx.post-status.v1",
+      "destinations": [
+        "OPURO",
+        "OPOL",
+        "LIBERAL",
+        "HORIZONTE"
+      ],
+      "authorizedEditorsConfigured": true,
+      "operationCount": 0,
+      "writerRuntimeVerifiedIdle": true
+    },
+    "ready": {
+      "execution": "108895",
+      "status": "EVENTS_STATUS",
+      "subscriptions": [
+        {
+          "state": "ACTIVE",
+          "count": 1
+        },
+        {
+          "state": "STOPPED",
+          "count": 13
+        }
+      ],
+      "deliveries": [
+        {
+          "state": "SENT",
+          "count": 408
+        }
+      ],
+      "activeUnexpiredSubscriptions": 1,
+      "backlog": {
+        "status": "UNCLAIMED_DELIVERY_BACKLOG",
+        "missingDeliveries": 0
+      }
+    },
+    "preview": {
+      "execution": "108892",
+      "configuredActive": true,
+      "configuredSubscription": "sub_132a40913c494de3905f183b0f44d830e43a3439faaf796b",
+      "activeUnexpired": 1,
+      "expiresAt": "2026-11-30T10:08:07.356Z",
+      "generationStates": [
+        {
+          "state": "DISPATCHED",
+          "count": 3
+        }
+      ],
+      "currentUncertainRequests": 0
+    }
+  },
+  "historicalRead": {
+    "packageId": "tg_9a0cffc0c6bb8047ce58b442dc12693b05aa9f0f",
+    "revision": 23,
+    "items": 11,
+    "formatRecords": 0,
+    "result": "ATTEMPT_COMPLETED",
+    "reprocessed": false
+  },
+  "limits": {
+    "bodyEmphasis": true,
+    "metadataFields": "plain under existing contract",
+    "historicalFormatsInferred": false,
+    "newTelegramReceiptsFabricated": 0,
+    "productionCmsWrites": 0,
+    "newProductionFormattedMaterialsObserved": 0
+  }
+}
