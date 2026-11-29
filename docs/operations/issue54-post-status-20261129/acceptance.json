@@ -1,0 +1,169 @@
+{
+  "schema": "opmx.issue54.acceptance.v1",
+  "status": "DEPLOYED_WITH_PERMISSION_LIMITATION",
+  "date": "2026-11-29",
+  "timezone": "America/Mexico_City",
+  "guard": {
+    "commit": "eed65fa9fe06e24a7a5fa5be5d7f99bc868d7bd1",
+    "pullRequest": 35,
+    "branch": "release/production",
+    "deployment": "HOSTINGER_GIT_AUTO",
+    "githubActionsUsed": false,
+    "hostingerCompletedObserved": true
+  },
+  "receiver": {
+    "id": "OSi8AcnzLlI0csRu",
+    "version": "e1799bfa-236c-4453-95a0-84b392164348",
+    "nodes": 78
+  },
+  "transport": {
+    "id": "plLPWEEqNC8jVj1H",
+    "version": "95ab409b-f772-42af-8433-a319a836e6a6",
+    "nodes": 80
+  },
+  "tests": {
+    "unitAndHttp": 6,
+    "mariaDbGroups": 63,
+    "concurrentConsumers": 12,
+    "simulatedTransitions": 40,
+    "nativeChecks": 32,
+    "realCmsWrites": 0,
+    "realPublications": 0,
+    "telegramMessages": 0,
+    "eventsCreated": 0
+  },
+  "production": {
+    "healthExecution": "108737",
+    "health": {
+      "status": "STATUS_SERVICE_READY",
+      "writeAuthorized": false,
+      "retryPermitted": false,
+      "schema": "opmx.post-status.v1",
+      "destinations": [
+        "OPURO",
+        "OPOL",
+        "LIBERAL",
+        "HORIZONTE"
+      ],
+      "authorizedEditorsConfigured": true,
+      "operationCount": 0,
+      "writerRuntimeVerifiedIdle": true
+    },
+    "eventsExecution": "108740",
+    "events": {
+      "status": "EVENTS_STATUS",
+      "subscriptions": [
+        {
+          "state": "ACTIVE",
+          "count": 1
+        },
+        {
+          "state": "STOPPED",
+          "count": 10
+        }
+      ],
+      "deliveries": [
+        {
+          "state": "SENT",
+          "count": 408
+        }
+      ],
+      "activeUnexpiredSubscriptions": 1,
+      "backlog": {
+        "status": "UNCLAIMED_DELIVERY_BACKLOG",
+        "missingDeliveries": 0
+      }
+    },
+    "nativeQaExecution": "108717",
+    "cacheExecution": "108732",
+    "cache": {
+      "httpStatus": 200,
+      "revalidated": true,
+      "tagCount": 3,
+      "pathCount": 2,
+      "cmsWrites": 0,
+      "publicationsCreated": 0
+    },
+    "permissionsExecution": "108741",
+    "permissions": {
+      "sites": [
+        {
+          "site": "OPURO",
+          "statusCode": 200,
+          "userId": 4,
+          "roles": [
+            "editor"
+          ],
+          "postAuthorObserved": 3,
+          "capabilities": {
+            "edit_posts": true,
+            "edit_others_posts": true,
+            "edit_published_posts": true,
+            "delete_posts": true,
+            "delete_others_posts": true,
+            "delete_published_posts": true
+          }
+        },
+        {
+          "site": "OPOL",
+          "statusCode": 200,
+          "userId": 3,
+          "roles": [
+            "editor"
+          ],
+          "postAuthorObserved": 2,
+          "capabilities": {
+            "edit_posts": true,
+            "edit_others_posts": true,
+            "edit_published_posts": true,
+            "delete_posts": true,
+            "delete_others_posts": true,
+            "delete_published_posts": true
+          }
+        },
+        {
+          "site": "LIBERAL",
+          "statusCode": 200,
+          "userId": 2,
+          "roles": [
+            "author"
+          ],
+          "postAuthorObserved": 3,
+          "capabilities": {
+            "edit_posts": true,
+            "edit_others_posts": true,
+            "edit_published_posts": true,
+            "delete_posts": true,
+            "delete_others_posts": false,
+            "delete_published_posts": true
+          }
+        },
+        {
+          "site": "HORIZONTE",
+          "statusCode": 200,
+          "userId": 4,
+          "roles": [
+            "ehc_editor"
+          ],
+          "postAuthorObserved": 2,
+          "capabilities": {
+            "edit_posts": true,
+            "edit_others_posts": true,
+            "edit_published_posts": true,
+            "delete_posts": true,
+            "delete_others_posts": true,
+            "delete_published_posts": true
+          }
+        }
+      ],
+      "cmsWrites": 0
+    }
+  },
+  "limitations": [
+    "LIBERAL_DELETE_OTHERS_POSTS_REQUIRES_ADMINISTRATIVE_CONFIRMATION",
+    "FIRST_REAL_OPERATOR_TRANSITION_NOT_SIMULATED"
+  ],
+  "motorPromptChanged": false,
+  "newMotorCreated": false,
+  "newSubscriptionCreated": false
+}
