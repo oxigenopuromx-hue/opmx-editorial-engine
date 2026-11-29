@@ -1,0 +1,124 @@
+{
+  "schema": "opmx.issue36.acceptance.v1",
+  "checkedAt": "2026-11-29T09:40:00Z",
+  "issue": 36,
+  "guard": {
+    "branch": "release/production",
+    "commit": "3bea59ae72707529b1ec8db9f052126ec4e81c7f",
+    "prs": [
+      36,
+      37
+    ],
+    "deployment": "Hostinger Git integration; current completed deployment observed at 03:38 America/Mexico_City; 14 seconds; Node24"
+  },
+  "mcp": {
+    "success": true,
+    "workflowId": "bnzVMNkZuGO1GQCZ",
+    "activeVersionId": "18469e78-f947-43ea-804c-f505ad01af23"
+  },
+  "receiver": {
+    "success": true,
+    "workflowId": "OSi8AcnzLlI0csRu",
+    "activeVersionId": "b484a8dd-692c-4de9-819b-45335139cf2a"
+  },
+  "documentService": {
+    "success": true,
+    "workflowId": "IxlhvAjKNn3t0BLB",
+    "activeVersionId": "d1892adc-2cb1-4560-bc6d-d339e16343e1"
+  },
+  "storage": {
+    "status": "STORAGE_READY",
+    "version": 1,
+    "limits": {
+      "fileBytes": 20000000,
+      "packageBytes": 41943040,
+      "totalBytes": 134217728,
+      "items": 20,
+      "packages": 1000
+    },
+    "maxPacket": 1073741824,
+    "chunkRead": true,
+    "chunkBytes": 262144,
+    "columnType": "longblob",
+    "documentRead": true,
+    "documentChunkBytes": 16384,
+    "publicationEnabled": false
+  },
+  "httpBodyProbe": {
+    "executionId": "108791",
+    "requestBytes": 26666680,
+    "resultStatus": 400,
+    "meaning": "Request reached Guard JSON validation with invalid probe-only shape; no identity, receipt, package or storage write"
+  },
+  "realPdf": {
+    "executionId": "108757",
+    "status": "REAL_PDF_EXTRACTION_VERIFIED",
+    "sourceBytes": 17877265,
+    "sourceSha256": "cef0e4f4204051bae94030bc439402ea4ed29e87bfe6838021116af22b522586",
+    "textBytes": 57620,
+    "textSha256": "339b9e539ffe7b3f25cf6a1ed3468a8abb233c20102db6b97f702f15959c4c90",
+    "pages": 42,
+    "originalSource": "https://www.undp.org/sites/g/files/zskgke326/files/2023-08/pnud-py._informe_programa_de_innovadores_publicos.pdf",
+    "cmsWrites": 0
+  },
+  "isolatedMariaDB": {
+    "groups": 12,
+    "acceptedBytes": [
+      19999999,
+      20000000
+    ],
+    "rejectedBytes": 20000001,
+    "legacyMediumblobMigrationPreserved": true,
+    "concurrentReaders": 8,
+    "chunksPer20MB": 77,
+    "realCmsWrites": 0
+  },
+  "writerHealth": {
+    "executionId": "108803",
+    "status": "STATUS_SERVICE_READY",
+    "writeAuthorized": false,
+    "retryPermitted": false,
+    "schema": "opmx.post-status.v1",
+    "destinations": [
+      "OPURO",
+      "OPOL",
+      "LIBERAL",
+      "HORIZONTE"
+    ],
+    "authorizedEditorsConfigured": true,
+    "operationCount": 0,
+    "writerRuntimeVerifiedIdle": true
+  },
+  "queueBeforeFinalResume": {
+    "executionId": "108787",
+    "status": "EVENTS_STATUS",
+    "subscriptions": [
+      {
+        "state": "ACTIVE",
+        "count": 1
+      },
+      {
+        "state": "STOPPED",
+        "count": 11
+      }
+    ],
+    "deliveries": [
+      {
+        "state": "SENT",
+        "count": 408
+      }
+    ],
+    "activeUnexpiredSubscriptions": 1,
+    "backlog": {
+      "status": "UNCLAIMED_DELIVERY_BACKLOG",
+      "missingDeliveries": 0
+    }
+  },
+  "limitations": [
+    "No fabricated Telegram update/receipt/package/event/confirmation and no real 20MB Telegram submission claimed.",
+    "Public official PDF tested as a technical native extraction fixture, not an editorial publication.",
+    "PDF extraction is not OCR and rejects unreadable/encrypted or more than1MiB text without truncation.",
+    "Installed source reader remains usable: stream original preserves original bytes and separately returns document_text.",
+    "LITERAL source proof remains unchanged by issue36; derived PDF text does not become an authorized literal original."
+  ]
+}
