@@ -1,5 +1,13 @@
 # OPMX Pipeline — Handoff maestro
 
+## Actualización de continuidad — 30/11/2026, argumentos Telegram #87
+
+El paquete Ometepec tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899, revisiones16/20, fue anunciado como REQUEST_CONFLICT aunque el último error registrado era INVALID_ARGUMENT de preflight por controles manuales. Conciliación real112950: RECONCILIATION_VERIFIED, OPURO BLOCKED y rollback; búsqueda CMS112964: cero coincidencias de Rigoberto Chacón en seis estados.
+
+Se añadió un constructor de argumentos y se aplicó al mismo Motor el bloque de contrato Telegram, con lectura posterior exacta. Pin del helper: 48609ef576674ea80c6de77b02c289ba249567b1. Telegram omite destinos, modo_contenido y texto_literal; conserva destino singular, request_id, original LITERAL y prueba de Guard. No se debilita el formulario manual ni el servidor. Ocho grupos de pruebas aprobados, incluida reproducción contra el clasificador activo sin IO.
+
+El resto del prompt anterior permanece idéntico. No se reanudó ni reenvió automáticamente el intento bloqueado: el paquete conserva revisión20 y necesita su recuperación administrativa explícita o una nueva confirmación auténtica desde /abrir y /listo. Consultar [contrato de argumentos](TELEGRAM_FILE_ARGUMENTS_V1.md) y [registro operativo](operations/issue87-telegram-file-arguments-20261130/acceptance.md). Issue87 sigue abierto hasta la aceptación real posterior. Sin GitHub Actions.
+
 ## Actualización de continuidad — 30/11/2026, revisión editorial del carrusel
 
 Entrega real de #83 confirmada: job car_d9008a40ed40ecf2592b310fee9b09b75ea6f6d66431e4f1, revisión 23, mensaje Telegram 7405 y ZIP SHA256 384851e2bff275e5441cf9aa77ad0a2d8a7ad7c6492a9933f6d2b53d3c69a74a. El pendiente de transporte del corte anterior queda resuelto; aprobación editorial continúa pendiente. Dirección pidió un encargo a Engineering y correcciones de preparación en Publisher. Consultar [continuidad y verificación](operations/issue83-carousel-20261129/editorial-review-20261130.md), [política editorial](TELEGRAM_CAROUSEL_EDITORIAL_V1.md) y [encargo a Engineering](operations/issue83-carousel-20261129/engineering-handoff-20261130.md). El motor de Carrusel permanece en 0e11ed4d59deef4415f675208f539d5b25b60117; el cambio no regenera ni reenvía trabajos entregados. Los cortes siguientes conservan historia.
@@ -177,5 +185,6 @@ Estado: piloto visual verificado en OPURO con el borrador `post_id=2790` (“Cla
 ### Decisión adicional — cuerpo compartido
 
 `GUTENBERG_EDITORIAL_RENDERING_CONTRACT_v1.0.md` ahora fija `content_gutenberg_v1` como futuro cuerpo editorial canónico compartido por OPURO y OPOL: un documento con bloques Gutenberg nativos, no un bloque HTML monolítico. El Motor entrega blueprint estructurado; Publisher serializa y valida; cada frontend aplica su piel de marca. Pendiente: contrato formal, Publisher vNext, serializador, pruebas y CSS de paridad OPOL.
+
 
 

@@ -1,0 +1,12 @@
+{
+  "id": "6ae9095256948191b33f1e023fbfbf8b",
+  "updatedAt": "2026-11-30T23:35:01.335483+00:00",
+  "enabled": true,
+  "helperCommit": "48609ef576674ea80c6de77b02c289ba249567b1",
+  "promptLength": 80648,
+  "previousPromptLength": 78093,
+  "previousPromptExactAfterRemovingAddedBlock": true,
+  "changedField": "prompt",
+  "triggerUpdateRequested": false,
+  "pauseRequested": false
+}
