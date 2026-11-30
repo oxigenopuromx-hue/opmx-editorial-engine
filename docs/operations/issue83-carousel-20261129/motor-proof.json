@@ -1,0 +1,24 @@
+{
+  "automationId": "6ae9095256948191b33f1e023fbfbf8b",
+  "enabled": true,
+  "updatedAt": "2026-11-30T19:58:14.125639+00:00",
+  "promptLength": 78093,
+  "originalSuffixLength": 68568,
+  "suffixExact": true,
+  "fieldsUnchanged": {
+    "id": true,
+    "title": true,
+    "is_enabled": true,
+    "schedule": true,
+    "timing_mode": true,
+    "thread_mode": true,
+    "conversation_id": true,
+    "default_timezone": true,
+    "environment_selection": true
+  },
+  "guardSourceCommit": "dde367c29841ff26a1ff8f12a64389ac9fe73bc2",
+  "engineCommit": "0e11ed4d59deef4415f675208f539d5b25b60117",
+  "triggerUpdateRequested": false,
+  "pauseRequested": false
+}
+
