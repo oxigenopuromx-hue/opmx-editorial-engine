@@ -1,5 +1,9 @@
 # OPMX Pipeline — Handoff maestro
 
+## Actualización de continuidad — 29/11/2026, carrusel Telegram #83
+
+Carrusel OPURO opcional implementado y desplegado mediante Guard PR #43, commit f929b2e87ccb307ad7eab9180bdb45f3715d8b09 en release/production. MCP y receptor activos; el mismo Motor conserva READY/PREVIEW y añade opmx.carousel.ready. Catálogo actualizado, suscripción de carrusel activa y pin PREVIEW conciliado. Predeterminado apagado. Pendiente exclusivamente aceptación real Telegram → ZIP con orden auténtica; no afirmar entrega ni cerrar #83 antes de verificarla. Consultar [aceptación y continuidad](operations/issue83-carousel-20261129/acceptance.md) y [guía de carrusel](TELEGRAM_CAROUSEL_V1.md) antes de modificar o continuar. Los apartados siguientes preservan antecedentes y no sustituyen esta actualización.
+
 Estado vigente de Publisher Telegram: 26/11/2026. Las imágenes interiores del #62 y la publicación posterior del #55 están instaladas. Para añadir un medio a una nota existente, consultar [Publicar un paquete existente en otro medio](PUBLISH_TO_ADDITIONAL_DESTINATION_V1.md) y su [aceptación de producción](operations/issue55-additional-publication-20261126/acceptance.md). Se conserva el mismo Motor; no se usan GitHub Actions.
 
 Los cortes siguientes registran historia, incluido el [estado del 4 de noviembre](operations/PUBLISHER_TELEGRAM_ESTADO_2026-11-04.md); no identifican necesariamente los flujos o versiones actuales.
