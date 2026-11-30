@@ -1,0 +1,53 @@
+{
+  "schema": "opmx.telegram-file-arguments-incident.v1",
+  "packageId": "tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899",
+  "revisions": [
+    16,
+    20
+  ],
+  "currentRevision": 20,
+  "mode": "LITERAL",
+  "destination": "OPURO",
+  "canonicalRequestId": "tg_dde77733198d2e79bb10326b1d54de3908fee90f70d25ac00ea6ba806f56b415",
+  "motorRunId": "d45f6aa4-aa48-832a-a61c-32e91bbca346",
+  "reportedError": "INVALID_ARGUMENT",
+  "reportedMessage": "Destino inválido o controles manuales incompatibles",
+  "incorrectDiagnostic": "REQUEST_CONFLICT",
+  "classifierWorkflow": "bnzVMNkZuGO1GQCZ",
+  "classifierVersion": "16c72797-c70c-4cf4-9924-dfd741765948",
+  "reconciliation": {
+    "executionId": "112950",
+    "status": "RECONCILIATION_VERIFIED",
+    "writeAuthorized": false,
+    "writesRolledBack": true
+  },
+  "cmsSearch": {
+    "executionId": "112964",
+    "status": 200,
+    "states": [
+      "publish",
+      "draft",
+      "pending",
+      "future",
+      "private",
+      "trash"
+    ],
+    "search": "Rigoberto Chacón",
+    "total": 0
+  },
+  "tests": {
+    "groups": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "io": false,
+    "installedClassifierCases": 12,
+    "acceptedWithoutManualControls": 3,
+    "rejectedWithManualControls": 9
+  },
+  "diagnosticWorkflowRestored": true,
+  "diagnosticWorkflowInactive": true,
+  "publicationResumed": false,
+  "postCreated": false,
+  "requiresNewConfirmationOrAdministrativeRecovery": true
+}
