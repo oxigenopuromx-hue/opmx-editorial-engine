@@ -1,5 +1,9 @@
 # OPMX Pipeline — Handoff maestro
 
+## Actualización de continuidad — 30/11/2026, revisión editorial del carrusel
+
+Entrega real de #83 confirmada: job car_d9008a40ed40ecf2592b310fee9b09b75ea6f6d66431e4f1, revisión 23, mensaje Telegram 7405 y ZIP SHA256 384851e2bff275e5441cf9aa77ad0a2d8a7ad7c6492a9933f6d2b53d3c69a74a. El pendiente de transporte del corte anterior queda resuelto; aprobación editorial continúa pendiente. Dirección pidió un encargo a Engineering y correcciones de preparación en Publisher. Consultar [continuidad y verificación](operations/issue83-carousel-20261129/editorial-review-20261130.md), [política editorial](TELEGRAM_CAROUSEL_EDITORIAL_V1.md) y [encargo a Engineering](operations/issue83-carousel-20261129/engineering-handoff-20261130.md). El motor de Carrusel permanece en 0e11ed4d59deef4415f675208f539d5b25b60117; el cambio no regenera ni reenvía trabajos entregados. Los cortes siguientes conservan historia.
+
 ## Actualización de continuidad — 29/11/2026, carrusel Telegram #83
 
 Carrusel OPURO opcional implementado y desplegado mediante Guard PR #43, commit f929b2e87ccb307ad7eab9180bdb45f3715d8b09 en release/production. MCP y receptor activos; el mismo Motor conserva READY/PREVIEW y añade opmx.carousel.ready. Catálogo actualizado, suscripción de carrusel activa y pin PREVIEW conciliado. Predeterminado apagado. Pendiente exclusivamente aceptación real Telegram → ZIP con orden auténtica; no afirmar entrega ni cerrar #83 antes de verificarla. Consultar [aceptación y continuidad](operations/issue83-carousel-20261129/acceptance.md) y [guía de carrusel](TELEGRAM_CAROUSEL_V1.md) antes de modificar o continuar. Los apartados siguientes preservan antecedentes y no sustituyen esta actualización.
@@ -173,4 +177,5 @@ Estado: piloto visual verificado en OPURO con el borrador `post_id=2790` (“Cla
 ### Decisión adicional — cuerpo compartido
 
 `GUTENBERG_EDITORIAL_RENDERING_CONTRACT_v1.0.md` ahora fija `content_gutenberg_v1` como futuro cuerpo editorial canónico compartido por OPURO y OPOL: un documento con bloques Gutenberg nativos, no un bloque HTML monolítico. El Motor entrega blueprint estructurado; Publisher serializa y valida; cada frontend aplica su piel de marca. Pendiente: contrato formal, Publisher vNext, serializador, pruebas y CSS de paridad OPOL.
+
 

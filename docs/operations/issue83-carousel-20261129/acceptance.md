@@ -1,6 +1,6 @@
-# Carrusel opcional Telegram — despliegue verificado, aceptación real pendiente
+# Carrusel opcional Telegram — despliegue y entrega real verificados
 
-Fecha local: 29/11/2026, America/Mexico_City. Dirección ordenó completar la integración tras la revisión de estado. Seguimiento: issue #83. Este documento acredita despliegue y comprobaciones técnicas; no acredita una entrega real Telegram → ZIP.
+Fechas locales: despliegue 29/11/2026; conciliación documental 30/11/2026, America/Mexico_City. Dirección ordenó completar la integración tras la revisión de estado. Seguimiento: issue #83. El despliegue y una entrega real Telegram → ZIP están acreditados. Esto no aprueba editorialmente el carrusel para redes.
 
 ## Versiones efectivas
 
@@ -50,14 +50,17 @@ Las 52 pruebas de Carousel Engine pertenecen a su QA integrado previo; no se pre
 - Entrega privada pendiente de revisión humana: PNG, PDF, especificacion.json, revision.json, copys-redes.txt, opmx-origen.json y nota-publicada.json.
 - No publica en redes. Un fallo del carrusel no revierte ni repite Publisher. DELIVERING/DELIVERY_UNCERTAIN no se reinician ni se reenvían automáticamente.
 
-## Pendiente para cerrar issue #83
+## Aceptación técnica real — documentada 30/11/2026
 
-Hace falta una orden auténtica del operador desde Telegram y observar el documento entregado con job, revisión, ZIP verificado y telegramMessageId durable. Hasta entonces el estado es IMPLEMENTADO Y DESPLEGADO / ACEPTACIÓN REAL PENDIENTE.
+La orden auténtica sobre una nota existente produjo el job car_d9008a40ed40ecf2592b310fee9b09b75ea6f6d66431e4f1, paquete tg_9a0cffc0c6bb8047ce58b442dc12693b05aa9f0f, revisión 23. Guard devuelve CAROUSEL_DELIVERED y telegramMessageId 7405. El ZIP adjuntado después por Dirección coincide con el SHA256 durable 384851e2bff275e5441cf9aa77ad0a2d8a7ad7c6492a9933f6d2b53d3c69a74a. Una nueva lectura autenticada el 30/11 confirmó los mismos valores, webWritesAuthorized=false y retryPublication=false.
 
-La prueba preferible usa una nota existente cuyo archivo final sea completo, para no crear una publicación por probar. El servidor debe comprobar archivo y recibo; no reconstruirlos ni fabricar una orden si faltan. Conservar el mismo trabajo y no reenviar entregas inciertas. Documentar después el resultado real y sólo entonces cerrar #83.
+La revisión del ZIP comprobó 13 archivos, 7 PNG de 1080×1350, PDF de 7 páginas, diez secciones de copys y las tres fotografías originales elegibles. Integridad CRC/hashes y contrato oficial verificados contra el contexto auténtico; inspeccionadas las siete láminas. La ejecución registrada del Motor también informa el mismo job, revisión, mensaje y hash. No se volvió a reclamar ni entregar ese trabajo durante la revisión.
+
+El pendiente de transporte para #83 queda acreditado. Separar el cierre técnico de la aprobación editorial: se observaron etiquetas internas, créditos provisionales visibles, composición desequilibrada y copys poco diferenciados. Las correcciones editoriales y el encargo visual se registran en [editorial-review-20261130.md](editorial-review-20261130.md). Esta evidencia no afirma que el carrusel ya esté aprobado para redes ni que las correcciones posteriores se hayan probado en otra entrega real.
 
 ## Continuidad y reversión
 
 Guía: docs/TELEGRAM_CAROUSEL_V1.md y Guard/docs/TELEGRAM_CAROUSEL_V1.md en el commit integrado. Plantilla del Motor: Guard/docs/carousel-motor-prefix.txt. No depender de archivos temporales de este chat.
 
 Antes de cualquier reversión coordinar el manifiesto Guard con la versión de MCP; anteriores: Guard a0a11276ab38a59364eac22b2a8b1e6e255409d8, MCP cbbcf026-e5e9-4442-83ab-56d355e1e17d y receptor b4659aef-0c5d-4b86-a273-4ea2209b3a2a. Preservar tablas, ZIP, jobs, fuentes e historial. Si se pausa/reactiva o sustituye una suscripción, volver a comprobar el pin PREVIEW exacto; nunca dar por hecho que ACTIVE en otra fila basta.
+

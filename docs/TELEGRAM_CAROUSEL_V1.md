@@ -53,6 +53,8 @@ No se crea otra automatización ni se simula un evento READY publicado.
 
 ## Ejecución y entrega
 
+Preparación editorial vigente desde 30/11/2026: [atribuciones públicas, guion, créditos y copys](TELEGRAM_CAROUSEL_EDITORIAL_V1.md). La plantilla del Motor incorpora estas instrucciones; no cambian el renderizador ni los escritores. Las mejoras visuales del motor se tramitan por separado con Carousel Engineering.
+
 Carousel Engine permanece intacto en
 `oxigenopuromx-hue/opmx-carousel-engine@0e11ed4d59deef4415f675208f539d5b25b60117`.
 Se aplica su guía operativa, Layout Guard, aislamiento y hashes originales.
@@ -133,4 +135,5 @@ restablecer DELIVERING/DELIVERED/DELIVERY_UNCERTAIN ni republicar notas.
 
 ## Estado instalado
 
-Implementación desplegada el 29/11/2026. Versiones efectivas, comprobaciones, reversión y aceptación real pendiente: [registro operativo](operations/issue83-carousel-20261129/acceptance.md).
+Implementación desplegada el 29/11/2026. Entrega real comprobada: job car_d9008a40ed40ecf2592b310fee9b09b75ea6f6d66431e4f1, revisión 23, mensaje Telegram 7405. Sigue pendiente la aprobación editorial del carrusel. Versiones, comprobaciones y reversión: [registro operativo](operations/issue83-carousel-20261129/acceptance.md). Correcciones de preparación y encargo visual: [continuidad del 30/11](operations/issue83-carousel-20261129/editorial-review-20261130.md).
+
