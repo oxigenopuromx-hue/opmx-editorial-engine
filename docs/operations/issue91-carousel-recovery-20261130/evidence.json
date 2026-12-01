@@ -1,0 +1,108 @@
+{
+  "schema": "opmx.carousel-recovery-choice-acceptance.v1",
+  "date": "2026-11-30",
+  "packageId": "tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899",
+  "revision": 23,
+  "postId": 11450,
+  "originalChoice": {
+    "enabled": true,
+    "revision": 14,
+    "telegramMessageId": "7426",
+    "updatedAt": "2026-11-30T22:44:58.691Z"
+  },
+  "recovery": {
+    "open": false,
+    "closures": [
+      {
+        "revision": 20,
+        "snapshotRevision": 16,
+        "createdAt": "2026-11-30T23:13:05.751Z"
+      },
+      {
+        "revision": 23,
+        "snapshotRevision": 20,
+        "createdAt": "2026-11-30T23:56:29.250Z"
+      }
+    ]
+  },
+  "oldProjection": {
+    "execution": "113341",
+    "requested": false,
+    "job": null
+  },
+  "authenticReadback": {
+    "execution": "113372",
+    "requested": true,
+    "job": {
+      "status": "CAROUSEL_QUEUED",
+      "webWritesAuthorized": false,
+      "retryPublication": false,
+      "jobId": "car_d20781f897df533371e783ddde2aa9e8a7dd67dad1612616",
+      "packageId": "tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899",
+      "revision": 23,
+      "brand": "OPURO",
+      "reason": null,
+      "zipSha256": null,
+      "telegramMessageId": null,
+      "requiresHumanReview": true
+    }
+  },
+  "production": {
+    "pr": 48,
+    "candidate": "b7ecb1fd1c6ca4c09e40b8c51c9d69d0fb3cc4e9",
+    "merge": "6bf7363f62898a3ce97d268d3aba08f8f305592f",
+    "branch": "release/production",
+    "host": "Hostinger",
+    "githubActions": false
+  },
+  "tests": {
+    "groupsPassed": 13,
+    "adapter": "transactional in-memory SQL; not MariaDB integration"
+  },
+  "originalReceiptHash": "c5081f04cd0a5193a4d1bbca49a72f34542876ebe4f0d171b0c79f35cf492295",
+  "jobId": "car_d20781f897df533371e783ddde2aa9e8a7dd67dad1612616",
+  "requestId": "tg_3f9af59d5fa4932b2fe8364b75e6b8dc907adf97a5e75f32b31265a11876d6f8",
+  "manifestHash": "b78bf0721ba3ddf8344b50c2f99a9d42a26c6abcb3e8c1c88bd0dde6dba92208",
+  "engineCommit": "0e11ed4d59deef4415f675208f539d5b25b60117",
+  "photos": [
+    {
+      "role": "hero",
+      "sha256": "a4e1409e4beba90441effa231b8080a0489a751a86d664107cdfa1daa5f21739"
+    },
+    {
+      "role": "interior_01",
+      "sha256": "a277cf81b863bb926c7b1c35e2db82714170a72986653720e6e4d5a339dd0408"
+    },
+    {
+      "role": "interior_02",
+      "sha256": "79b1681e48d69d7e096499860ad09d9f3f268fa9148bc838f34107ebf1cea2d6"
+    },
+    {
+      "role": "interior_03",
+      "sha256": "7689e960cbd9cf7b38bcc065bf2c67991f8967b1c74f7436e3d784b99f225e7b"
+    }
+  ],
+  "autoRun": {
+    "id": "250e81be-6254-8333-af6b-ef8e99694a40",
+    "startedAt": "2026-12-01T01:27:41.971983Z",
+    "status": "in_progress"
+  },
+  "deliveries": {
+    "callbackSent": true,
+    "zipDelivery": "NOT_CONFIRMED"
+  },
+  "qaRead": {
+    "execution": "113347",
+    "outcome": "ACCESS_DENIED",
+    "networkOrDataChanges": false,
+    "workflowRestored": true
+  },
+  "publicationModified": false,
+  "newTelegramCommandFabricated": false,
+  "diagnosticsRestored": {
+    "http": true,
+    "mysql": true,
+    "inactive": true
+  },
+  "lastObservedJobState": "CAROUSEL_QUEUED"
+}

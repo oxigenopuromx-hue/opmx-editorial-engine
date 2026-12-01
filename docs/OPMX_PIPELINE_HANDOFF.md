@@ -1,5 +1,11 @@
 # OPMX Pipeline — Handoff maestro
 
+## Actualización de continuidad — 30/11/2026, Carrusel y reaperturas #91
+
+La elección original de Ometepec sí estaba guardada: enabled=true, revisión14, mensaje7426, 16:44:58 local. Los cierres de recuperación20 (snapshot16) y23 (snapshot20) hacían que el resumen mostrara requested=false y que el backlog descartara el paquete. Ese NO no equivalía a ausencia de orden; no era necesario pedir repetir /carrusel. Guard PR48 corrige la herencia del opt-in hasta la primera publicación acreditada, conserva las barreras contra UPDATE/duplicados y expone la elección original. Producción6bf7363f62898a3ce97d268d3aba08f8f305592f, 13/13 pruebas del store con adaptador SQL transaccional, Hostinger sin Actions.
+
+Lectura autenticada113372: requested=true, elección14 y cierres20/23; job car_d20781f897df533371e783ddde2aa9e8a7dd67dad1612616 creado para revisión23 desde el recibo de la orden original. Evento entregado al Motor y ejecución250e81be-6254-8333-af6b-ef8e99694a40 iniciada19:27 local. La creación del trabajo no acredita entrega del ZIP; consultar estado y acuse antes de afirmar CAROUSEL_DELIVERED. OPURO11450 no cambió. [Informe y evidencia](operations/issue91-carousel-recovery-20261130/acceptance.md). Drive: mismo seguimiento corregido en su lugar, ID1hIDaJQ7Xgv4EZY8HE8WCkavnfgFh1eWo.
+
 ## Actualización de continuidad — 30/11/2026, Ometepec #89 resuelto
 
 La revisión23 de tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899 está publicada en OPURO11450 con su request original y las mismas imágenes. #87 pasó su aceptación real y está cerrado. El bloqueo posterior se reprodujo en el gate CREATE LITERAL: el parser de texto rechazaba los bloques de fotos interiores. Guard PR46 verifica esos bloques contra archivo/proof/IDs originales antes de comparar el texto; PR47 concilia el cierre con el recibo PUBLISH real, runtime inactivo y CMS coincidente. Producción Guard737230561066ad59102d8cbf5ce9962c9cc8f62c, Hostinger sin Actions, 34/34 pruebas.
