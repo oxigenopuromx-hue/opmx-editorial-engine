@@ -1,5 +1,11 @@
 # OPMX Pipeline — Handoff maestro
 
+## Actualización de continuidad — 30/11/2026, Ometepec #89 resuelto
+
+La revisión23 de tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899 está publicada en OPURO11450 con su request original y las mismas imágenes. #87 pasó su aceptación real y está cerrado. El bloqueo posterior se reprodujo en el gate CREATE LITERAL: el parser de texto rechazaba los bloques de fotos interiores. Guard PR46 verifica esos bloques contra archivo/proof/IDs originales antes de comparar el texto; PR47 concilia el cierre con el recibo PUBLISH real, runtime inactivo y CMS coincidente. Producción Guard737230561066ad59102d8cbf5ce9962c9cc8f62c, Hostinger sin Actions, 34/34 pruebas.
+
+Aceptación113281: FINAL_PUBLICATION_CONFIRMED. Cierre auditado113278: intento COMPLETED, fence RECONCILING y aceptación COMPLETE. Ledger6404 PUBLICATION_RECONCILED y6405 PROCESS_COMPLETE. Texto y fotografías conservados; página pública HTTP200 comprobada. Contenedor READY mantiene historial, no implica procesamiento pendiente. No reenviar CREATE ni reabrir para resolver este aviso. telegram_notice sigue NOT_RECORDED; no se atribuyó un acuse de Telegram inexistente. El diagnóstico temporal quedó restaurado e inactivo. [Informe y evidencia](operations/issue89-literal-inline-publication-20261130/acceptance.md).
+
 ## Actualización de continuidad — 30/11/2026, argumentos Telegram #87
 
 El paquete Ometepec tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899, revisiones16/20, fue anunciado como REQUEST_CONFLICT aunque el último error registrado era INVALID_ARGUMENT de preflight por controles manuales. Conciliación real112950: RECONCILIATION_VERIFIED, OPURO BLOCKED y rollback; búsqueda CMS112964: cero coincidencias de Rigoberto Chacón en seis estados.
@@ -185,6 +191,3 @@ Estado: piloto visual verificado en OPURO con el borrador `post_id=2790` (“Cla
 ### Decisión adicional — cuerpo compartido
 
 `GUTENBERG_EDITORIAL_RENDERING_CONTRACT_v1.0.md` ahora fija `content_gutenberg_v1` como futuro cuerpo editorial canónico compartido por OPURO y OPOL: un documento con bloques Gutenberg nativos, no un bloque HTML monolítico. El Motor entrega blueprint estructurado; Publisher serializa y valida; cada frontend aplica su piel de marca. Pendiente: contrato formal, Publisher vNext, serializador, pruebas y CSS de paridad OPOL.
-
-
-
