@@ -38,3 +38,7 @@ El seguimiento acreditó PROGRESS_START de `tg_d3d0fe9d2672fc6521a6374b46fa1679d
 La lectura de la automatización única registró otra ejecución en curso iniciada a20:43:48. El estado de automatización por sí solo no identifica qué paquete está trabajando. El incidente permanece abierto para confirmar ambos resultados y explicar la latencia entre acuse y claim, sin atribuir una causa interna no observada.
 
 Confirmación del probe restaurado: nodos, conexiones, settings y grupos coinciden con el original; sigue inactivo.
+
+## Segundo paquete — resultado final de Publisher confirmado
+
+La consulta directa posterior devolvió WRITER_RESULT_CONFIRMED para `tg_d3d0fe9d2672fc6521a6374b46fa1679d1b47079`, revisión7, phase=PUBLISH, destinoOPURO, post11479 y slug `liga-mx-horarios-semifinales-apertura-2026`. Aviso Telegram: SENT. Request original: `tg_39115b810a476aec93e276933c8d362fb6f29b8b1ea91a4e8cb51dc57b510aa0`; receipt_hash: `9e955f960106babce5087565465ad326b1ef2b60bf26eb935301c135961fafb7`. historical=true y current_cms_state/public_visibility=NOT_CHECKED; no se construyó una URL ni se afirmó una comprobación pública independiente. No hubo reenvío ni reapertura. El primer paquete y la explicación de la latencia siguen pendientes; el incidente93 permanece abierto.
