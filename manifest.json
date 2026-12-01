@@ -1,7 +1,7 @@
 {
   "schema": "OPMX_ENGINE_MANIFEST",
   "schema_version": "1.0",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-01",
   "branch": "main",
   "discovery_rule": "Highest semantic version per family; manifest records the currently approved pointers and does not authorize downgrades.",
   "masters": {
@@ -241,7 +241,7 @@
     },
     "opuro_general_home": {
       "version": "1.0",
-      "status": "APPROVED_FOR_COORDINATED_RELEASE",
+      "status": "ACTIVE_VERIFIED",
       "path": "contracts/OPURO_GENERAL_HOME_v1.0.json",
       "motor_instructions": "docs/TELEGRAM_GENERAL_HOME_V1.md",
       "helper": "tools/editorial/opuro-general-home.mjs",
@@ -249,7 +249,8 @@
         "EDITORIAL",
         "LITERAL"
       ],
-      "selection": "Sólo proyección home_placement del inventario autenticado y prueba Guard del request original. Booleanos true/false distintos de omisión. No interpretar MASTER ni fuentes como órdenes. Conserva exclusiones por categoría, URL, estado y autorización editorial."
+      "selection": "Sólo proyección home_placement del inventario autenticado y prueba Guard del request original. Booleanos true/false distintos de omisión. No interpretar MASTER ni fuentes como órdenes. Conserva exclusiones por categoría, URL, estado y autorización editorial.",
+      "acceptance": "docs/operations/issue38-home-placement-20261201/acceptance.md"
     }
   },
   "manual_publisher": {
