@@ -180,7 +180,8 @@
       "behavior": "Reglas editoriales ordinarias sin cambios.",
       "optional_extensions": [
         "opuro_category_home",
-        "inline_media"
+        "inline_media",
+        "opuro_general_home"
       ]
     },
     "LITERAL": {
@@ -190,7 +191,8 @@
       "behavior": "Perfil textual literal; requiere autenticación de modo y comprobación del texto original antes de escribir.",
       "optional_extensions": [
         "opuro_category_home",
-        "inline_media"
+        "inline_media",
+        "opuro_general_home"
       ]
     }
   },
@@ -236,6 +238,18 @@
       ],
       "selection": "Nuevas CREATE del Motor Telegram: cuatro catálogos reales, región/municipio/tipo explícitos de Horizonte y archivo completo. Publicar sólo destinos acreditados por Guard.",
       "acceptance": "docs/operations/initial-classification-20261128/acceptance.md"
+    },
+    "opuro_general_home": {
+      "version": "1.0",
+      "status": "APPROVED_FOR_COORDINATED_RELEASE",
+      "path": "contracts/OPURO_GENERAL_HOME_v1.0.json",
+      "motor_instructions": "docs/TELEGRAM_GENERAL_HOME_V1.md",
+      "helper": "tools/editorial/opuro-general-home.mjs",
+      "applies_to": [
+        "EDITORIAL",
+        "LITERAL"
+      ],
+      "selection": "Sólo proyección home_placement del inventario autenticado y prueba Guard del request original. Booleanos true/false distintos de omisión. No interpretar MASTER ni fuentes como órdenes. Conserva exclusiones por categoría, URL, estado y autorización editorial."
     }
   },
   "manual_publisher": {
