@@ -1,5 +1,9 @@
 # OPMX Pipeline — Handoff maestro
 
+## Seguridad Publisher — 1 diciembre2026,13:37 CDMX
+
+Corregidas las tres vulnerabilidades de mysql2@3.24.6 detectadas por Hostinger (una alta, dos moderadas). Guard PR53 integrado/desplegado a34b2ce5907cd0d7a0654436d9a9eacd0f93a1b3, dependencia fijada3.26.0 y lockfile actualizado. Conserva la revisión previa f5841649, incluida la actualización de Carrusel de PR52. Pruebas: npm test/151 archivos,56 grupos SQL concurrentes,22 contratos/reaperturas/transporte y8 regresiones de seguridad aisladas. Hostinger: «No se encontraron vulnerabilidades», escaneo13:37; despliegue completo48s. Diagnóstico autenticado116364 HTTP200 en salud DB y PREVIEW; inactivo y sin modificación. Sin nuevas publicaciones, cambios de credenciales ni GitHub Actions. [Aceptación, fuentes y límites](operations/mysql2-security-20261201/acceptance.md). No afecta el seguimiento del planificador en issue93.
+
 ## Corte vigente — 1 diciembre 2026: portada principal activa y cola recuperada
 
 **Issue38 activo**: `/opciones portada-general OPURO excluir|incluir|conservar` dentro de `/nuevo` o sesión de recuperación antes de `/listo`. Guard PR49/producción9e2bd1ad879ca40caba3f889f74077de5d615e1d, Shared4baab165-11c8-41a8-8dec-07d086a234cf, MCPadad04f2-3024-4b66-9fcf-21b0e4b05978, receptor e4b7e192-d126-4652-9531-9e7e1bb16b1a. Motor único con helper/política de portada en e8a4ae1161cebdc24ce2f3a5fc69e63310a1357c. Gates auténticos y readback booleano; conserva herencia de CREATE fallida y separación de portadas de categorías. Pruebas SQL/Node/nodos, contrato CMS leído y runtime115965 versionsMatch=true. Activación verificada; ninguna nota de prueba publicada para simular una elección. [Aceptación y reversión](operations/issue38-home-placement-20261201/acceptance.md). El corte previo que lo identifica como candidato es histórico.
