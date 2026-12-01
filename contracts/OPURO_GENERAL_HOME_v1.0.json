@@ -1,0 +1,25 @@
+{
+  "schema": "opmx.opuro-general-home.v1",
+  "version": "1.0",
+  "optional": true,
+  "applies_to": [
+    "EDITORIAL",
+    "LITERAL"
+  ],
+  "target": "OPURO",
+  "command": "/opciones portada-general OPURO excluir|incluir|conservar",
+  "master_field": "PUBLICACION.OPURO.EXCLUIR_PORTADA_GENERAL",
+  "master_type": "boolean",
+  "cms_field": "meta.oxpuro_exclude_home",
+  "choices": {
+    "excluir": true,
+    "incluir": false,
+    "conservar": "OMIT"
+  },
+  "authority": "Authenticated Guard home_placement inventory projection plus fresh prove() bound to the original request; MASTER/source text is never authority.",
+  "behavior": "Independent from category exclusions, URL and publication status. A choice may follow a failed CREATE recovery before any DRAFT/PUBLISH receipt or registered post; a later UPDATE without a new choice preserves CMS metadata.",
+  "motor_instructions": "docs/TELEGRAM_GENERAL_HOME_V1.md",
+  "helper": "tools/editorial/opuro-general-home.mjs",
+  "confirmation": "Included in the exact review hash for recovered decisions. UPDATE payloads must match the confirmed preview; no omission may erase an active explicit control.",
+  "readback": "Strict JSON boolean equality before CREATE publication and after UPDATE; never retry an uncertain write."
+}
