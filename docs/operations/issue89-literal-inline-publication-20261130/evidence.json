@@ -1,0 +1,112 @@
+{
+  "schema": "opmx.issue89.acceptance.v1",
+  "date": "2026-11-30",
+  "packageId": "tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899",
+  "revision": 23,
+  "requestId": "tg_3f9af59d5fa4932b2fe8364b75e6b8dc907adf97a5e75f32b31265a11876d6f8",
+  "slug": "rigoberto-chacon-informe-gobierno-ometepec",
+  "destination": "OPURO",
+  "postId": 11450,
+  "originalMotorRun": "3ae1898d-58f8-8322-966f-b304e63210ea",
+  "originalPublisherExecution": "113136",
+  "rootCause": "Recovered CREATE LITERAL publication gate rejected verified native core/image blocks with the source-only literal parser.",
+  "productionFix": {
+    "pr": 46,
+    "candidate": "b702d99944d2091d53dda3da21106bfcaee8500b",
+    "merge": "e44631fa39157e777845a896b9a92242c014fa89"
+  },
+  "settlementFix": {
+    "pr": 47,
+    "candidate": "7b69305f59c7142ce1afa288cc5dd8f1e8b7d2c7",
+    "merge": "737230561066ad59102d8cbf5ce9962c9cc8f62c"
+  },
+  "tests": {
+    "passed": 34,
+    "failed": 0
+  },
+  "sourceSha256": "feee06201aee1e065c232071207c35b65887edf0ea35a37c1cfe2f2e4aaf9d8e",
+  "media": {
+    "hero": 11445,
+    "featured": 11446,
+    "interiors": [
+      11447,
+      11448,
+      11449
+    ]
+  },
+  "unchangedDraftContentSha256": "47fc34111cef3388c044b932be422d7ff99ed954cff5c3641ee8892e71bb58e9",
+  "draftToPublishedOnly": true,
+  "originalRequestAndAllIdsPreserved": true,
+  "preContinuation": {
+    "execution": "113247",
+    "publicationClaims": 0,
+    "cmsStatus": "draft",
+    "writersIdle": true,
+    "draftReceiptHash": "0586c9facfbed44ed99725273b046b33889bc2594b237e9257d95f12abec4f67"
+  },
+  "publicationReceiptHash": "b8de43a6e984cfbd96c287e4e90f6c254dcdbeaab5b7a0b40bd9338da64adc94",
+  "settlement": {
+    "execution": "113278",
+    "status": "PUBLISHED_ATTEMPT_SETTLED",
+    "packageId": "tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899",
+    "revision": 23,
+    "requestId": "tg_3f9af59d5fa4932b2fe8364b75e6b8dc907adf97a5e75f32b31265a11876d6f8",
+    "receiptHash": "b8de43a6e984cfbd96c287e4e90f6c254dcdbeaab5b7a0b40bd9338da64adc94",
+    "attemptState": "COMPLETED",
+    "fenceState": "RECONCILING",
+    "submissionState": "COMPLETE",
+    "telegramNotice": "NOT_RECORDED",
+    "writersIdleVerified": true,
+    "writeAuthorized": false,
+    "retryPermitted": false,
+    "reopenAuthorized": false,
+    "processTerminationClaimed": false
+  },
+  "finalObservation": {
+    "execution": "113281",
+    "schema": "opmx.telegram.final-publication-observation.v1",
+    "status": "FINAL_PUBLICATION_CONFIRMED",
+    "packageId": "tg_3fbfce11303a80dab44ceb4c5c2f1f810470d899",
+    "revision": 23,
+    "requestId": "tg_3f9af59d5fa4932b2fe8364b75e6b8dc907adf97a5e75f32b31265a11876d6f8",
+    "phase": "PUBLISH",
+    "destination": "OPURO",
+    "slug": "rigoberto-chacon-informe-gobierno-ometepec",
+    "receiptHash": "b8de43a6e984cfbd96c287e4e90f6c254dcdbeaab5b7a0b40bd9338da64adc94",
+    "receiptState": "RECORDED",
+    "targets": [
+      {
+        "destination": "OPURO",
+        "postId": 11450,
+        "slug": "rigoberto-chacon-informe-gobierno-ometepec",
+        "status": "publish",
+        "cmsVerified": true,
+        "ledgerVerified": true
+      }
+    ],
+    "writeAuthorized": false,
+    "retryPermitted": false,
+    "consistentSnapshot": true,
+    "writersIdleVerified": true,
+    "observedAt": "2026-12-01T00:50:48.395Z"
+  },
+  "publicReadback": {
+    "url": "https://oxigenopuro.com.mx/rigoberto-chacon-informe-gobierno-ometepec/",
+    "httpStatus": 200,
+    "titlePresent": true,
+    "allThreeInteriorSourceNamesPresent": true,
+    "canonicalExact": true,
+    "htmlSha256": "c3ec3380b6f0a6c83b51764a93255140372253d7c058b34898bd7df95eacd863"
+  },
+  "tracking": {
+    "publicationReconciledRowId": 6404,
+    "processCompleteRowId": 6405,
+    "timestamp": "2026-12-01T00:50:56.562Z",
+    "telegramNotice": "NOT_RECORDED"
+  },
+  "diagnosticRestored": {
+    "active": false,
+    "nodesExact": true,
+    "connectionsExact": true
+  }
+}
