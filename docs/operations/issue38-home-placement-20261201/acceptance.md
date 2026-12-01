@@ -45,3 +45,9 @@ Límite de aceptación: la activación y las barreras están verificadas; no se 
 ## Reversión
 
 Si fuera necesaria, restaurar Guard f520e540db32a662e7a33a355a15bbce276b1c5d (conserva arreglos de cola93), Shared f2ab200e-1963-48eb-898f-3de60ce97ddf, MCP16c72797-c70c-4cf4-9924-dfd741765948 y receptor1bdc0103-12cf-4fef-96c4-f5be3013163e; retirar sólo el prefijo de portada del Motor. Mantener tablas, elecciones, auditorías y publicaciones. No rearmar eventos ni reenviar notas al revertir.
+
+## Lecturas finales de compatibilidad CMS
+
+Ejecución116058: GET https://cms.oxigenopuro.com.mx/wp-json/oxpuro/v1/home devolvió HTTP200; el inventario general no contiene10643. Ejecución116059: GET https://cms.oxigenopuro.com.mx/wp-json/oxpuro/v1/categories/hidalgo/home?page=1 devolvió HTTP200 y sí contiene10643. Son lecturas del contenido existente; la ausencia en portada general por sí sola no prueba la causa de exclusión. El metadato booleano ya se había leído de forma autenticada; no se cambió. Un intento previo contra el dominio frontend (no el CMS) devolvió403 y no se tomó como evidencia de portada; las lecturas correctas usan el host CMS definido por Shared. Diagnóstico restaurado de nuevo exactamente e inactivo tras estas lecturas.
+
+Regresión de la ruta sin opción: el paquete real ya autorizado de issue93 completó PUBLISH/AMBOS en los grafos nuevos, OPURO11502/OPOL4348, recibo SHA validado, TelegramSENT y ATTEMPT_COMPLETED. Conservó ausencia de home_placement y no se le fabricó una elección. Este resultado comprueba la compatibilidad de publicación ordinaria; no sustituye el ensayo editorial futuro de excluir/incluir.
