@@ -197,3 +197,10 @@ Estado: piloto visual verificado en OPURO con el borrador `post_id=2790` (“Cla
 ### Decisión adicional — cuerpo compartido
 
 `GUTENBERG_EDITORIAL_RENDERING_CONTRACT_v1.0.md` ahora fija `content_gutenberg_v1` como futuro cuerpo editorial canónico compartido por OPURO y OPOL: un documento con bloques Gutenberg nativos, no un bloque HTML monolítico. El Motor entrega blueprint estructurado; Publisher serializa y valida; cada frontend aplica su piel de marca. Pendiente: contrato formal, Publisher vNext, serializador, pruebas y CSS de paridad OPOL.
+
+
+## Corte 30 noviembre 2026 — cola93 y portada38
+
+Incidente93: dos READY7 con evento SENT/HTTP200 sin claim al primer corte. tg_d3d0fe9d2672fc6521a6374b46fa1679d1b47079 arrancó a20:38:20CDMX y luego obtuvo WRITER_RESULT_CONFIRMED/PUBLISH OPURO11479, avisoTelegramSENT, request_id tg_39115b810a476aec93e276933c8d362fb6f29b8b1ea91a4e8cb51dc57b510aa0. No hubo reenvío ni reapertura administrativa. tg_aec6b719a1c7967fc1912bb140552e6fd2820653 seguía sin inicio confirmado. No afirmar pérdida definitiva de eventos ni causa interna de planificación. Seguimiento abierto: https://github.com/oxigenopuromx-hue/opmx-editorial-engine/issues/93 y docs/operations/queue-sent-unclaimed-20261130/acceptance.md. Probe inactivo restaurado exactamente.
+
+Issue38 permanece pendiente de producción. Candidato probado y guardado en PR borrador https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/49 (4588a3c013a6ae5e489294724725264d1bad9738): comando portada-general, almacén/proyección, gates y candidatos de nodos, booleanos estrictos y readback. No está activo en Telegram. No integrar sin resolver herencia en CREATE reabierta, composición completa, contrato REST vivo, bloque del Motor y pins/corte coordinado. STATUS.md del PR enumera pendientes y evidencia (npm test,5gruposNode/HTTP,17MariaDB aislada,15casos de nodos). Sin cambios productivos al Motor/escritores ni GitHub Actions. Estado en Drive00_ADMIN: https://docs.google.com/document/d/1K51fChhkYFwSRWo2XHpW7As8HuDXlAOS/edit .
