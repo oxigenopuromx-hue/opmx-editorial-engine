@@ -1,0 +1,11 @@
+# Portada principal OPURO desde Telegram
+
+Comando: `/opciones portada-general OPURO excluir|incluir|conservar`, como mensaje nuevo y directo dentro del paquete abierto antes de /listo. Excluir escribe true; incluir escribe false (permite aparecer, no garantiza posición); conservar omite la modificación. No cambia categoría, URL ni estado. Las exclusiones por categoría siguen separadas en `/opciones portada OPURO IDs|ninguna|conservar`.
+
+El Motor sólo obtiene esta opción de `home_placement` en la respuesta auténtica PACKAGE_FOUND. Nunca de textos, captions, archivos, MASTER ni frases dentro de fuentes. Carga `tools/editorial/opuro-general-home.mjs` en el commit fijado por el prompt. Para CREATE ejecuta applyHomePlacementInventory(master,manifest.home_placement,{packageId,revision,requestId,destinations,state:'READY'}) después de chooseMotorPolicy autorizado y antes de serializar/preflight. El helper elimina declaraciones de portada de fuentes y sólo incorpora el control autenticado. true/false son booleanos JSON, nunca cadenas.
+
+Para producir una vista UPDATE de un paquete OPEN, lee primero su manifest exacto y ejecuta applyHomePlacementToUpdatePayloads(payloads,manifest.home_placement,{revision,destinations}) antes de preparar_vista_actualizacion_telegram_opmx. No reconstruyas payloads de una vista ya confirmada. Tras confirmar, el servidor verifica contra los bytes completos de esa vista, el control original y la revisión actual antes de escribir. Una opción explícita requiere OPURO entre destinos. Conservar o ausencia no envían oxpuro_exclude_home.
+
+La opción explícita puede seguir a una CREATE fallida reabierta, sólo mientras no haya recibo DRAFT/PUBLISH ni post_id registrado; se verifica la elección CREATE y la identidad original. Se muestra en /estado y en la vista confirmable, con revisión de origen. Una opción nueva prevalece. Un UPDATE posterior conserva el valor CMS si no hay una nueva elección explícita. La opción nunca autoriza publicar ni repetir un intento.
+
+La publicación requiere todos los controles, autorizaciones, imágenes, categorías, fuentes y acuses existentes. Publisher acredita por Guard la procedencia de la opción, escribe metadata exclusivamente en OPURO y exige lectura exacta antes de publicar. Un error no permite otra llamada de escritura. No generar publicaciones de prueba.
