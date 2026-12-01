@@ -30,3 +30,11 @@ El probe diagnóstico quedó restaurado al grafo original de tres nodos e inacti
 3. Confirmar el resultado final de cada paquete antes de cerrar el incidente. No pedir al operador reenviar materiales o pulsar /listo otra vez.
 
 Seguimiento: https://github.com/oxigenopuromx-hue/opmx-editorial-engine/issues/93
+
+## Actualización posterior — el segundo evento sí arrancó
+
+El seguimiento acreditó PROGRESS_START de `tg_d3d0fe9d2672fc6521a6374b46fa1679d1b47079` revisión7 a20:38:20 CDMX, PROGRESS_WRITING a20:40:28 y PROGRESS_IMAGE a20:41:23. Esto confirma atención efectiva del segundo evento unos27minutos después de QUEUED, sin reenvío ni intervención sobre su intento. No afirmar pérdida definitiva de ese evento. El primero todavía no tenía PROGRESS_START en ese corte. El resultado editorial final de ambos seguía pendiente.
+
+La lectura de la automatización única registró otra ejecución en curso iniciada a20:43:48. El estado de automatización por sí solo no identifica qué paquete está trabajando. El incidente permanece abierto para confirmar ambos resultados y explicar la latencia entre acuse y claim, sin atribuir una causa interna no observada.
+
+Confirmación del probe restaurado: nodos, conexiones, settings y grupos coinciden con el original; sigue inactivo.
