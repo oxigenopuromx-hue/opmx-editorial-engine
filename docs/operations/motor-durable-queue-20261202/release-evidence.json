@@ -1,8 +1,8 @@
 {
-  "guardCommit": "c72be331a01dba7dca3c3151404d55663b377c72",
+  "guardCommit": "106289a0c4db1ab12067a6652090026a5c1e69d4",
   "sourceCommit": "4f7886edcc0a5ce69e9314121f331c4d6271b7e2",
   "pullRequest": "https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/55",
-  "hostingerDeployment": "01a23779-84a2-70b6-a69a-cd55947afdaf",
+  "hostingerDeployment": "01a2377f-79cd-71a5-9aa4-da811d831d99",
   "hostingerStatus": "COMPLETED_CURRENT",
   "mcpWorkflow": "bnzVMNkZuGO1GQCZ",
   "mcpActiveVersion": "db2ebc1d-4dae-4b3c-8064-04a1081f4c1d",
@@ -20,7 +20,9 @@
     "isolatedMariaDb": 59,
     "actualMcpFormatter": 39,
     "total": 98,
-    "productionTestPosts": 0
+    "productionTestPosts": 0,
+    "existingNpmTest": "PASSED",
+    "syntaxMaterializedModules": 35
   },
   "productionRead": {
     "packageId": "tg_5685441a3acc53422f571ef1eaec05c9fe8194a4",
@@ -37,7 +39,8 @@
       "write_authorized": false,
       "retry_permitted": false
     },
-    "writerReceiptPreserved": "a22900864b8780706954e766e2774f3b1789d91d7fb004e8f52b07333369880d"
+    "writerReceiptPreserved": "a22900864b8780706954e766e2774f3b1789d91d7fb004e8f52b07333369880d",
+    "activationPreservedAcrossDeployment": true
   },
   "liveAutomaticRecoveryObserved": false,
   "issue93": "OPEN",
@@ -45,6 +48,7 @@
   "motorPrefixSha256": "a1b8219cbec773bcd3a6d07f277210c95b26f3d37e515b88d8603ffb8e3bcea8",
   "mcpOriginalCodeSha256": "1d90e933ce3039465a3eb1b4b56de7540bf33ffcdefc39e1e5c16fde8acdaee9",
   "mcpInstalledCodeSha256": "4ae971826ac384f10eabf8429783becb5d7f87dc5b01a10b0cea59c02042b345",
-  "motorInstalledPromptSha256": "7f02742f289fa3eadccc75ac97d99ff8f82e2f6e6fa328704928680b02c19f66"
+  "motorInstalledPromptSha256": "7f02742f289fa3eadccc75ac97d99ff8f82e2f6e6fa328704928680b02c19f66",
+  "functionalGuardCommit": "c72be331a01dba7dca3c3151404d55663b377c72",
+  "packagingSourceCommit": "9cd8b86cedb565b2ac2a04cfa8a4de1481d93e6f"
 }
-

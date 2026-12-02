@@ -32,3 +32,8 @@ Reversión sin tocar datos: restaurar event-store/fence-preview-start del parent
 ## Pendiente de aceptación operativa real
 
 No había nuevos eventos elegibles al leer la cola. Sigue pendiente observar un callback real aceptado sin claim y su recuperación automática, o un lote real atendido desde la cola. No se simula una publicación para marcarlo terminado. Si los tres avisos no logran ejecución, el intento permanece protegido y se conserva su identidad para diagnóstico/conciliación. No atribuir la causa interna a pérdida, deduplicación, cuota o Carrusel sin trazas. Issue93 continúa abierto para este seguimiento; instalación verificada no significa planificador interno corregido.
+
+
+## Cierre de empaquetado y verificación adicional
+
+PR56 integrado: https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/56. Release final106289a0c4db1ab12067a6652090026a5c1e69d4, fuente9cd8b86cedb565b2ac2a04cfa8a4de1481d93e6f, desplegado/actual en Hostinger01a2377f-79cd-71a5-9aa4-da811d831d99, 2 diciembre2026 a10:04 CDMX. El cuerpo Code de n8n se guarda como tools/telegram/motor-queue-mcp.code.txt para que el comprobador de módulos ESM no intente interpretar un return propio del sandbox. El contenido instalado en n8n y la lógica del Guard no cambiaron. npm test pasó las tres suites existentes; el chequeo de sintaxis cubrió los35 módulos materializados, incluidos todos los modificados y las dependencias de estas suites. La prueba del formateador siguió39/39. Después del reinicio la lectura auténtica conservó not_before=2026-12-02T15:58:07.450Z y el recibo HORIZONTE180; cola vacía. Ninguna publicación de prueba ni reanudación histórica.
