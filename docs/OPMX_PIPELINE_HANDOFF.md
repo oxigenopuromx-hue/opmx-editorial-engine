@@ -1,5 +1,15 @@
 # OPMX Pipeline — Handoff maestro
 
+## Corte 2 diciembre 2026 — cola durable del Motor instalada
+
+Guard PR55 integrado y desplegado en Hostinger: c72be331a01dba7dca3c3151404d55663b377c72 (fuente 4f7886edcc0a5ce69e9314121f331c4d6271b7e2). MCP activo db2ebc1d-4dae-4b3c-8064-04a1081f4c1d: sólo cambió Formatear fuente privada MCP; los otros232 nodos, conexiones, grupos y settings se conservaron. El Motor único6ae9095256948191b33f1e023fbfbf8b mantiene el prompt anterior íntegro tras un prefijo de cola, los tres triggers READY/PREVIEW/CAROUSEL y ninguna programación periódica.
+
+Para nuevos READY, Guard conserva una cola autenticada y permite hasta tres avisos auditados al mismo consumidor si el callback fue SENT/2xx, el intento sigue QUEUED sin token y no hay efectos. Retrasos120/300/600s desde el SENT anterior; límite8 de transporte. Mantiene evento, revisión y request_id; cada nota conserva claim atómico y todas las validaciones originales. El Motor puede recoger hasta cinco pendientes distintos por ejecución. No se recuperan históricos automáticamente. Corte durable: 2026-12-02T15:58:07.450Z (09:58:07 CDMX).
+
+Pasaron59 comprobaciones de integración MariaDB11.8.9 aislada y39 del formateador MCP real (98). Lectura auténtica posterior: MOTOR_QUEUE_OBSERVED, cola vacía, write_authorized=false/retry_permitted=false; recibo original HORIZONTE180/SENT preservado. Hostinger mostró despliegue completado/actual y dependencias sin vulnerabilidades. No se publicó una prueba. Primera recuperación automática real pendiente de observar; el origen interno del desfase de planificación no está acreditado. Issue93 permanece abierto.
+
+Evidencia, límites, instalación y reversión: docs/operations/motor-durable-queue-20261202/acceptance.md y release-evidence.json. Diseño/código: https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/55.
+
 ## Corte 2 diciembre 2026 — HORIZONTE recuperado con el intento original
 
 Paquete tg_5685441a3acc53422f571ef1eaec05c9fe8194a4, READY8, EDITORIAL/HORIZONTE: inspección118595 confirmó SENT/attempts2/HTTP200, EVENT_ALREADY_RESUMED, QUEUED/READY_TO_WRITE y cero efectos en nueve ledgers. Runtime118597: versiones coincidentes, escritores inactivos. Motor habilitado, su último resultado visible correspondía a otro evento. Se continuó en Work con autorización de Dirección mediante claim único del evento original, sin otro reenvío/reanudar ni cambio de request_id. PUBLISH_SUBMITTED único, recibo validado a22900864b8780706954e766e2774f3b1789d91d7fb004e8f52b07333369880d: HORIZONTE180 publicado, TelegramSENT y ATTEMPT_COMPLETED.
