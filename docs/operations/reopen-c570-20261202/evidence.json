@@ -1,0 +1,87 @@
+{
+  "schema": "opmx.reopen-acceptance.v1",
+  "packageId": "tg_c570a4d538043825fa68ac54a8f993543df91488",
+  "previousRevision": 9,
+  "newRevision": 10,
+  "state": "OPEN",
+  "destination": "OPOL",
+  "originalEventId": "evt_1fb9253131bc2b02beb2c212ffc3a8b1917a63d7decae0fa",
+  "originalRequestId": "tg_68b5913bbaf931ead07fd3322971f6c1f0ee2de0ab5fcf2e9f3fc875586b4508",
+  "inspectionExecution": "119511",
+  "runtimeMismatchExecution": "119517",
+  "cmsReadExecution": "119533",
+  "runtimeVerifiedExecution": "119541",
+  "reopenExecution": "119549",
+  "reopenConfirmedAtUtc": "2026-12-02T17:37:50Z",
+  "authorizationSource": "EXPLICIT_WORK_REQUEST",
+  "existingReceiptAnchor": {
+    "receiptId": "telegram-255516723-7805-508092681",
+    "source": "n8n-receptions-table",
+    "rowId": 2379,
+    "recordedAtUtc": "2026-12-02T17:18:35.249Z",
+    "newTelegramMessageCreated": false,
+    "commandTextNotRetained": true
+  },
+  "guardCommit": "da3120b221393524944aa9c8bf00ad09dfadbad6",
+  "guardSourceCommit": "a95c5015d8b6be9b8faa59f2e23c59899c98868c",
+  "guardPr": "https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/57",
+  "hostingerDeployment": "01a237d4-693e-7230-83d0-dc2d3c3bbbbb",
+  "hostingerStatus": "COMPLETED_CURRENT",
+  "ledgerCounts": {
+    "opmx_mcp_requests": 0,
+    "opmx_mcp_targets": 0,
+    "opmx_mcp_target_progress": 0,
+    "opmx_mcp_media_progress": 0,
+    "opmx_tg_publication_claims_v1": 0,
+    "opmx_tg_publisher_submissions_v1": 0,
+    "opmx_tg_writer_receipts_v1": 0,
+    "opmx_tg_update_claims_v1": 0,
+    "opmx_tg_update_deliveries_v1": 0
+  },
+  "priorCmsTargets": [],
+  "inventoryUnchanged": true,
+  "materials": [
+    {
+      "itemId": "ti_c570a4d538043825fa68ac54a8f993543df91488",
+      "kind": "TEXT",
+      "state": "STORED",
+      "sha256": "05d45f3133c62a5ef791aaacd777047ecf8f8aae9f7d455cded0ca5e97e1cbf4",
+      "bytes": 207
+    },
+    {
+      "itemId": "ti_1ab2305eeda75bb9e1415a84703c8be3a3bb9f29",
+      "kind": "FILE",
+      "state": "STORED",
+      "sha256": "aad0efa3f8b19950db61b89e1c6338573c972c08d0881b1863eacab8ac7e360b",
+      "bytes": 152094
+    },
+    {
+      "itemId": "ti_c7a4c34470fb9ac0e7b16eec28082469d1d0f60d",
+      "kind": "FILE",
+      "state": "STORED",
+      "sha256": "1c90af2a3697612fd8fe4552f70ee6681f0c737e67138dccc3d5aecc8cda22f3",
+      "bytes": 144333
+    },
+    {
+      "itemId": "ti_f26958086042bfc5bae5d9d4ab489a4c118cee69",
+      "kind": "TEXT",
+      "state": "STORED",
+      "sha256": "77a0870e48e24bd014a39e9d2650ef709acf72ecd2d521155662e504607ca4f7",
+      "bytes": 190
+    },
+    {
+      "itemId": "ti_fb23a764dcd7bac035fee48bf5c9bfd3ce624fdc",
+      "kind": "TEXT",
+      "state": "STORED",
+      "sha256": "0e62555e5dba9134d0c450c09f64c59e53a044ae337215f7027c6569fd0e23b3",
+      "bytes": 182
+    }
+  ],
+  "publicationAttempted": false,
+  "publisherCalls": 0,
+  "diagnosticWorkflowRestoredExactly": true,
+  "diagnosticWorkflowInactive": true,
+  "newRevisionSealed": false,
+  "editorialSelectionPending": true,
+  "writeAuthorized": false
+}

@@ -1,5 +1,13 @@
 # OPMX Pipeline — Handoff maestro
 
+## Corte 2 diciembre 2026 — c570 reabierto en revisión10, OPOL
+
+Con solicitud explícita de Dirección en Work, se resolvió la reapertura de tg_c570a4d538043825fa68ac54a8f993543df91488: READY9/BLOCKED/RECONCILING pasó por la reapertura oficial a OPEN10, confirmada en ejecución119549 (11:37:50 CDMX). Se conservaron los cinco IDs/estados/SHA del inventario, PDF144333bytes y Hero152094bytes. No hubo llamada a Publisher ni sellado de la nueva revisión. Falta que el editor aclare el enfoque del PDF y cierre la revisión; el archivo contiene Rentas Justas, IECM y tormenta invernal.
+
+Causa de la reapertura: el manifiesto seguía acreditando el MCP anterior a PR55. Se omitió actualizar ese pin durante la instalación de la cola. Guard PR57 actualiza sólo versión/hash, tras cotejo íntegro de seis grafos y prueba de que restaurar únicamente el lector previo reproduce exactamente el hash anterior; cinco flujos sin cambios. Desplegado/actual da3120b221393524944aa9c8bf00ad09dfadbad6, Hostinger01a237d4-693e-7230-83d0-dc2d3c3bbbbb. Runtime119541 ya confirmó versiones coincidentes y escritores libres. Dos grupos de pruebas y18 alteraciones rechazadas; inactividad y barreras conservadas.
+
+Inspección119511: cero registros en nueve ledgers, sin targets propios. CMS119533: coincidencias anteriores de rentas, ninguna de este paquete. /conciliar reanudar no aplica a BLOCKED; /abrir usa conciliación transaccional y ya funciona con la acreditación corregida. El diagnóstico temporal quedó idéntico e inactivo. Registro completo: docs/operations/reopen-c570-20261202/acceptance.md y evidence.json. La aceptación automática de recuperación de la cola de issue93 sigue siendo un seguimiento separado.
+
 ## Corte 2 diciembre 2026 — cola durable del Motor instalada
 
 Release final106289a0c4db1ab12067a6652090026a5c1e69d4 (PR56, empaquetado Code como .txt, npm test aprobado); despliegue actual confirmado10:04 CDMX y corte durable conservado después del reinicio. Cambio funcional Guard PR55 integrado y desplegado en Hostinger: c72be331a01dba7dca3c3151404d55663b377c72 (fuente 4f7886edcc0a5ce69e9314121f331c4d6271b7e2). MCP activo db2ebc1d-4dae-4b3c-8064-04a1081f4c1d: sólo cambió Formatear fuente privada MCP; los otros232 nodos, conexiones, grupos y settings se conservaron. El Motor único6ae9095256948191b33f1e023fbfbf8b mantiene el prompt anterior íntegro tras un prefijo de cola, los tres triggers READY/PREVIEW/CAROUSEL y ninguna programación periódica.
