@@ -1,5 +1,13 @@
 # OPMX Pipeline — Handoff maestro
 
+## Corte 2 diciembre 2026 — HORIZONTE recuperado con el intento original
+
+Paquete tg_5685441a3acc53422f571ef1eaec05c9fe8194a4, READY8, EDITORIAL/HORIZONTE: inspección118595 confirmó SENT/attempts2/HTTP200, EVENT_ALREADY_RESUMED, QUEUED/READY_TO_WRITE y cero efectos en nueve ledgers. Runtime118597: versiones coincidentes, escritores inactivos. Motor habilitado, su último resultado visible correspondía a otro evento. Se continuó en Work con autorización de Dirección mediante claim único del evento original, sin otro reenvío/reanudar ni cambio de request_id. PUBLISH_SUBMITTED único, recibo validado a22900864b8780706954e766e2774f3b1789d91d7fb004e8f52b07333369880d: HORIZONTE180 publicado, TelegramSENT y ATTEMPT_COMPLETED.
+
+Lectura CMS autenticada118667: título/cuerpo/subtítulo exactos, politica28/tema10/bcs2/loreto8/news, Hero178 y destacada179. Página enlazada desde portada pública comprobada HTTP200 en https://horizontedecalifornia.mx/lecturas/manuel-cota-evaluacion-ciudadana-reeleccion-bcs/ . Fuente original localizada en HOY BCS y atribuida con fecha27/11; seis flujos originales íntegros. Diagnósticos restaurados exactamente/inactivos, sin despliegue, Actions, consumidor ni suscripción nuevos. [Evidencia y aceptación](operations/queue-sent-unclaimed-20261202/acceptance.md).
+
+**Issue93 sigue abierto por el consumidor/planificador.** La recuperación manual de otra nota no demuestra corregida su falta de inicio automático; HTTP200 no acredita claim. No reenviar ni reabrir HORIZONTE180. Los cortes anteriores conservan historia.
+
 ## Corte 1 diciembre 2026, 18:17 CDMX — carrusel entregado y nota original recuperada
 
 Carrusel tg_7f09542614c39230dafb56bcfea06baf02df8d76 READY9: Python3.12.16 rechazado por una exigencia textual de3.12.14. GuardPR54 desplegado9293b9c6; preflight auténtico con renderer sin modificaciones y equivalencia RGBA8/8, dependencias exactas e aislamiento conservado. Motor único actualizado/recuperado el mismo job mediante auditoría e917a8b6fd504b3e923024de4958ae16; CAROUSEL_DELIVERED, Telegram7699, tres láminas/PDF/copys, ZIP67d5c701a8e8d36c25082f128def918338f64fc348f14f01a417c44cb254b83d. Nota web11507/4353 intacta. [Diagnóstico, pruebas y aceptación](operations/carousel-python-runtime-20261201/acceptance.md). Sigue revisión humana para redes.
@@ -220,4 +228,5 @@ Estado: piloto visual verificado en OPURO con el borrador `post_id=2790` (“Cla
 Incidente93: dos READY7 con evento SENT/HTTP200 sin claim al primer corte. tg_d3d0fe9d2672fc6521a6374b46fa1679d1b47079 arrancó a20:38:20CDMX y luego obtuvo WRITER_RESULT_CONFIRMED/PUBLISH OPURO11479, avisoTelegramSENT, request_id tg_39115b810a476aec93e276933c8d362fb6f29b8b1ea91a4e8cb51dc57b510aa0. No hubo reenvío ni reapertura administrativa. tg_aec6b719a1c7967fc1912bb140552e6fd2820653 seguía sin inicio confirmado. No afirmar pérdida definitiva de eventos ni causa interna de planificación. Seguimiento abierto: https://github.com/oxigenopuromx-hue/opmx-editorial-engine/issues/93 y docs/operations/queue-sent-unclaimed-20261130/acceptance.md. Probe inactivo restaurado exactamente.
 
 Issue38 permanece pendiente de producción. Candidato probado y guardado en PR borrador https://github.com/oxigenopuromx-hue/opmx-publisher-guard/pull/49 (4588a3c013a6ae5e489294724725264d1bad9738): comando portada-general, almacén/proyección, gates y candidatos de nodos, booleanos estrictos y readback. No está activo en Telegram. No integrar sin resolver herencia en CREATE reabierta, composición completa, contrato REST vivo, bloque del Motor y pins/corte coordinado. STATUS.md del PR enumera pendientes y evidencia (npm test,5gruposNode/HTTP,17MariaDB aislada,15casos de nodos). Sin cambios productivos al Motor/escritores ni GitHub Actions. Estado en Drive00_ADMIN: https://docs.google.com/document/d/1K51fChhkYFwSRWo2XHpW7As8HuDXlAOS/edit .
+
 
