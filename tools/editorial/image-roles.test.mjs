@@ -29,8 +29,19 @@ test('explicit featured wins over size inference',()=>{
   const r=selectImageRoles([img('hero','Hero'),img('f','Destacada'),img('chart','Lámina 1',1200,630)]);
   assert.equal(r.featured.id,'f');assert.equal(r.interiors[0].id,'chart');
 });
-test('does not pick an arbitrary Hero or featured',()=>{
-  assert.throws(()=>selectImageRoles([img('a'),img('b','',1200,630)]),/HERO_LABEL_REQUIRED/);
+test('without role labels selects first and second in verified input order',()=>{
+  const r=selectImageRoles([img('a'),img('b'),img('c','Foto interior',1200,630)]);
+  assert.deepEqual(r.hero,{id:'a',method:'INPUT_ORDER'});
+  assert.equal(r.featured.id,'b');assert.equal(r.featured.method,'INPUT_ORDER');
+  assert.deepEqual(r.interiors,[{id:'c',caption:'Foto interior'}]);
+});
+test('featured label wins and first remaining photo is Hero',()=>{
+  const r=selectImageRoles([img('f','Destacada'),img('h'),img('a')]);
+  assert.deepEqual(r.hero,{id:'h',method:'INPUT_ORDER'});
+  assert.equal(r.featured.id,'f');assert.equal(r.featured.method,'EXPLICIT_LABEL');
+  assert.deepEqual(r.interiors,[{id:'a',caption:''}]);
+});
+test('multiple size-only candidates remain ambiguous with explicitly labelled Hero',()=>{
   assert.throws(()=>selectImageRoles([img('h','Hero'),img('a','',1200,630),img('b','',1200,630)]),/FEATURED_DIMENSIONS_AMBIGUOUS/);
 });
 test('rejects multiple explicit labels and duplicate source identities',()=>{
