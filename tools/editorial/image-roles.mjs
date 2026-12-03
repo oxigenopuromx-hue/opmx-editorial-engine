@@ -25,20 +25,12 @@ export function selectImageRoles(images) {
   const heroLabels=rows.filter(x=>x.role==='HERO'),featuredLabels=rows.filter(x=>x.role==='FEATURED');
   if(heroLabels.length>1)throw Error('MULTIPLE_HERO_LABELS');
   if(featuredLabels.length>1)throw Error('MULTIPLE_FEATURED_LABELS');
-  const hero=heroLabels[0]??rows.find(x=>x.role!=='FEATURED')??rows[0];
-  let featured=rows.length>1?featuredLabels[0]:null;
-  let method=featured?'EXPLICIT_LABEL':null;
-  if(!featured&&rows.length>1&&!heroLabels.length){
-    featured=rows[1];method='INPUT_ORDER';
-  }else if(!featured&&rows.length>1){
-    const candidates=rows.filter(x=>x.id!==hero.id&&x.width===1200&&x.height===630);
-    if(candidates.length>1)throw Error('FEATURED_DIMENSIONS_AMBIGUOUS');
-    if(candidates.length===1){featured=candidates[0];method='EXACT_1200_630';}
-  }
+  const hero=heroLabels[0]??rows[0];
+  const featured=heroLabels.length?featuredLabels[0]:null;
   const featuredSource=featured??hero;
   const interiors=rows.filter(x=>x.id!==hero.id&&x.id!==featured?.id);
   return {status:'IMAGE_ROLES_SELECTED',hero:{id:hero.id,method:rows.length===1?'SINGLE_IMAGE':heroLabels.length?'EXPLICIT_LABEL':'INPUT_ORDER'},
-    featured:{id:featuredSource.id,method:method??'DERIVE_FROM_HERO',width:1200,height:630,
+    featured:{id:featuredSource.id,method:featured?'EXPLICIT_LABEL':'DERIVE_FROM_HERO',width:1200,height:630,
       prepare:featuredSource.width===1200&&featuredSource.height===630?'VERIFY_ORIGINAL':'EXISTING_FRAMING_PIPELINE'},
     interiors:interiors.map(x=>({id:x.id,caption:x.caption})),
     review:rows.map(x=>({id:x.id,width:x.width,height:x.height,roles:[...(x.id===hero.id?['HERO']:[]),

@@ -16,33 +16,34 @@ for(const label of ['Thumbnail','thumbnail','DESTACADA','Destacada:'])test('feat
   assert.equal(r.featured.id,'featured');assert.equal(r.featured.method,'EXPLICIT_LABEL');
   assert.equal(r.featured.prepare,'EXISTING_FRAMING_PIPELINE');assert.equal(r.interiors[0].id,'inline');
 });
-test('infers exactly one 1200x630 without consuming other unlabelled photos',()=>{
-  const r=selectImageRoles([img('hero','Hero'),img('f','',1200,630),img('a'),img('b','Foto 2')]);
-  assert.equal(r.featured.id,'f');assert.equal(r.featured.method,'EXACT_1200_630');
-  assert.deepEqual(r.interiors,[{id:'a',caption:''},{id:'b',caption:'Foto 2'}]);
-});
-test('derives featured from labelled Hero when no separate featured exists',()=>{
-  const r=selectImageRoles([img('hero','Hero'),img('a'),img('b','1')]);
-  assert.equal(r.featured.id,'hero');assert.deepEqual(r.interiors.map(x=>x.id),['a','b']);
-});
-test('explicit featured wins over size inference',()=>{
-  const r=selectImageRoles([img('hero','Hero'),img('f','Destacada'),img('chart','Lámina 1',1200,630)]);
-  assert.equal(r.featured.id,'f');assert.equal(r.interiors[0].id,'chart');
-});
-test('without role labels selects first and second in verified input order',()=>{
+test('multiple unlabelled photos use the first as Hero and keep the rest as interiors',()=>{
   const r=selectImageRoles([img('a'),img('b'),img('c','Foto interior',1200,630)]);
   assert.deepEqual(r.hero,{id:'a',method:'INPUT_ORDER'});
-  assert.equal(r.featured.id,'b');assert.equal(r.featured.method,'INPUT_ORDER');
-  assert.deepEqual(r.interiors,[{id:'c',caption:'Foto interior'}]);
+  assert.deepEqual(r.featured,{id:'a',method:'DERIVE_FROM_HERO',width:1200,height:630,prepare:'EXISTING_FRAMING_PIPELINE'});
+  assert.deepEqual(r.interiors,[{id:'b',caption:''},{id:'c',caption:'Foto interior'}]);
 });
-test('featured label wins and first remaining photo is Hero',()=>{
-  const r=selectImageRoles([img('f','Destacada'),img('h'),img('a')]);
+test('labelled Hero supplies the featured crop regardless of other photo dimensions',()=>{
+  const r=selectImageRoles([img('a','',1200,630),img('hero','Hero'),img('b','1',1200,630)]);
+  assert.deepEqual(r.hero,{id:'hero',method:'EXPLICIT_LABEL'});
+  assert.equal(r.featured.id,'hero');assert.equal(r.featured.method,'DERIVE_FROM_HERO');
+  assert.deepEqual(r.interiors.map(x=>x.id),['a','b']);
+});
+test('a dedicated featured source requires distinct Hero and featured labels',()=>{
+  const r=selectImageRoles([img('f','Destacada',1200,630),img('a'),img('hero','Hero'),img('b','Foto B')]);
+  assert.equal(r.hero.id,'hero');
+  assert.deepEqual(r.featured,{id:'f',method:'EXPLICIT_LABEL',width:1200,height:630,prepare:'VERIFY_ORIGINAL'});
+  assert.deepEqual(r.interiors,[{id:'a',caption:''},{id:'b',caption:'Foto B'}]);
+});
+test('a featured label by itself leaves the first Hero and retains every other original',()=>{
+  const r=selectImageRoles([img('h'),img('f','Destacada\nPie aportado',1200,630),img('a')]);
   assert.deepEqual(r.hero,{id:'h',method:'INPUT_ORDER'});
-  assert.equal(r.featured.id,'f');assert.equal(r.featured.method,'EXPLICIT_LABEL');
-  assert.deepEqual(r.interiors,[{id:'a',caption:''}]);
+  assert.equal(r.featured.id,'h');assert.equal(r.featured.method,'DERIVE_FROM_HERO');
+  assert.deepEqual(r.interiors,[{id:'f',caption:'Pie aportado'},{id:'a',caption:''}]);
 });
-test('multiple size-only candidates remain ambiguous with explicitly labelled Hero',()=>{
-  assert.throws(()=>selectImageRoles([img('h','Hero'),img('a','',1200,630),img('b','',1200,630)]),/FEATURED_DIMENSIONS_AMBIGUOUS/);
+test('a single photo marked Thumbnail still provides both roles',()=>{
+  const r=selectImageRoles([img('one','Thumbnail',1200,630)]);
+  assert.equal(r.hero.id,'one');assert.equal(r.featured.id,'one');assert.equal(r.featured.method,'DERIVE_FROM_HERO');
+  assert.deepEqual(r.interiors,[]);
 });
 test('rejects multiple explicit labels and duplicate source identities',()=>{
   assert.throws(()=>selectImageRoles([img('a','Hero'),img('b','Hero')]),/MULTIPLE_HERO_LABELS/);
