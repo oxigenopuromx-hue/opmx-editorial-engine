@@ -169,6 +169,16 @@
         "validateInitialClassifications"
       ],
       "purpose": "Definir y comprobar cuatro clasificaciones desde la primera generación del Motor; no amplía destinos ni permisos."
+    },
+    "gutenberg_list_serialization": {
+      "version": "1.0",
+      "path": "tools/editorial/gutenberg-block-delimiters.mjs",
+      "guide": "docs/GUTENBERG_LIST_SERIALIZATION.md",
+      "exports": [
+        "canonicalizeEditorialMasterListDelimiters",
+        "matchesGutenbergListReadback"
+      ],
+      "purpose": "Serializa de forma determinista las listas sin atributos en los dos campos Gutenberg de CREATE EDITORIAL. No cambia LITERAL ni UPDATE."
     }
   },
   "content_profiles": {
