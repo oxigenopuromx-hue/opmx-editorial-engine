@@ -1,4 +1,5 @@
 import {createHash} from 'node:crypto';
+import {buildLiteralSeoDescription} from './literal-seo.mjs';
 import {normalizeLiteralText,extractLiteralPlainText,assertLiteralCanonicalText} from './literal-text.mjs';
 
 const literalDestinations=['OPURO','OPOL','AMBOS','LIBERAL','OPURO,LIBERAL','OPOL,LIBERAL','TODOS'];
@@ -25,7 +26,7 @@ export function buildLiteralDelivery({baseMaster,policy,packageId,revision,sourc
  const master=JSON.parse(JSON.stringify(baseMaster));
  master.CONTROL_EDITORIAL={...(master.CONTROL_EDITORIAL??{}),MODO_CONTENIDO:'LITERAL',LITERAL:{PACKAGE_ID:packageId,REVISION:revision,REQUEST_ID:requestId}};
  master.SEO={...(master.SEO??{}),TITULO_SEO:title,SUBTITULO:finalSubtitle};
- if(!nonemptyLiteralString(master.SEO.METADESCRIPCION))master.SEO.METADESCRIPCION=finalExcerpt;
+ master.SEO.METADESCRIPCION=buildLiteralSeoDescription({title,subtitle:finalSubtitle,paragraphs});
  master.PUBLICACION={...(master.PUBLICACION??{}),EXTRACTO:finalExcerpt};
  master.TEXTO_EDITORIAL={TITULO:title,SUBTITULO:finalSubtitle,...(subtitles!==undefined?{SUBTITULOS:[...subtitles]}:{}),PARRAFOS:[...paragraphs],ENTRADILLA:paragraphs[0],EN_BREVE:[],SECCIONES:[],CIERRE:null};
  master.FUENTES=[];

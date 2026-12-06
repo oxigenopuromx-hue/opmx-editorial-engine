@@ -95,6 +95,11 @@
       "export": "validateSelectedCategories",
       "purpose": "Valida categorías literales e independencia de los destinos seleccionados antes de Publisher."
     },
+    "literal_seo": {
+      "path": "tools/editorial/literal-seo.mjs",
+      "functions": ["buildLiteralSeoDescription"],
+      "purpose": "Deriva la metadescripción LITERAL de la fuente autorizada. Normaliza a una línea y limita a 160 caracteres sin modificar el contenido."
+    },
     "literal_delivery": {
       "version": "1.0",
       "path": "tools/editorial/literal-delivery.mjs",
