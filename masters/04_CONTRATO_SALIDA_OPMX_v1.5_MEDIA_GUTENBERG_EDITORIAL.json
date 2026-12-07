@@ -62,6 +62,7 @@
     "liberal_enriched_gutenberg": "LIBERAL utiliza GUTENBERG_ENRIQUECIDO_FINAL; Publisher rechaza core/image interior hasta contar con adjuntos nativos propios de LIBERAL.",
     "inline_media_staging": "Las interiores se declaran por identidad, SHA256 y DESPUES_PARRAFO en IMAGENES.INTERIORES. El Gutenberg del MASTER sigue siendo texto aprobado sin imágenes ni marcadores visibles. Publisher inserta los adjuntos nativos después de comprobar los bytes y antes de guardar; no se trasplantan IDs ni URLs de otro CMS.",
     "inline_media_transport": "MEDIA_ARCHIVOS opcional: objeto opmx.inline-images.v1 con images:[{id,base64}], codificado exclusivamente desde los archivos originales verificados. Se transporta dentro del MASTER como archivo nativo. Sin interiores, omitir ambos campos.",
+    "site_media_transport": "IMAGENES.POR_MEDIO y MEDIA_POR_MEDIO forman la extensión opcional opmx.site-media.v1. Se generan juntos con prepareSiteMediaDelivery y se usan únicamente con un escritor compatible. Los campos de imagen nunca autorizan destinos.",
     "inline_media_limits": {
       "images": 16,
       "file_bytes": 10485760,
@@ -82,7 +83,8 @@
     "HTML_FINAL",
     "GUTENBERG_FINAL",
     "GUTENBERG_ENRIQUECIDO_FINAL",
-    "MEDIA_ARCHIVOS"
+    "MEDIA_ARCHIVOS",
+    "MEDIA_POR_MEDIO"
   ],
   "required": [
     "CONTROL_EDITORIAL",
@@ -343,6 +345,18 @@
           },
           "semantics": "Destacada OPOL; token {{OPMX:DESTACADA_OPOL}}. n8n sube independientemente el mismo archivo y usa el media_id resultante como featured_media."
         },
+        "POR_MEDIO": {
+          "type": "object",
+          "required": ["schema", "defaults", "assets", "bySite"],
+          "additionalProperties": false,
+          "description": "Asignaciones autenticadas y referencias a los JPEG preparados. Valida tools/editorial/site-media-contract.mjs.",
+          "properties": {
+            "schema": {"const": "opmx.site-media.v1"},
+            "defaults": {"type": "object"},
+            "assets": {"type": "array", "minItems": 2, "maxItems": 8},
+            "bySite": {"type": "object", "minProperties": 1, "maxProperties": 4}
+          }
+        },
         "INTERIORES": {
           "type": "array",
           "minItems": 1,
@@ -532,6 +546,27 @@
       "type": "string",
       "description": "Cuerpo OPURO en bloques Gutenberg nativos serializados. Conserva la estructura editorial visible: H2 'En breve' + core/list desde TEXTO_EDITORIAL.EN_BREVE; entradilla; secciones H2/H3; H2 'Cierre editorial' + core/quote o core/paragraph cuando TEXTO_EDITORIAL.CIERRE no sea null; y H2 'Fuentes' + core/list de enlaces cuando FUENTES no esté vacío. Sólo permite core/paragraph, core/heading (H2/H3), core/list, core/quote y core/image. No contiene H1, wrappers, clases o atributos OPMX, bloques wp:html ni placeholders. Un core/image sólo es válido si ya contiene referencia nativa resuelta (wp-image-{id}, URL HTTPS y ALT literal); si no existe esa resolución, se omite del cuerpo. HERO_OPURO y DESTACADA_OPURO se gestionan por media nativo/featured_media fuera del post_content."
     },
+    "MEDIA_POR_MEDIO": {
+      "type": "object",
+      "required": ["schema", "files"],
+      "additionalProperties": false,
+      "properties": {
+        "schema": {"const": "opmx.site-media.v1"},
+        "files": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["id", "base64"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {"type": "string", "pattern": "^site_0[1-8]$"},
+              "base64": {"type": "string", "contentEncoding": "base64"}
+            }
+          }
+        }
+      }
+    },
     "MEDIA_ARCHIVOS": {
       "type": "object",
       "required": [
@@ -698,3 +733,4 @@
     "responsibility": "Los publishers n8n asignan la cuenta institucional correspondiente a cada WordPress. Cualquier excepcion puede ser corregida por un humano en el borrador antes de publicar."
   }
 }
+

@@ -128,6 +128,16 @@
       ],
       "purpose": "Seleccionar Hero, destacada e interiores sin conceder autoridad de publicación."
     },
+    "site_image_roles": {
+      "path": "tools/editorial/site-image-roles.mjs",
+      "functions": ["parseSiteImageCaption", "selectSiteImageRoles"]
+    },
+    "site_media_delivery": {
+      "path": "tools/editorial/site-media-delivery.mjs",
+      "functions": ["prepareSiteMediaDelivery"],
+      "contract": "tools/editorial/site-media-contract.mjs",
+      "guide": "docs/MOTOR_IMAGES_BY_SITE_V1.md"
+    },
     "inline_media": {
       "version": "1.0",
       "path": "tools/editorial/inline-media.mjs",
@@ -212,6 +222,10 @@
     }
   },
   "optional_extensions": {
+    "site_media": {
+      "path": "docs/MOTOR_IMAGES_BY_SITE_V1.md",
+      "selection": "Hero y Destacada por medio según el caption, dentro del destino ya autorizado. Requiere el receptor de archivos, el escritor y Guard compatibles."
+    },
     "inline_media": {
       "version": "1.0",
       "status": "APPROVED_FOR_COORDINATED_RELEASE",
@@ -289,3 +303,4 @@
     "acceptance": "docs/operations/issue56-manual-publisher-20261127/acceptance.md"
   }
 }
+
