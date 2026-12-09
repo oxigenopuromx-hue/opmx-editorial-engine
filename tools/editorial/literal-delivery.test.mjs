@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {buildLiteralDelivery,validateLiteralMaster} from './literal-delivery.mjs';
 import {extractLiteralVisibleText,normalizeLiteralText} from './literal-text.mjs';
+import {parseVersionedDestinationCommand} from '../telegram/guard-recovery-candidate/versioned-destinations.mjs';
 
 const packageId='tg_'+'a'.repeat(40),revision=12;
 function fixture(){
@@ -33,7 +34,7 @@ test('technical publication date, media, credits and categories stay independent
  assert.equal(m.PUBLICACION.FECHA_ISO,f.baseMaster.PUBLICACION.FECHA_ISO);
  assert.equal(m.TEXTO_EDITORIAL.PARRAFOS[0],'La Paz, Baja California Sur, 30 de octubre de 2026.');
  assert.deepEqual(m.IMAGENES,f.baseMaster.IMAGENES);assert.deepEqual(m.CATEGORIAS,f.baseMaster.CATEGORIAS);
- assert.equal(m.PUBLICACION.EXTRACTO,f.paragraphs[0]);assert.equal(m.SEO.METADESCRIPCION,f.paragraphs[0]);
+ assert.equal(m.PUBLICACION.EXTRACTO,f.paragraphs[0]);assert.equal(m.SEO.METADESCRIPCION,'Primer subtítulo original completo.');
 });
 
 test('DRAFT stays DRAFT and request identity remains the canonical package/revision/destination key',()=>{
@@ -41,6 +42,41 @@ test('DRAFT stays DRAFT and request identity remains the canonical package/revis
  assert.equal(r.mode,'DRAFT');assert.equal(r.destination,'OPOL,LIBERAL');
  assert.equal(r.requestId,'tg_'+createHash('sha256').update(`${packageId}:${revision}:OPOL,LIBERAL:draft-v1`).digest('hex'));
  assert.deepEqual(r.master.CONTROL_EDITORIAL.LITERAL,{PACKAGE_ID:packageId,REVISION:revision,REQUEST_ID:r.requestId});
+});
+
+const currentDestinationLabels=[
+ 'OPURO','OPOL','AMBOS','LIBERAL','OPURO,LIBERAL','OPOL,LIBERAL','ACTIVOS',
+ 'HORIZONTE','OPURO,HORIZONTE','OPOL,HORIZONTE','OPURO,OPOL,HORIZONTE',
+ 'LIBERAL,HORIZONTE','OPURO,LIBERAL,HORIZONTE','OPOL,LIBERAL,HORIZONTE','TODOS'
+];
+
+test('all four-site selections compile using the exact authenticated scope and literal source',()=>{
+ for(const version of ['publish-todos-v3','publish-ambos-v4']){
+  for(const destination of currentDestinationLabels){
+   const f=fixture();
+   const command=destination==='OPURO,HORIZONTE'?'OPURO, Horizonte':destination;
+   f.policy={...f.policy,...parseVersionedDestinationCommand('/publicar '+command,version)};
+   const result=buildLiteralDelivery(f);
+   const requestId='tg_'+createHash('sha256').update(`${packageId}:${revision}:${destination}:draft-v1`).digest('hex');
+   assert.equal(result.destination,destination);
+   assert.equal(result.requestId,requestId);
+   assert.equal(result.master.CONTROL_EDITORIAL.LITERAL.REQUEST_ID,requestId);
+   assert.deepEqual(result.master.TEXTO_EDITORIAL.PARRAFOS,f.paragraphs);
+   assert.equal(result.master.SEO.TITULO_SEO,f.title);
+   assert.equal(result.mode,'PUBLISH');
+  }
+ }
+});
+
+test('legacy AMBOS and TODOS retain their original registry and request labels',()=>{
+ for(const [version,destination] of [['publish-ambos-v1','AMBOS'],['publish-todos-v2','TODOS']]){
+  const f=fixture();
+  f.policy={...f.policy,...parseVersionedDestinationCommand('/borrador '+destination,version)};
+  const result=buildLiteralDelivery(f);
+  assert.equal(result.destination,destination);
+  assert.equal(result.mode,'DRAFT');
+  assert.equal(result.requestId,'tg_'+createHash('sha256').update(`${packageId}:${revision}:${destination}:draft-v1`).digest('hex'));
+ }
 });
 
 test('missing subtitle stays empty and original first paragraph supplies the required excerpt',()=>{
@@ -61,6 +97,22 @@ test('references and section names already written in the original remain ordina
 for(const [label,mutate] of [
  ['unauthenticated policy',f=>f.policy.authorized=false],['editorial policy',f=>f.policy.content_mode='EDITORIAL'],['unknown mode',f=>f.policy.mode='UPDATE'],['noncanonical destination',f=>f.policy.destination='LIBERAL,OPOL'],['wrong package shape',f=>f.packageId='bad'],['wrong revision',f=>f.revision=0],['oversized revision',f=>f.revision=4294967296]
 ])test('renderer rejects '+label,()=>{const f=fixture();mutate(f);assert.throws(()=>buildLiteralDelivery(f),/LITERAL_DELIVERY_POLICY_INVALID/)});
+
+test('versioned literal scope rejects an unverified label or conflicting destination list',()=>{
+ const original={policy:'publish-ambos-v4',destination:'OPURO,HORIZONTE',destinations:['OPURO','HORIZONTE']};
+ for(const override of [
+  {policy:'publish-todos-v2'}, {policy:'unknown'}, {policy:undefined},
+  {destination:'HORIZONTE,OPURO'}, {destination:'OPURO,OPURO,HORIZONTE'},
+  {destination:'OPURO, Horizonte'}, {destinations:undefined}, {destinations:['OPURO']}
+ ]){
+  const f=fixture();
+  f.policy={...f.policy,...original,...override};
+  assert.throws(()=>buildLiteralDelivery(f),/LITERAL_DELIVERY_POLICY_INVALID/);
+ }
+ const f=fixture();
+ f.policy={...f.policy,policy:'publish-todos-v2',destination:'TODOS',destinations:['OPURO','OPOL','LIBERAL','HORIZONTE']};
+ assert.throws(()=>buildLiteralDelivery(f),/LITERAL_DELIVERY_POLICY_INVALID/);
+});
 
 for(const [label,mutate] of [
  ['omitted original paragraph',f=>f.paragraphs.pop()],['reordered paragraphs',f=>f.paragraphs.reverse()],['added summary',f=>f.paragraphs.unshift('En breve: nueva información añadida.')],['rewritten punctuation',f=>f.paragraphs[1]=f.paragraphs[1].replace('12,130','12 y130')],['rewritten original date',f=>f.paragraphs[0]=f.paragraphs[0].replace('30 de octubre','12 de noviembre')],['title truncation',f=>f.title=f.title.slice(0,60)],['omitted subtitle',f=>f.subtitles.pop()]
