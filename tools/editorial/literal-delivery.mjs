@@ -1,17 +1,28 @@
 import {createHash} from 'node:crypto';
 import {buildLiteralSeoDescription} from './literal-seo.mjs';
 import {normalizeLiteralText,extractLiteralPlainText,assertLiteralCanonicalText} from './literal-text.mjs';
+import {destinationLabel,resolveDestinations} from '../telegram/guard-recovery-candidate/original-destinations.mjs';
+import {resolveVersionedDestinations,versionedDestinationLabel} from '../telegram/guard-recovery-candidate/versioned-destinations.mjs';
 
-const literalDestinations=['OPURO','OPOL','AMBOS','LIBERAL','OPURO,LIBERAL','OPOL,LIBERAL','TODOS'];
 const nonemptyLiteralString=value=>typeof value==='string'&&value.trim().length>0;
 const literalEscape=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+
+function hasCanonicalDestination({destination,policy,destinations}){
+ try{
+  if(policy===undefined)return destination===destinationLabel(resolveDestinations(destination));
+  const expected=resolveVersionedDestinations(destination,policy);
+  return destination===versionedDestinationLabel(expected,policy)&&
+   Array.isArray(destinations)&&destinations.length===expected.length&&
+   expected.every((site,index)=>destinations[index]===site);
+ }catch{return false}
+}
 
 // This renderer consumes the policy returned by chooseMotorPolicy and a corpus
 // assembled from verified source buffers. It is not an authentication proof:
 // Publisher must still validate the exact request and text against the Guard's
 // stored records. No instruction inside sourceText changes policy or scope.
 export function buildLiteralDelivery({baseMaster,policy,packageId,revision,sourceText,title,subtitle,subtitles,paragraphs,excerpt}={}){
- if(!baseMaster||typeof baseMaster!=='object'||Array.isArray(baseMaster)||!policy||policy.authorized!==true||policy.content_mode!=='LITERAL'||!['DRAFT','PUBLISH'].includes(policy.mode)||!literalDestinations.includes(policy.destination)||!/^tg_[a-f0-9]{40}$/.test(packageId??'')||!Number.isSafeInteger(revision)||revision<1||revision>4294967295)throw Error('LITERAL_DELIVERY_POLICY_INVALID');
+ if(!baseMaster||typeof baseMaster!=='object'||Array.isArray(baseMaster)||!policy||policy.authorized!==true||policy.content_mode!=='LITERAL'||!['DRAFT','PUBLISH'].includes(policy.mode)||!hasCanonicalDestination(policy)||!/^tg_[a-f0-9]{40}$/.test(packageId??'')||!Number.isSafeInteger(revision)||revision<1||revision>4294967295)throw Error('LITERAL_DELIVERY_POLICY_INVALID');
  if(!nonemptyLiteralString(sourceText)||!nonemptyLiteralString(title)||!Array.isArray(paragraphs)||!paragraphs.length||paragraphs.some(x=>!nonemptyLiteralString(x)))throw Error('LITERAL_DELIVERY_TEXT_INVALID');
  if(subtitle!==undefined&&subtitles!==undefined)throw Error('LITERAL_DELIVERY_SUBTITLE_AMBIGUOUS');
  if(subtitles!==undefined&&(!Array.isArray(subtitles)||subtitles.some(x=>!nonemptyLiteralString(x))))throw Error('LITERAL_DELIVERY_SUBTITLE_INVALID');
