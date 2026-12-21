@@ -6,7 +6,7 @@ export function parseImageRoleCaption(caption='') {
   if(typeof caption!=='string'||caption.length>4096)throw Error('IMAGE_CAPTION_INVALID');
   const lines=caption.replace(/\r\n?/g,'\n').split('\n');
   const first=lines[0].trim();
-  const match=/^(hero|thumbnail|destacada)\s*:?$/i.exec(first);
+  const match=/^\/?(hero|thumbnail|destacada|featured)\s*:?$/i.exec(first);
   return {role:match?(match[1].toLowerCase()==='hero'?'HERO':'FEATURED'):null,
     label:match?first:null,caption:match?lines.slice(1).join('\n').trim():caption.trim()};
 }
@@ -37,3 +37,4 @@ export function selectImageRoles(images) {
       ...(x.id===featuredSource.id?['FEATURED_SOURCE']:[]),...(interiors.some(y=>y.id===x.id)?['INTERIOR']:[])],
       caption:x.caption}))};
 }
+
