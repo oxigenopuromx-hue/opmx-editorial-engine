@@ -4,20 +4,29 @@ import {SITE_MEDIA_DESTINATIONS} from './site-media-contract.mjs';
 export function parseSiteImageCaption(caption = '') {
   const ordinary = parseImageRoleCaption(caption);
   const lines = caption.replace(/\r\n?/g, '\n').split('\n');
-  const scoped = /^(hero|thumbnail|destacada)\s*,(.*)$/i.exec(lines[0].trim());
-  // A normal caption beginning "Hero: ..." remains ordinary prose. The
-  // scoped format always uses a comma immediately after the role.
-  if (!scoped) {
+  // Interpret only a first-line media directive, never the body/credit.
+  // Slash and comma are explicit directive markers; whitespace or colon
+  // alone require a known destination first to preserve ordinary captions.
+  const first = lines[0].trim();
+  const scoped = /^(\/?)(hero|thumbnail|destacada|featured)(?=[\s,:;]|$)(.*)$/i.exec(first);
+  if (!scoped || !scoped[3].trim() || scoped[3].trim() === ':') {
     return {...ordinary, destinations: null};
   }
-  const destinations = scoped[2].replace(/:\s*$/, '').split(',').map(value => value.trim().toUpperCase());
-  if (destinations.length === 0 || new Set(destinations).size !== destinations.length ||
+  const tail = scoped[3].trim();
+  const explicit = scoped[1] === '/' || /^[,;]/.test(tail);
+  const list = tail.replace(/^[,:;]\s*/, '').replace(/:\s*$/, '').trim();
+  const knownFirst = /^(OPURO|OPOL|LIBERAL|HORIZONTE|TODOS)(?=[\s,;:]|$)/i.test(list);
+  if (!explicit && !knownFirst) return {...ordinary, destinations: null};
+  // Allow commas, semicolons, spaces or tabs. Do not silently swallow
+  // empty members or malformed/mixed lists.
+  const destinations = list.split(/\s*[,;]\s*|\s+/).map(value => value.toUpperCase());
+  if (!list || new Set(destinations).size !== destinations.length ||
       destinations.some(site => site !== 'TODOS' && !SITE_MEDIA_DESTINATIONS.includes(site)) ||
       (destinations.includes('TODOS') && destinations.length !== 1)) {
     throw Error('IMAGE_DESTINATIONS_INVALID');
   }
   return {
-    role: scoped[1].toLowerCase() === 'hero' ? 'HERO' : 'FEATURED',
+    role: scoped[2].toLowerCase() === 'hero' ? 'HERO' : 'FEATURED',
     label: lines[0].trim(),
     caption: lines.slice(1).join('\n').trim(),
     destinations,
@@ -79,3 +88,4 @@ export function selectSiteImageRoles(images, destinations) {
       .map(({id, caption}) => ({id, caption})),
   };
 }
+
